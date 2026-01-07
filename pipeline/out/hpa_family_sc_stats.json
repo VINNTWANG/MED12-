@@ -1,0 +1,37 @@
+{
+  "total_groups": 8,
+  "MED12_top1_groups": 0,
+  "MED12_top2_groups": 0,
+  "neuron_groups": 2,
+  "MED12_top1_neuron_groups": 0,
+  "MED12_top2_neuron_groups": 0,
+  "brain_celltype_coverage_counts": {
+    "0.5": {
+      "CCNC": 9,
+      "CDK19": 9,
+      "CDK8": 9,
+      "MED12": 9,
+      "MED12L": 7,
+      "MED13": 9,
+      "MED13L": 9
+    },
+    "1.0": {
+      "CCNC": 9,
+      "CDK19": 9,
+      "CDK8": 9,
+      "MED12": 9,
+      "MED12L": 7,
+      "MED13": 9,
+      "MED13L": 9
+    },
+    "2.0": {
+      "CCNC": 9,
+      "CDK19": 9,
+      "CDK8": 9,
+      "MED12": 9,
+      "MED12L": 6,
+      "MED13": 9,
+      "MED13L": 9
+    }
+  }
+}

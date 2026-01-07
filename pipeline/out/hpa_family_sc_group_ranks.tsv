@@ -1,0 +1,57 @@
+group	gene	expr	rank
+Astrocyte	MED12L	363.5	1
+Astrocyte	MED13L	288.3	2
+Astrocyte	MED13	102.2	3
+Astrocyte	CDK8	60.4	4
+Astrocyte	CDK19	48.0	5
+Astrocyte	CCNC	24.2	6
+Astrocyte	MED12	6.8	7
+Endothelial	MED13L	68.8	1
+Endothelial	MED13	39.900000000000006	2
+Endothelial	CCNC	34.55	3
+Endothelial	CDK19	14.6	4
+Endothelial	MED12	9.6	5
+Endothelial	CDK8	4.3	6
+Endothelial	MED12L	0.1	7
+Excitatory neuron	MED13L	301.0	1
+Excitatory neuron	MED12L	292.6	2
+Excitatory neuron	CDK8	114.6	3
+Excitatory neuron	MED13	93.7	4
+Excitatory neuron	CDK19	82.5	5
+Excitatory neuron	CCNC	62.0	6
+Excitatory neuron	MED12	3.6	7
+Inhibitory neuron	MED13L	307.4	1
+Inhibitory neuron	CDK8	167.9	2
+Inhibitory neuron	MED12L	115.6	3
+Inhibitory neuron	MED13	102.7	4
+Inhibitory neuron	CCNC	54.2	5
+Inhibitory neuron	CDK19	49.3	6
+Inhibitory neuron	MED12	4.0	7
+Microglia/Macrophage	MED13L	408.0	1
+Microglia/Macrophage	MED13	85.0	2
+Microglia/Macrophage	CDK19	59.9	3
+Microglia/Macrophage	CDK8	55.5	4
+Microglia/Macrophage	MED12L	50.1	5
+Microglia/Macrophage	CCNC	23.3	6
+Microglia/Macrophage	MED12	6.3	7
+OPC	MED13L	331.1	1
+OPC	MED12L	211.8	2
+OPC	CDK19	145.3	3
+OPC	CDK8	140.1	4
+OPC	MED13	126.9	5
+OPC	CCNC	49.5	6
+OPC	MED12	3.8	7
+Oligodendrocyte	CDK19	443.3	1
+Oligodendrocyte	MED13L	284.3	2
+Oligodendrocyte	MED13	127.2	3
+Oligodendrocyte	CDK8	85.6	4
+Oligodendrocyte	CCNC	37.6	5
+Oligodendrocyte	MED12L	8.9	6
+Oligodendrocyte	MED12	3.9	7
+Schwann cell	MED13	65.8	1
+Schwann cell	MED13L	64.8	2
+Schwann cell	CDK19	37.6	3
+Schwann cell	CCNC	32.3	4
+Schwann cell	MED12	14.0	5
+Schwann cell	CDK8	3.7	6
+Schwann cell	MED12L	1.5	7

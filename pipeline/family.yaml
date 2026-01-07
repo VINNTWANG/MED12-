@@ -1,0 +1,23 @@
+family:
+  - gene: MED12
+    uniprot: Q93074
+    path: ../AlphaMissense-Search-Q93074.tsv
+  - gene: MED12L
+    uniprot: Q7Z3Z5
+    path: ./data/alphamissense/Q7Z3Z5.tsv
+  - gene: MED13
+    uniprot: Q9UHV7
+    path: ./data/alphamissense/Q9UHV7.tsv
+  - gene: MED13L
+    uniprot: Q71SY5
+    path: ./data/alphamissense/Q71SY5.tsv
+  - gene: CDK8
+    uniprot: P49336
+    path: ./data/alphamissense/P49336.tsv
+  - gene: CDK19
+    uniprot: Q9H9Q4
+    path: ./data/alphamissense/Q9H9Q4.tsv
+  - gene: CCNC
+    uniprot: P24863
+    path: ./data/alphamissense/P24863.tsv
+

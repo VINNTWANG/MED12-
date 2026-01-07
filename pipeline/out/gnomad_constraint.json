@@ -1,0 +1,11 @@
+{
+  "gene": "MED12",
+  "loeuf": 0.071,
+  "oe_lof": 0.022555,
+  "oe_mis": 0.38205,
+  "oe_syn": 0.9145,
+  "lof_z": 8.5292,
+  "mis_z": 6.5797,
+  "syn_z": 1.2454,
+  "constraint_version": "gnomad.v2.1.1.lof_metrics.by_gene.txt.bgz"
+}

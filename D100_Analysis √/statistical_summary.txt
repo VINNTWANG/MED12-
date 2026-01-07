@@ -1,0 +1,29 @@
+Analysis of MED12 Pathogenicity: D100 vs. Other Positions
+============================================================
+Hypothesis: Mutations at D100 are significantly more pathogenic.
+Mann-Whitney U test result: U-statistic=667944.0, p-value=5.980763541970999e-08
+
+Conclusion: The result is highly statistically significant. Mutations at D100 are indeed more pathogenic.
+
+============================================================
+Summary Statistics for D100:
+count    19.000000
+mean      0.976932
+std       0.057423
+min       0.748200
+25%       0.985650
+50%       0.995000
+75%       0.997650
+max       0.999600
+Name: pathogenicity_score, dtype: float64
+
+Summary Statistics for Other Positions:
+count    41325.000000
+mean         0.644381
+std          0.327593
+min          0.040000
+25%          0.324700
+50%          0.735600
+75%          0.969900
+max          1.000000
+Name: pathogenicity_score, dtype: float64

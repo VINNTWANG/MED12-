@@ -1,0 +1,40 @@
+--- MED12 Master Annotation File Analysis ---
+========================================
+Successfully loaded MED12_master_annotations.csv with 41344 rows.
+
+--- Analysis of D100I Mutation ---
+Found D100I variant with the following details:
+uniprot_acc                        Q93074
+entry_name                    MED12_HUMAN
+gene_name                           MED12
+ensembl_id              ENST00000374080.8
+protein_variant               p.Asp100Ile
+is_snv                                NaN
+aa1                                     D
+position                              100
+aa2                                     I
+pathogenicity_score                0.9965
+pathogenicity_class     likely_pathogenic
+clinvar_significance                  NaN
+clinvar_condition                     NaN
+
+========================================
+
+--- ClinVar Significance Summary ---
+Counts of variants with ClinVar annotations:
+clinvar_significance
+Uncertain significance    15
+Conflicting                1
+Likely pathogenic          1
+
+========================================
+
+--- AlphaMissense Score Statistics per ClinVar Category ---
+Descriptive statistics for AlphaMissense score, grouped by ClinVar classification:
+                        count      mean       std     min     25%     50%     75%     max
+clinvar_significance                                                                     
+Conflicting               1.0  0.940300       NaN  0.9403  0.9403  0.9403  0.9403  0.9403
+Likely pathogenic         1.0  0.999600       NaN  0.9996  0.9996  0.9996  0.9996  0.9996
+Uncertain significance   15.0  0.671953  0.342289  0.0936  0.4628  0.6516  0.9863  0.9985
+
+========================================

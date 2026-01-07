@@ -1,0 +1,20 @@
+{
+  "n_d100_variants": 19,
+  "top3": [
+    {
+      "aa_change": "D100W",
+      "pathogenicity score": 0.9996
+    },
+    {
+      "aa_change": "D100P",
+      "pathogenicity score": 0.999
+    },
+    {
+      "aa_change": "D100M",
+      "pathogenicity score": 0.9985
+    }
+  ],
+  "d100i_present": true,
+  "d100i_score": 0.9965,
+  "d100i_class": "likely_pathogenic"
+}

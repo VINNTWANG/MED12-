@@ -1,0 +1,20 @@
+Original AA,Mutated AA,Pathogenicity Score,Pathogenicity Class
+D,A,0.9881,likely_pathogenic
+D,C,0.9984,likely_pathogenic
+D,E,0.7482,likely_pathogenic
+D,F,0.998,likely_pathogenic
+D,G,0.9776,likely_pathogenic
+D,H,0.9968,likely_pathogenic
+D,I,0.9965,likely_pathogenic
+D,K,0.9972,likely_pathogenic
+D,L,0.9938,likely_pathogenic
+D,M,0.9985,likely_pathogenic
+D,N,0.9331,likely_pathogenic
+D,P,0.999,likely_pathogenic
+D,Q,0.995,likely_pathogenic
+D,R,0.9973,likely_pathogenic
+D,S,0.9815,likely_pathogenic
+D,T,0.9918,likely_pathogenic
+D,V,0.9879,likely_pathogenic
+D,W,0.9996,likely_pathogenic
+D,Y,0.9834,likely_pathogenic

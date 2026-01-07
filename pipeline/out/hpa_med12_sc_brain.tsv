@@ -1,0 +1,10 @@
+cell_type	expr	is_brain
+Schwann cells	14.0	True
+Endothelial cells	13.2	True
+Astrocytes	6.8	True
+Microglial cells	6.3	True
+Lymphatic endothelial cells	6.0	True
+Inhibitory neurons	4.0	True
+Oligodendrocytes	3.9	True
+Oligodendrocyte precursor cells	3.8	True
+Excitatory neurons	3.6	True

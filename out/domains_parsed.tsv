@@ -1,0 +1,9 @@
+Domain	Start	End	Source
+Activation helix	30	42	MED12_domains_Klatt2020_complete (1).csv
+Minimal activation fragment	23	69	MED12_domains_Klatt2020_complete (1).csv
+CDK8 binding region (Sites I‑III)	30	141	MED12_domains_Klatt2020_complete (1).csv
+Structured N‑terminal segment	1	174	MED12_domains_Klatt2020_complete (1).csv
+LCEWAV domain	286	757	MED12_domains_Klatt2020_complete (1).csv
+Central linker / middle region	758	1819	MED12_domains_Klatt2020_complete (1).csv
+PQL domain	1820	2019	MED12_domains_Klatt2020_complete (1).csv
+OPA region	2051	2177	MED12_domains_Klatt2020_complete (1).csv

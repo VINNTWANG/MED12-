@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Large Files (>50MB)
+pipeline/data/constraint/ccrs.autosomes.v2.20180420.bed.gz
+pipeline/data/brainspan/genes_matrix_csv.zip

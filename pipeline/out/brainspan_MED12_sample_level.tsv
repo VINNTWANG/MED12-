@@ -1,0 +1,525 @@
+column_num	donor_id	donor_name	age	gender	structure_id	structure_acronym	structure_name	structure	age_txt	age_weeks	expr
+1	13058	H376.IIA.51	8 pcw	M	10268	Ocx	occipital neocortex	Ocx	8 pcw	8.0	8.006878
+2	13058	H376.IIA.51	8 pcw	M	10291	M1C-S1C	primary motor-sensory cortex (samples)	M1C-S1C	8 pcw	8.0	6.881835
+3	13058	H376.IIA.51	8 pcw	M	10361	AMY	amygdaloid complex	AMY	8 pcw	8.0	4.557367
+4	13058	H376.IIA.51	8 pcw	M	10550	MGE	medial ganglionic eminence	MGE	8 pcw	8.0	6.633967
+5	13058	H376.IIA.51	8 pcw	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	8 pcw	8.0	5.746603
+6	13058	H376.IIA.51	8 pcw	M	10665	URL	upper (rostral) rhombic lip	URL	8 pcw	8.0	2.268124
+7	13058	H376.IIA.51	8 pcw	M	10552	CGE	caudal ganglionic eminence	CGE	8 pcw	8.0	6.934303
+8	13058	H376.IIA.51	8 pcw	M	10391	DTH	dorsal thalamus	DTH	8 pcw	8.0	3.786153
+9	13058	H376.IIA.51	8 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	8 pcw	8.0	7.466177
+10	13058	H376.IIA.51	8 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	8 pcw	8.0	7.858625
+11	13058	H376.IIA.51	8 pcw	M	10194	OFC	orbital frontal cortex	OFC	8 pcw	8.0	4.768853
+12	13058	H376.IIA.51	8 pcw	M	10551	LGE	lateral ganglionic eminence	LGE	8 pcw	8.0	5.714975
+13	13058	H376.IIA.51	8 pcw	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	8 pcw	8.0	5.34538
+14	13058	H376.IIA.51	8 pcw	M	10294	HIP	hippocampus (hippocampal formation)	HIP	8 pcw	8.0	8.088041
+15	13058	H376.IIA.51	8 pcw	M	10185	VFC	ventrolateral prefrontal cortex	VFC	8 pcw	8.0	6.217789
+16	13058	H376.IIA.51	8 pcw	M	10208	PCx	parietal neocortex	PCx	8 pcw	8.0	7.593158
+17	12833	H376.IIA.50	9 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	9 pcw	9.0	6.952536
+18	12833	H376.IIA.50	9 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	9 pcw	9.0	6.738819
+19	12833	H376.IIA.50	9 pcw	M	10361	AMY	amygdaloid complex	AMY	9 pcw	9.0	7.369409
+20	12833	H376.IIA.50	9 pcw	M	10391	DTH	dorsal thalamus	DTH	9 pcw	9.0	3.390386
+21	12833	H376.IIA.50	9 pcw	M	10665	URL	upper (rostral) rhombic lip	URL	9 pcw	9.0	3.499203
+22	12833	H376.IIA.50	9 pcw	M	10551	LGE	lateral ganglionic eminence	LGE	9 pcw	9.0	5.401304
+23	12833	H376.IIA.50	9 pcw	M	10291	M1C-S1C	primary motor-sensory cortex (samples)	M1C-S1C	9 pcw	9.0	7.449634
+24	12833	H376.IIA.50	9 pcw	M	10550	MGE	medial ganglionic eminence	MGE	9 pcw	9.0	5.049105
+25	12833	H376.IIA.50	9 pcw	M	10235	TCx	temporal neocortex	TCx	9 pcw	9.0	6.681858
+26	12833	H376.IIA.50	9 pcw	M	10294	HIP	hippocampus (hippocampal formation)	HIP	9 pcw	9.0	7.332834
+27	12833	H376.IIA.50	9 pcw	M	10268	Ocx	occipital neocortex	Ocx	9 pcw	9.0	8.670802
+28	12833	H376.IIA.50	9 pcw	M	10552	CGE	caudal ganglionic eminence	CGE	9 pcw	9.0	6.908153
+29	12833	H376.IIA.50	9 pcw	M	10194	OFC	orbital frontal cortex	OFC	9 pcw	9.0	6.64638
+30	12833	H376.IIA.50	9 pcw	M	10208	PCx	parietal neocortex	PCx	9 pcw	9.0	6.250267
+31	12835	H376.IIB.50	12 pcw	F	10294	HIP	hippocampus (hippocampal formation)	HIP	12 pcw	12.0	6.813547
+32	12835	H376.IIB.50	12 pcw	F	10391	DTH	dorsal thalamus	DTH	12 pcw	12.0	3.81261
+33	12835	H376.IIB.50	12 pcw	F	10361	AMY	amygdaloid complex	AMY	12 pcw	12.0	7.673425
+34	12835	H376.IIB.50	12 pcw	F	10236	A1C	primary auditory cortex (core)	A1C	12 pcw	12.0	3.359419
+35	12835	H376.IIB.50	12 pcw	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	12 pcw	12.0	4.072037
+36	12835	H376.IIB.50	12 pcw	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	12 pcw	12.0	4.642427
+37	12835	H376.IIB.50	12 pcw	F	10333	STR	striatum	STR	12 pcw	12.0	3.074891
+38	12835	H376.IIB.50	12 pcw	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	12 pcw	12.0	4.651778
+39	12835	H376.IIB.50	12 pcw	F	10173	DFC	dorsolateral prefrontal cortex	DFC	12 pcw	12.0	4.774048
+40	12835	H376.IIB.50	12 pcw	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	12 pcw	12.0	3.965687
+41	12835	H376.IIB.50	12 pcw	F	10185	VFC	ventrolateral prefrontal cortex	VFC	12 pcw	12.0	4.747759
+42	12835	H376.IIB.50	12 pcw	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	12 pcw	12.0	4.327269
+43	12835	H376.IIB.50	12 pcw	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	12 pcw	12.0	4.412448
+44	12835	H376.IIB.50	12 pcw	F	10194	OFC	orbital frontal cortex	OFC	12 pcw	12.0	4.483898
+45	12835	H376.IIB.50	12 pcw	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	12 pcw	12.0	4.479395
+46	12960	H376.IIB.51	12 pcw	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	12 pcw	12.0	4.911188
+47	12960	H376.IIB.51	12 pcw	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	12 pcw	12.0	5.403597
+48	12960	H376.IIB.51	12 pcw	F	10236	A1C	primary auditory cortex (core)	A1C	12 pcw	12.0	5.895984
+49	12960	H376.IIB.51	12 pcw	F	10656	CB	cerebellum	CB	12 pcw	12.0	4.483974
+50	12960	H376.IIB.51	12 pcw	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	12 pcw	12.0	5.025626
+51	12960	H376.IIB.51	12 pcw	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	12 pcw	12.0	5.986489
+52	12960	H376.IIB.51	12 pcw	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	12 pcw	12.0	5.051138
+53	12960	H376.IIB.51	12 pcw	F	10391	DTH	dorsal thalamus	DTH	12 pcw	12.0	3.560113
+54	12960	H376.IIB.51	12 pcw	F	10294	HIP	hippocampus (hippocampal formation)	HIP	12 pcw	12.0	7.314522
+55	12960	H376.IIB.51	12 pcw	F	10173	DFC	dorsolateral prefrontal cortex	DFC	12 pcw	12.0	5.980698
+56	12960	H376.IIB.51	12 pcw	F	10194	OFC	orbital frontal cortex	OFC	12 pcw	12.0	8.72629
+57	12960	H376.IIB.51	12 pcw	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	12 pcw	12.0	4.214755
+58	12960	H376.IIB.51	12 pcw	F	10185	VFC	ventrolateral prefrontal cortex	VFC	12 pcw	12.0	6.786546
+59	12960	H376.IIB.51	12 pcw	F	10361	AMY	amygdaloid complex	AMY	12 pcw	12.0	4.702276
+60	12960	H376.IIB.51	12 pcw	F	10333	STR	striatum	STR	12 pcw	12.0	6.216947
+61	13060	H376.IIB.52	12 pcw	F	10361	AMY	amygdaloid complex	AMY	12 pcw	12.0	4.25808
+62	13060	H376.IIB.52	12 pcw	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	12 pcw	12.0	4.420615
+63	13060	H376.IIB.52	12 pcw	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	12 pcw	12.0	4.238652
+64	13060	H376.IIB.52	12 pcw	F	10185	VFC	ventrolateral prefrontal cortex	VFC	12 pcw	12.0	4.580823
+65	13060	H376.IIB.52	12 pcw	F	10333	STR	striatum	STR	12 pcw	12.0	2.990926
+66	13060	H376.IIB.52	12 pcw	F	10657	CBC	cerebellar cortex	CBC	12 pcw	12.0	4.186337
+67	13060	H376.IIB.52	12 pcw	F	10391	DTH	dorsal thalamus	DTH	12 pcw	12.0	2.126216
+68	13060	H376.IIB.52	12 pcw	F	10173	DFC	dorsolateral prefrontal cortex	DFC	12 pcw	12.0	5.493341
+69	13060	H376.IIB.52	12 pcw	F	10194	OFC	orbital frontal cortex	OFC	12 pcw	12.0	5.328516
+70	13060	H376.IIB.52	12 pcw	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	12 pcw	12.0	3.859989
+71	13060	H376.IIB.52	12 pcw	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	12 pcw	12.0	4.808789
+72	13060	H376.IIB.52	12 pcw	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	12 pcw	12.0	5.366108
+73	13060	H376.IIB.52	12 pcw	F	10294	HIP	hippocampus (hippocampal formation)	HIP	12 pcw	12.0	5.475284
+74	13060	H376.IIB.52	12 pcw	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	12 pcw	12.0	4.253839
+75	13060	H376.IIB.52	12 pcw	F	10236	A1C	primary auditory cortex (core)	A1C	12 pcw	12.0	4.085064
+76	12820	H376.IIIA.50	13 pcw	M	10333	STR	striatum	STR	13 pcw	13.0	3.037041
+77	12820	H376.IIIA.50	13 pcw	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	13 pcw	13.0	2.647905
+78	12820	H376.IIIA.50	13 pcw	M	10361	AMY	amygdaloid complex	AMY	13 pcw	13.0	3.789655
+79	12820	H376.IIIA.50	13 pcw	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	13 pcw	13.0	2.249208
+80	12820	H376.IIIA.50	13 pcw	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	13 pcw	13.0	3.418487
+81	12820	H376.IIIA.50	13 pcw	M	10236	A1C	primary auditory cortex (core)	A1C	13 pcw	13.0	5.193036
+82	12820	H376.IIIA.50	13 pcw	M	10294	HIP	hippocampus (hippocampal formation)	HIP	13 pcw	13.0	4.522639
+83	12820	H376.IIIA.50	13 pcw	M	10185	VFC	ventrolateral prefrontal cortex	VFC	13 pcw	13.0	2.847749
+84	12820	H376.IIIA.50	13 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	13 pcw	13.0	3.845354
+85	12820	H376.IIIA.50	13 pcw	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	13 pcw	13.0	3.912173
+86	12820	H376.IIIA.50	13 pcw	M	10194	OFC	orbital frontal cortex	OFC	13 pcw	13.0	4.397752
+87	12820	H376.IIIA.50	13 pcw	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	13 pcw	13.0	3.107317
+88	12820	H376.IIIA.50	13 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	13 pcw	13.0	3.347415
+89	12820	H376.IIIA.50	13 pcw	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	13 pcw	13.0	3.644974
+90	12834	H376.IIIA.51	13 pcw	F	10333	STR	striatum	STR	13 pcw	13.0	3.94555
+91	12834	H376.IIIA.51	13 pcw	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	13 pcw	13.0	3.801472
+92	12834	H376.IIIA.51	13 pcw	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	13 pcw	13.0	4.057385
+93	12834	H376.IIIA.51	13 pcw	F	10361	AMY	amygdaloid complex	AMY	13 pcw	13.0	6.274379
+94	12834	H376.IIIA.51	13 pcw	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	13 pcw	13.0	3.743296
+95	12834	H376.IIIA.51	13 pcw	F	10656	CB	cerebellum	CB	13 pcw	13.0	3.72513
+96	12834	H376.IIIA.51	13 pcw	F	10173	DFC	dorsolateral prefrontal cortex	DFC	13 pcw	13.0	4.2355
+97	12834	H376.IIIA.51	13 pcw	F	10194	OFC	orbital frontal cortex	OFC	13 pcw	13.0	4.625963
+98	12834	H376.IIIA.51	13 pcw	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	13 pcw	13.0	2.712608
+99	12834	H376.IIIA.51	13 pcw	F	10236	A1C	primary auditory cortex (core)	A1C	13 pcw	13.0	2.353011
+100	12834	H376.IIIA.51	13 pcw	F	10294	HIP	hippocampus (hippocampal formation)	HIP	13 pcw	13.0	5.068591
+101	12834	H376.IIIA.51	13 pcw	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	13 pcw	13.0	3.687101
+102	12834	H376.IIIA.51	13 pcw	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	13 pcw	13.0	2.482617
+103	12834	H376.IIIA.51	13 pcw	F	10398	MD	mediodorsal nucleus of thalamus	MD	13 pcw	13.0	1.671466
+104	12834	H376.IIIA.51	13 pcw	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	13 pcw	13.0	4.356902
+105	12834	H376.IIIA.51	13 pcw	F	10185	VFC	ventrolateral prefrontal cortex	VFC	13 pcw	13.0	4.035589
+106	12888	H376.IIIA.52	13 pcw	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	13 pcw	13.0	3.986572
+107	12888	H376.IIIA.52	13 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	13 pcw	13.0	3.715066
+108	12888	H376.IIIA.52	13 pcw	M	10656	CB	cerebellum	CB	13 pcw	13.0	2.564755
+109	12888	H376.IIIA.52	13 pcw	M	10361	AMY	amygdaloid complex	AMY	13 pcw	13.0	5.113781
+110	12888	H376.IIIA.52	13 pcw	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	13 pcw	13.0	3.211736
+111	12888	H376.IIIA.52	13 pcw	M	10294	HIP	hippocampus (hippocampal formation)	HIP	13 pcw	13.0	3.916135
+112	12888	H376.IIIA.52	13 pcw	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	13 pcw	13.0	2.99951
+113	12888	H376.IIIA.52	13 pcw	M	10236	A1C	primary auditory cortex (core)	A1C	13 pcw	13.0	3.036856
+114	12888	H376.IIIA.52	13 pcw	M	10185	VFC	ventrolateral prefrontal cortex	VFC	13 pcw	13.0	4.262971
+115	12888	H376.IIIA.52	13 pcw	M	10333	STR	striatum	STR	13 pcw	13.0	3.050554
+116	12888	H376.IIIA.52	13 pcw	M	10194	OFC	orbital frontal cortex	OFC	13 pcw	13.0	4.398323
+117	12888	H376.IIIA.52	13 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	13 pcw	13.0	6.404967
+118	12888	H376.IIIA.52	13 pcw	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	13 pcw	13.0	3.785027
+119	12888	H376.IIIA.52	13 pcw	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	13 pcw	13.0	3.712564
+120	12287	H376.IIIB.50	16 pcw	M	10185	VFC	ventrolateral prefrontal cortex	VFC	16 pcw	16.0	2.367858
+121	12287	H376.IIIB.50	16 pcw	M	10194	OFC	orbital frontal cortex	OFC	16 pcw	16.0	2.313849
+122	12287	H376.IIIB.50	16 pcw	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	16 pcw	16.0	4.22895
+123	12287	H376.IIIB.50	16 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	16 pcw	16.0	4.403857
+124	12287	H376.IIIB.50	16 pcw	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	16 pcw	16.0	3.10489
+125	12287	H376.IIIB.50	16 pcw	M	10236	A1C	primary auditory cortex (core)	A1C	16 pcw	16.0	2.225737
+126	12287	H376.IIIB.50	16 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	16 pcw	16.0	4.430209
+127	12287	H376.IIIB.50	16 pcw	M	10333	STR	striatum	STR	16 pcw	16.0	2.704822
+128	12287	H376.IIIB.50	16 pcw	M	10398	MD	mediodorsal nucleus of thalamus	MD	16 pcw	16.0	2.409831
+129	12287	H376.IIIB.50	16 pcw	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	16 pcw	16.0	3.846602
+130	12837	H376.IIIB.51	16 pcw	M	10185	VFC	ventrolateral prefrontal cortex	VFC	16 pcw	16.0	2.195968
+131	12837	H376.IIIB.51	16 pcw	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	16 pcw	16.0	3.270197
+132	12837	H376.IIIB.51	16 pcw	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	16 pcw	16.0	2.445512
+133	12837	H376.IIIB.51	16 pcw	M	10236	A1C	primary auditory cortex (core)	A1C	16 pcw	16.0	2.763495
+134	12837	H376.IIIB.51	16 pcw	M	10398	MD	mediodorsal nucleus of thalamus	MD	16 pcw	16.0	1.063978
+135	12837	H376.IIIB.51	16 pcw	M	10361	AMY	amygdaloid complex	AMY	16 pcw	16.0	4.252887
+136	12837	H376.IIIB.51	16 pcw	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	16 pcw	16.0	3.561387
+137	12837	H376.IIIB.51	16 pcw	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	16 pcw	16.0	2.327075
+138	12837	H376.IIIB.51	16 pcw	M	10657	CBC	cerebellar cortex	CBC	16 pcw	16.0	3.409183
+139	12837	H376.IIIB.51	16 pcw	M	10294	HIP	hippocampus (hippocampal formation)	HIP	16 pcw	16.0	2.931976
+140	12837	H376.IIIB.51	16 pcw	M	10333	STR	striatum	STR	16 pcw	16.0	2.620557
+141	12837	H376.IIIB.51	16 pcw	M	10194	OFC	orbital frontal cortex	OFC	16 pcw	16.0	2.516819
+142	12837	H376.IIIB.51	16 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	16 pcw	16.0	3.616702
+143	12837	H376.IIIB.51	16 pcw	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	16 pcw	16.0	2.999736
+144	12837	H376.IIIB.51	16 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	16 pcw	16.0	3.004505
+145	12837	H376.IIIB.51	16 pcw	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	16 pcw	16.0	2.586518
+146	12879	H376.IIIB.52	16 pcw	M	10294	HIP	hippocampus (hippocampal formation)	HIP	16 pcw	16.0	6.994906
+147	12879	H376.IIIB.52	16 pcw	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	16 pcw	16.0	2.389885
+148	12879	H376.IIIB.52	16 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	16 pcw	16.0	3.630691
+149	12879	H376.IIIB.52	16 pcw	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	16 pcw	16.0	1.362327
+150	12879	H376.IIIB.52	16 pcw	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	16 pcw	16.0	2.346428
+151	12879	H376.IIIB.52	16 pcw	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	16 pcw	16.0	2.874004
+152	12879	H376.IIIB.52	16 pcw	M	10398	MD	mediodorsal nucleus of thalamus	MD	16 pcw	16.0	2.29628
+153	12879	H376.IIIB.52	16 pcw	M	10333	STR	striatum	STR	16 pcw	16.0	2.864441
+154	12879	H376.IIIB.52	16 pcw	M	10291	M1C-S1C	primary motor-sensory cortex (samples)	M1C-S1C	16 pcw	16.0	2.563972
+155	12879	H376.IIIB.52	16 pcw	M	10236	A1C	primary auditory cortex (core)	A1C	16 pcw	16.0	2.233891
+156	12879	H376.IIIB.52	16 pcw	M	10185	VFC	ventrolateral prefrontal cortex	VFC	16 pcw	16.0	1.903923
+157	12879	H376.IIIB.52	16 pcw	M	10361	AMY	amygdaloid complex	AMY	16 pcw	16.0	3.518308
+158	12879	H376.IIIB.52	16 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	16 pcw	16.0	2.045758
+159	12880	H376.IIIB.53	17 pcw	F	10333	STR	striatum	STR	17 pcw	17.0	1.978747
+160	12880	H376.IIIB.53	17 pcw	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	17 pcw	17.0	2.236169
+161	12880	H376.IIIB.53	17 pcw	F	10398	MD	mediodorsal nucleus of thalamus	MD	17 pcw	17.0	1.764471
+162	12880	H376.IIIB.53	17 pcw	F	10236	A1C	primary auditory cortex (core)	A1C	17 pcw	17.0	1.847696
+163	12880	H376.IIIB.53	17 pcw	F	10294	HIP	hippocampus (hippocampal formation)	HIP	17 pcw	17.0	1.888583
+164	12880	H376.IIIB.53	17 pcw	F	10173	DFC	dorsolateral prefrontal cortex	DFC	17 pcw	17.0	2.44042
+165	12880	H376.IIIB.53	17 pcw	F	10185	VFC	ventrolateral prefrontal cortex	VFC	17 pcw	17.0	2.378759
+166	12880	H376.IIIB.53	17 pcw	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	17 pcw	17.0	2.858701
+167	12880	H376.IIIB.53	17 pcw	F	10291	M1C-S1C	primary motor-sensory cortex (samples)	M1C-S1C	17 pcw	17.0	2.10753
+168	12880	H376.IIIB.53	17 pcw	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	17 pcw	17.0	2.528381
+169	12880	H376.IIIB.53	17 pcw	F	10657	CBC	cerebellar cortex	CBC	17 pcw	17.0	3.170116
+170	12880	H376.IIIB.53	17 pcw	F	10194	OFC	orbital frontal cortex	OFC	17 pcw	17.0	3.224063
+171	12880	H376.IIIB.53	17 pcw	F	10361	AMY	amygdaloid complex	AMY	17 pcw	17.0	5.493199
+172	12880	H376.IIIB.53	17 pcw	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	17 pcw	17.0	2.368249
+173	12885	H376.IV.53	19 pcw	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	19 pcw	19.0	1.413125
+174	12885	H376.IV.53	19 pcw	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	19 pcw	19.0	1.656845
+175	12885	H376.IV.53	19 pcw	F	10291	M1C-S1C	primary motor-sensory cortex (samples)	M1C-S1C	19 pcw	19.0	1.606541
+176	12885	H376.IV.53	19 pcw	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	19 pcw	19.0	2.594423
+177	12885	H376.IV.53	19 pcw	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	19 pcw	19.0	1.228025
+178	12885	H376.IV.53	19 pcw	F	10294	HIP	hippocampus (hippocampal formation)	HIP	19 pcw	19.0	1.906071
+179	12885	H376.IV.53	19 pcw	F	10236	A1C	primary auditory cortex (core)	A1C	19 pcw	19.0	1.648379
+180	12885	H376.IV.53	19 pcw	F	10398	MD	mediodorsal nucleus of thalamus	MD	19 pcw	19.0	1.129975
+181	12885	H376.IV.53	19 pcw	F	10185	VFC	ventrolateral prefrontal cortex	VFC	19 pcw	19.0	2.238631
+182	12885	H376.IV.53	19 pcw	F	10333	STR	striatum	STR	19 pcw	19.0	2.907242
+183	12885	H376.IV.53	19 pcw	F	10173	DFC	dorsolateral prefrontal cortex	DFC	19 pcw	19.0	2.12076
+184	12365	H376.IV.51	21 pcw	F	10657	CBC	cerebellar cortex	CBC	21 pcw	21.0	2.652242
+185	12365	H376.IV.51	21 pcw	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	21 pcw	21.0	1.131515
+186	12886	H376.IV.54	21 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	21 pcw	21.0	1.72724
+187	12886	H376.IV.54	21 pcw	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	21 pcw	21.0	2.540118
+188	12886	H376.IV.54	21 pcw	M	10333	STR	striatum	STR	21 pcw	21.0	2.43467
+189	12886	H376.IV.54	21 pcw	M	10294	HIP	hippocampus (hippocampal formation)	HIP	21 pcw	21.0	2.048939
+190	12886	H376.IV.54	21 pcw	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	21 pcw	21.0	1.694466
+191	12886	H376.IV.54	21 pcw	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	21 pcw	21.0	1.561828
+192	12886	H376.IV.54	21 pcw	M	10361	AMY	amygdaloid complex	AMY	21 pcw	21.0	2.905609
+193	12886	H376.IV.54	21 pcw	M	10185	VFC	ventrolateral prefrontal cortex	VFC	21 pcw	21.0	2.640674
+194	12886	H376.IV.54	21 pcw	M	10194	OFC	orbital frontal cortex	OFC	21 pcw	21.0	1.803615
+195	12886	H376.IV.54	21 pcw	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	21 pcw	21.0	1.934607
+196	12886	H376.IV.54	21 pcw	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	21 pcw	21.0	1.69759
+197	12886	H376.IV.54	21 pcw	M	10657	CBC	cerebellar cortex	CBC	21 pcw	21.0	5.158319
+198	12886	H376.IV.54	21 pcw	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	21 pcw	21.0	1.752991
+199	12886	H376.IV.54	21 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	21 pcw	21.0	2.230141
+200	12288	H376.IV.50	24 pcw	M	10294	HIP	hippocampus (hippocampal formation)	HIP	24 pcw	24.0	4.386872
+201	12288	H376.IV.50	24 pcw	M	10361	AMY	amygdaloid complex	AMY	24 pcw	24.0	6.994325
+202	12288	H376.IV.50	24 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	24 pcw	24.0	2.98883
+203	12288	H376.IV.50	24 pcw	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	24 pcw	24.0	1.896161
+204	12288	H376.IV.50	24 pcw	M	10398	MD	mediodorsal nucleus of thalamus	MD	24 pcw	24.0	1.619252
+205	12288	H376.IV.50	24 pcw	M	10333	STR	striatum	STR	24 pcw	24.0	4.85602
+206	12288	H376.IV.50	24 pcw	M	10236	A1C	primary auditory cortex (core)	A1C	24 pcw	24.0	1.514838
+207	12288	H376.IV.50	24 pcw	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	24 pcw	24.0	1.778172
+208	12288	H376.IV.50	24 pcw	M	10194	OFC	orbital frontal cortex	OFC	24 pcw	24.0	2.951611
+209	12288	H376.IV.50	24 pcw	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	24 pcw	24.0	1.900228
+210	12288	H376.IV.50	24 pcw	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	24 pcw	24.0	2.045764
+211	12288	H376.IV.50	24 pcw	M	10185	VFC	ventrolateral prefrontal cortex	VFC	24 pcw	24.0	2.444358
+212	12288	H376.IV.50	24 pcw	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	24 pcw	24.0	2.210925
+213	12288	H376.IV.50	24 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	24 pcw	24.0	2.774475
+214	12288	H376.IV.50	24 pcw	M	10657	CBC	cerebellar cortex	CBC	24 pcw	24.0	3.936077
+215	12288	H376.IV.50	24 pcw	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	24 pcw	24.0	3.265062
+216	12948	H376.V.51	25 pcw	F	10236	A1C	primary auditory cortex (core)	A1C	25 pcw	25.0	0.747602
+217	12949	H376.V.52	26 pcw	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	26 pcw	26.0	5.47529
+218	12949	H376.V.52	26 pcw	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	26 pcw	26.0	0.569133
+219	12949	H376.V.52	26 pcw	F	10173	DFC	dorsolateral prefrontal cortex	DFC	26 pcw	26.0	0.681816
+220	12295	H376.V.50	35 pcw	F	10657	CBC	cerebellar cortex	CBC	35 pcw	35.0	3.959315
+221	12295	H376.V.50	35 pcw	F	10185	VFC	ventrolateral prefrontal cortex	VFC	35 pcw	35.0	0.77948
+222	263195015	H376.V.53	37 pcw	M	10236	A1C	primary auditory cortex (core)	A1C	37 pcw	37.0	0.567072
+223	263195015	H376.V.53	37 pcw	M	10194	OFC	orbital frontal cortex	OFC	37 pcw	37.0	0.890329
+224	263195015	H376.V.53	37 pcw	M	10361	AMY	amygdaloid complex	AMY	37 pcw	37.0	1.250338
+225	263195015	H376.V.53	37 pcw	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	37 pcw	37.0	0.794242
+226	263195015	H376.V.53	37 pcw	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	37 pcw	37.0	0.735114
+227	263195015	H376.V.53	37 pcw	M	10398	MD	mediodorsal nucleus of thalamus	MD	37 pcw	37.0	0.732352
+228	263195015	H376.V.53	37 pcw	M	10657	CBC	cerebellar cortex	CBC	37 pcw	37.0	2.578394
+229	263195015	H376.V.53	37 pcw	M	10333	STR	striatum	STR	37 pcw	37.0	1.078484
+230	263195015	H376.V.53	37 pcw	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	37 pcw	37.0	1.071421
+231	263195015	H376.V.53	37 pcw	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	37 pcw	37.0	0.875103
+232	263195015	H376.V.53	37 pcw	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	37 pcw	37.0	0.77574
+233	263195015	H376.V.53	37 pcw	M	10173	DFC	dorsolateral prefrontal cortex	DFC	37 pcw	37.0	0.886547
+234	263195015	H376.V.53	37 pcw	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	37 pcw	37.0	0.798439
+235	263195015	H376.V.53	37 pcw	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	37 pcw	37.0	1.059447
+236	263195015	H376.V.53	37 pcw	M	10185	VFC	ventrolateral prefrontal cortex	VFC	37 pcw	37.0	0.848357
+237	263195015	H376.V.53	37 pcw	M	10294	HIP	hippocampus (hippocampal formation)	HIP	37 pcw	37.0	1.299931
+238	12296	H376.VI.50	4 mos	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	4 mos	17.38	0.757147
+239	12296	H376.VI.50	4 mos	M	10333	STR	striatum	STR	4 mos	17.38	2.069791
+240	12296	H376.VI.50	4 mos	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	4 mos	17.38	0.441236
+241	12296	H376.VI.50	4 mos	M	10657	CBC	cerebellar cortex	CBC	4 mos	17.38	1.22824
+242	12296	H376.VI.50	4 mos	M	10294	HIP	hippocampus (hippocampal formation)	HIP	4 mos	17.38	0.453042
+243	12296	H376.VI.50	4 mos	M	10398	MD	mediodorsal nucleus of thalamus	MD	4 mos	17.38	0.861022
+244	12296	H376.VI.50	4 mos	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	4 mos	17.38	0.780077
+245	12296	H376.VI.50	4 mos	M	10361	AMY	amygdaloid complex	AMY	4 mos	17.38	0.403295
+246	12296	H376.VI.50	4 mos	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	4 mos	17.38	0.977712
+247	12889	H376.VI.51	4 mos	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	4 mos	17.38	0.903088
+248	12889	H376.VI.51	4 mos	M	10173	DFC	dorsolateral prefrontal cortex	DFC	4 mos	17.38	1.591196
+249	12889	H376.VI.51	4 mos	M	10194	OFC	orbital frontal cortex	OFC	4 mos	17.38	0.735692
+250	12889	H376.VI.51	4 mos	M	10236	A1C	primary auditory cortex (core)	A1C	4 mos	17.38	1.540099
+251	12889	H376.VI.51	4 mos	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	4 mos	17.38	1.291021
+252	12889	H376.VI.51	4 mos	M	10185	VFC	ventrolateral prefrontal cortex	VFC	4 mos	17.38	1.138182
+253	12889	H376.VI.51	4 mos	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	4 mos	17.38	1.290714
+254	12889	H376.VI.51	4 mos	M	10361	AMY	amygdaloid complex	AMY	4 mos	17.38	1.006855
+255	12890	H376.VI.52	4 mos	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	4 mos	17.38	0.792654
+256	12890	H376.VI.52	4 mos	M	10398	MD	mediodorsal nucleus of thalamus	MD	4 mos	17.38	1.012465
+257	12890	H376.VI.52	4 mos	M	10194	OFC	orbital frontal cortex	OFC	4 mos	17.38	0.350727
+258	12890	H376.VI.52	4 mos	M	10333	STR	striatum	STR	4 mos	17.38	2.178224
+259	12890	H376.VI.52	4 mos	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	4 mos	17.38	0.651581
+260	12890	H376.VI.52	4 mos	M	10236	A1C	primary auditory cortex (core)	A1C	4 mos	17.38	0.707619
+261	12890	H376.VI.52	4 mos	M	10294	HIP	hippocampus (hippocampal formation)	HIP	4 mos	17.38	1.182422
+262	12890	H376.VI.52	4 mos	M	10361	AMY	amygdaloid complex	AMY	4 mos	17.38	1.109195
+263	12890	H376.VI.52	4 mos	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	4 mos	17.38	0.689368
+264	12890	H376.VI.52	4 mos	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	4 mos	17.38	0.630846
+265	12890	H376.VI.52	4 mos	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	4 mos	17.38	0.72208
+266	12890	H376.VI.52	4 mos	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	4 mos	17.38	0.615163
+267	12890	H376.VI.52	4 mos	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	4 mos	17.38	0.640213
+268	12890	H376.VI.52	4 mos	M	10657	CBC	cerebellar cortex	CBC	4 mos	17.38	1.324721
+269	12890	H376.VI.52	4 mos	M	10173	DFC	dorsolateral prefrontal cortex	DFC	4 mos	17.38	0.831025
+270	12890	H376.VI.52	4 mos	M	10185	VFC	ventrolateral prefrontal cortex	VFC	4 mos	17.38	0.750757
+271	12977	H376.VII.51	10 mos	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	10 mos	43.449999999999996	0.748592
+272	12977	H376.VII.51	10 mos	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	10 mos	43.449999999999996	1.062998
+273	12977	H376.VII.51	10 mos	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	10 mos	43.449999999999996	0.608474
+274	12977	H376.VII.51	10 mos	M	10173	DFC	dorsolateral prefrontal cortex	DFC	10 mos	43.449999999999996	0.682649
+275	12977	H376.VII.51	10 mos	M	10194	OFC	orbital frontal cortex	OFC	10 mos	43.449999999999996	0.752501
+276	12977	H376.VII.51	10 mos	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	10 mos	43.449999999999996	0.96985
+277	12977	H376.VII.51	10 mos	M	10657	CBC	cerebellar cortex	CBC	10 mos	43.449999999999996	0.64161
+278	12977	H376.VII.51	10 mos	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	10 mos	43.449999999999996	1.122065
+279	12977	H376.VII.51	10 mos	M	10398	MD	mediodorsal nucleus of thalamus	MD	10 mos	43.449999999999996	1.0674
+280	12977	H376.VII.51	10 mos	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	10 mos	43.449999999999996	0.624394
+281	12830	H376.VIII.51	1 yrs	F	10361	AMY	amygdaloid complex	AMY	1 yrs	52.0	0.422179
+282	12830	H376.VIII.51	1 yrs	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	1 yrs	52.0	0.470398
+283	12830	H376.VIII.51	1 yrs	F	10173	DFC	dorsolateral prefrontal cortex	DFC	1 yrs	52.0	0.404298
+284	12830	H376.VIII.51	1 yrs	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	1 yrs	52.0	0.515429
+285	12830	H376.VIII.51	1 yrs	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	1 yrs	52.0	0.419792
+286	12830	H376.VIII.51	1 yrs	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	1 yrs	52.0	0.495457
+287	12830	H376.VIII.51	1 yrs	F	10194	OFC	orbital frontal cortex	OFC	1 yrs	52.0	0.433697
+288	12830	H376.VIII.51	1 yrs	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	1 yrs	52.0	0.590172
+289	12830	H376.VIII.51	1 yrs	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	1 yrs	52.0	0.555009
+290	12830	H376.VIII.51	1 yrs	F	10185	VFC	ventrolateral prefrontal cortex	VFC	1 yrs	52.0	0.419961
+291	12830	H376.VIII.51	1 yrs	F	10657	CBC	cerebellar cortex	CBC	1 yrs	52.0	0.691038
+292	12830	H376.VIII.51	1 yrs	F	10236	A1C	primary auditory cortex (core)	A1C	1 yrs	52.0	0.468647
+293	12830	H376.VIII.51	1 yrs	F	10398	MD	mediodorsal nucleus of thalamus	MD	1 yrs	52.0	0.920821
+294	12830	H376.VIII.51	1 yrs	F	10294	HIP	hippocampus (hippocampal formation)	HIP	1 yrs	52.0	0.605498
+295	12830	H376.VIII.51	1 yrs	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	1 yrs	52.0	0.550081
+296	12830	H376.VIII.51	1 yrs	F	10333	STR	striatum	STR	1 yrs	52.0	3.630926
+297	12979	H376.VIII.53	2 yrs	F	10185	VFC	ventrolateral prefrontal cortex	VFC	2 yrs	104.0	0.368615
+298	12979	H376.VIII.53	2 yrs	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	2 yrs	104.0	0.309602
+299	12979	H376.VIII.53	2 yrs	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	2 yrs	104.0	0.152668
+300	12979	H376.VIII.53	2 yrs	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	2 yrs	104.0	0.151973
+301	12979	H376.VIII.53	2 yrs	F	10398	MD	mediodorsal nucleus of thalamus	MD	2 yrs	104.0	0.028975
+302	12979	H376.VIII.53	2 yrs	F	10173	DFC	dorsolateral prefrontal cortex	DFC	2 yrs	104.0	0.444802
+303	12979	H376.VIII.53	2 yrs	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	2 yrs	104.0	0.128524
+304	12979	H376.VIII.53	2 yrs	F	10657	CBC	cerebellar cortex	CBC	2 yrs	104.0	0.129366
+305	12979	H376.VIII.53	2 yrs	F	10294	HIP	hippocampus (hippocampal formation)	HIP	2 yrs	104.0	0.08029
+306	12979	H376.VIII.53	2 yrs	F	10194	OFC	orbital frontal cortex	OFC	2 yrs	104.0	0.083683
+307	12979	H376.VIII.53	2 yrs	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	2 yrs	104.0	0.028164
+308	12979	H376.VIII.53	2 yrs	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	2 yrs	104.0	0.313701
+309	12836	H376.VIII.52	3 yrs	F	10333	STR	striatum	STR	3 yrs	156.0	0.472187
+310	12836	H376.VIII.52	3 yrs	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	3 yrs	156.0	0.440096
+311	12836	H376.VIII.52	3 yrs	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	3 yrs	156.0	0.578615
+312	12836	H376.VIII.52	3 yrs	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	3 yrs	156.0	0.35977
+313	12836	H376.VIII.52	3 yrs	F	10657	CBC	cerebellar cortex	CBC	3 yrs	156.0	0.367414
+314	12836	H376.VIII.52	3 yrs	F	10361	AMY	amygdaloid complex	AMY	3 yrs	156.0	0.486889
+315	12836	H376.VIII.52	3 yrs	F	10185	VFC	ventrolateral prefrontal cortex	VFC	3 yrs	156.0	0.510633
+316	12836	H376.VIII.52	3 yrs	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	3 yrs	156.0	0.509616
+317	12836	H376.VIII.52	3 yrs	F	10236	A1C	primary auditory cortex (core)	A1C	3 yrs	156.0	0.388591
+318	12836	H376.VIII.52	3 yrs	F	10398	MD	mediodorsal nucleus of thalamus	MD	3 yrs	156.0	0.37717
+319	12836	H376.VIII.52	3 yrs	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	3 yrs	156.0	0.584361
+320	12980	H376.VIII.54	3 yrs	M	10194	OFC	orbital frontal cortex	OFC	3 yrs	156.0	0.466302
+321	12980	H376.VIII.54	3 yrs	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	3 yrs	156.0	0.514412
+322	12980	H376.VIII.54	3 yrs	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	3 yrs	156.0	0.604678
+323	12980	H376.VIII.54	3 yrs	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	3 yrs	156.0	0.310446
+324	12980	H376.VIII.54	3 yrs	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	3 yrs	156.0	0.310986
+325	12980	H376.VIII.54	3 yrs	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	3 yrs	156.0	0.582129
+326	12980	H376.VIII.54	3 yrs	M	10236	A1C	primary auditory cortex (core)	A1C	3 yrs	156.0	0.304147
+327	12980	H376.VIII.54	3 yrs	M	10657	CBC	cerebellar cortex	CBC	3 yrs	156.0	0.3312
+328	12980	H376.VIII.54	3 yrs	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	3 yrs	156.0	0.569131
+329	12980	H376.VIII.54	3 yrs	M	10361	AMY	amygdaloid complex	AMY	3 yrs	156.0	0.681818
+330	12980	H376.VIII.54	3 yrs	M	10185	VFC	ventrolateral prefrontal cortex	VFC	3 yrs	156.0	0.363531
+331	12980	H376.VIII.54	3 yrs	M	10173	DFC	dorsolateral prefrontal cortex	DFC	3 yrs	156.0	0.253709
+332	12980	H376.VIII.54	3 yrs	M	10294	HIP	hippocampus (hippocampal formation)	HIP	3 yrs	156.0	0.427878
+333	12980	H376.VIII.54	3 yrs	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	3 yrs	156.0	0.747602
+334	12298	H376.VIII.50	4 yrs	M	10361	AMY	amygdaloid complex	AMY	4 yrs	208.0	0.730347
+335	12298	H376.VIII.50	4 yrs	M	10333	STR	striatum	STR	4 yrs	208.0	1.96233
+336	12298	H376.VIII.50	4 yrs	M	10185	VFC	ventrolateral prefrontal cortex	VFC	4 yrs	208.0	0.298537
+337	12298	H376.VIII.50	4 yrs	M	10173	DFC	dorsolateral prefrontal cortex	DFC	4 yrs	208.0	0.564463
+338	12298	H376.VIII.50	4 yrs	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	4 yrs	208.0	0.686698
+339	12298	H376.VIII.50	4 yrs	M	10657	CBC	cerebellar cortex	CBC	4 yrs	208.0	0.810827
+340	12298	H376.VIII.50	4 yrs	M	10398	MD	mediodorsal nucleus of thalamus	MD	4 yrs	208.0	0.76983
+341	12841	H376.IX.51	8 yrs	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	8 yrs	416.0	0.713047
+342	12841	H376.IX.51	8 yrs	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	8 yrs	416.0	0.455106
+343	12841	H376.IX.51	8 yrs	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	8 yrs	416.0	0.627717
+344	12841	H376.IX.51	8 yrs	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	8 yrs	416.0	0.473906
+345	12841	H376.IX.51	8 yrs	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	8 yrs	416.0	0.575574
+346	12841	H376.IX.51	8 yrs	M	10398	MD	mediodorsal nucleus of thalamus	MD	8 yrs	416.0	0.542703
+347	12841	H376.IX.51	8 yrs	M	10185	VFC	ventrolateral prefrontal cortex	VFC	8 yrs	416.0	0.808313
+348	12841	H376.IX.51	8 yrs	M	10294	HIP	hippocampus (hippocampal formation)	HIP	8 yrs	416.0	0.570097
+349	12841	H376.IX.51	8 yrs	M	10361	AMY	amygdaloid complex	AMY	8 yrs	416.0	0.609069
+350	12841	H376.IX.51	8 yrs	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	8 yrs	416.0	0.852361
+351	12841	H376.IX.51	8 yrs	M	10657	CBC	cerebellar cortex	CBC	8 yrs	416.0	0.229971
+352	12841	H376.IX.51	8 yrs	M	10173	DFC	dorsolateral prefrontal cortex	DFC	8 yrs	416.0	0.586035
+353	12841	H376.IX.51	8 yrs	M	10333	STR	striatum	STR	8 yrs	416.0	1.184783
+354	12841	H376.IX.51	8 yrs	M	10236	A1C	primary auditory cortex (core)	A1C	8 yrs	416.0	0.327251
+355	12841	H376.IX.51	8 yrs	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	8 yrs	416.0	0.348913
+356	12841	H376.IX.51	8 yrs	M	10194	OFC	orbital frontal cortex	OFC	8 yrs	416.0	0.18084
+357	12981	H376.IX.52	8 yrs	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	8 yrs	416.0	1.022516
+358	12981	H376.IX.52	8 yrs	M	10657	CBC	cerebellar cortex	CBC	8 yrs	416.0	0.289566
+359	12981	H376.IX.52	8 yrs	M	10236	A1C	primary auditory cortex (core)	A1C	8 yrs	416.0	0.33874
+360	12981	H376.IX.52	8 yrs	M	10185	VFC	ventrolateral prefrontal cortex	VFC	8 yrs	416.0	0.021276
+361	12981	H376.IX.52	8 yrs	M	10294	HIP	hippocampus (hippocampal formation)	HIP	8 yrs	416.0	0.578461
+362	12981	H376.IX.52	8 yrs	M	10361	AMY	amygdaloid complex	AMY	8 yrs	416.0	0.515034
+363	12981	H376.IX.52	8 yrs	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	8 yrs	416.0	0.298813
+364	12981	H376.IX.52	8 yrs	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	8 yrs	416.0	0.539728
+365	12981	H376.IX.52	8 yrs	M	10173	DFC	dorsolateral prefrontal cortex	DFC	8 yrs	416.0	0.453474
+366	12981	H376.IX.52	8 yrs	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	8 yrs	416.0	0.395473
+367	12981	H376.IX.52	8 yrs	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	8 yrs	416.0	0.496278
+368	12289	H376.IX.50	11 yrs	F	10185	VFC	ventrolateral prefrontal cortex	VFC	11 yrs	572.0	0.598108
+369	12289	H376.IX.50	11 yrs	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	11 yrs	572.0	0.638837
+370	12289	H376.IX.50	11 yrs	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	11 yrs	572.0	0.506437
+371	12289	H376.IX.50	11 yrs	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	11 yrs	572.0	0.82051
+372	12289	H376.IX.50	11 yrs	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	11 yrs	572.0	0.506974
+373	12289	H376.IX.50	11 yrs	F	10173	DFC	dorsolateral prefrontal cortex	DFC	11 yrs	572.0	0.621605
+374	12289	H376.IX.50	11 yrs	F	10361	AMY	amygdaloid complex	AMY	11 yrs	572.0	0.996265
+375	12289	H376.IX.50	11 yrs	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	11 yrs	572.0	0.584901
+376	12289	H376.IX.50	11 yrs	F	10657	CBC	cerebellar cortex	CBC	11 yrs	572.0	0.736834
+377	12289	H376.IX.50	11 yrs	F	10236	A1C	primary auditory cortex (core)	A1C	11 yrs	572.0	0.434175
+378	12289	H376.IX.50	11 yrs	F	10294	HIP	hippocampus (hippocampal formation)	HIP	11 yrs	572.0	0.927352
+379	12289	H376.IX.50	11 yrs	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	11 yrs	572.0	0.669508
+380	12289	H376.IX.50	11 yrs	F	10194	OFC	orbital frontal cortex	OFC	11 yrs	572.0	0.712245
+381	12289	H376.IX.50	11 yrs	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	11 yrs	572.0	0.423164
+382	12831	H376.X.51	13 yrs	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	13 yrs	676.0	0.463103
+383	12831	H376.X.51	13 yrs	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	13 yrs	676.0	0.41469
+384	12831	H376.X.51	13 yrs	F	10185	VFC	ventrolateral prefrontal cortex	VFC	13 yrs	676.0	0.738162
+385	12831	H376.X.51	13 yrs	F	10236	A1C	primary auditory cortex (core)	A1C	13 yrs	676.0	0.563042
+386	12831	H376.X.51	13 yrs	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	13 yrs	676.0	0.56497
+387	12831	H376.X.51	13 yrs	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	13 yrs	676.0	0.850842
+388	12831	H376.X.51	13 yrs	F	10657	CBC	cerebellar cortex	CBC	13 yrs	676.0	0.887934
+389	12831	H376.X.51	13 yrs	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	13 yrs	676.0	0.719944
+390	12831	H376.X.51	13 yrs	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	13 yrs	676.0	0.759781
+391	12831	H376.X.51	13 yrs	F	10173	DFC	dorsolateral prefrontal cortex	DFC	13 yrs	676.0	0.54521
+392	12831	H376.X.51	13 yrs	F	10194	OFC	orbital frontal cortex	OFC	13 yrs	676.0	0.711659
+393	12831	H376.X.51	13 yrs	F	10398	MD	mediodorsal nucleus of thalamus	MD	13 yrs	676.0	0.569943
+394	12831	H376.X.51	13 yrs	F	10361	AMY	amygdaloid complex	AMY	13 yrs	676.0	0.588819
+395	12831	H376.X.51	13 yrs	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	13 yrs	676.0	0.421073
+396	12831	H376.X.51	13 yrs	F	10294	HIP	hippocampus (hippocampal formation)	HIP	13 yrs	676.0	0.820536
+397	12831	H376.X.51	13 yrs	F	10333	STR	striatum	STR	13 yrs	676.0	1.529877
+398	12299	H376.X.50	15 yrs	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	15 yrs	780.0	0.571514
+399	12299	H376.X.50	15 yrs	M	10657	CBC	cerebellar cortex	CBC	15 yrs	780.0	0.821466
+400	12299	H376.X.50	15 yrs	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	15 yrs	780.0	0.569132
+401	12299	H376.X.50	15 yrs	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	15 yrs	780.0	0.828248
+402	12299	H376.X.50	15 yrs	M	10361	AMY	amygdaloid complex	AMY	15 yrs	780.0	0.978243
+403	12984	H376.X.53	18 yrs	M	10294	HIP	hippocampus (hippocampal formation)	HIP	18 yrs	936.0	0.06074
+404	12984	H376.X.53	18 yrs	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	18 yrs	936.0	0.316984
+405	12984	H376.X.53	18 yrs	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	18 yrs	936.0	0.433925
+406	12984	H376.X.53	18 yrs	M	10236	A1C	primary auditory cortex (core)	A1C	18 yrs	936.0	0.127561
+407	12984	H376.X.53	18 yrs	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	18 yrs	936.0	0.296805
+408	12984	H376.X.53	18 yrs	M	10185	VFC	ventrolateral prefrontal cortex	VFC	18 yrs	936.0	0.416017
+409	12984	H376.X.53	18 yrs	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	18 yrs	936.0	0.461243
+410	12984	H376.X.53	18 yrs	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	18 yrs	936.0	0.337098
+411	12984	H376.X.53	18 yrs	M	10173	DFC	dorsolateral prefrontal cortex	DFC	18 yrs	936.0	0.403149
+412	12984	H376.X.53	18 yrs	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	18 yrs	936.0	0.361284
+413	12984	H376.X.53	18 yrs	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	18 yrs	936.0	0.44289
+414	12984	H376.X.53	18 yrs	M	10194	OFC	orbital frontal cortex	OFC	18 yrs	936.0	0.330714
+415	12984	H376.X.53	18 yrs	M	10657	CBC	cerebellar cortex	CBC	18 yrs	936.0	0.452744
+416	12832	H376.X.52	19 yrs	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	19 yrs	988.0	0.349896
+417	12832	H376.X.52	19 yrs	F	10657	CBC	cerebellar cortex	CBC	19 yrs	988.0	0.492322
+418	12832	H376.X.52	19 yrs	F	10173	DFC	dorsolateral prefrontal cortex	DFC	19 yrs	988.0	0.303431
+419	12832	H376.X.52	19 yrs	F	10361	AMY	amygdaloid complex	AMY	19 yrs	988.0	0.264399
+420	12832	H376.X.52	19 yrs	F	10194	OFC	orbital frontal cortex	OFC	19 yrs	988.0	0.267706
+421	12832	H376.X.52	19 yrs	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	19 yrs	988.0	0.284222
+422	12832	H376.X.52	19 yrs	F	10333	STR	striatum	STR	19 yrs	988.0	1.611769
+423	12832	H376.X.52	19 yrs	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	19 yrs	988.0	0.454967
+424	12832	H376.X.52	19 yrs	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	19 yrs	988.0	0.369267
+425	12832	H376.X.52	19 yrs	F	10294	HIP	hippocampus (hippocampal formation)	HIP	19 yrs	988.0	0.273075
+426	12832	H376.X.52	19 yrs	F	10236	A1C	primary auditory cortex (core)	A1C	19 yrs	988.0	0.556832
+427	12832	H376.X.52	19 yrs	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	19 yrs	988.0	0.233957
+428	12832	H376.X.52	19 yrs	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	19 yrs	988.0	0.377495
+429	12832	H376.X.52	19 yrs	F	10185	VFC	ventrolateral prefrontal cortex	VFC	19 yrs	988.0	0.307454
+430	12832	H376.X.52	19 yrs	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	19 yrs	988.0	0.413156
+431	12832	H376.X.52	19 yrs	F	10398	MD	mediodorsal nucleus of thalamus	MD	19 yrs	988.0	0.436026
+432	13057	H376.XI.60	21 yrs	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	21 yrs	1092.0	0.275569
+433	13057	H376.XI.60	21 yrs	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	21 yrs	1092.0	0.22667
+434	13057	H376.XI.60	21 yrs	F	10236	A1C	primary auditory cortex (core)	A1C	21 yrs	1092.0	0.318953
+435	13057	H376.XI.60	21 yrs	F	10173	DFC	dorsolateral prefrontal cortex	DFC	21 yrs	1092.0	0.626111
+436	13057	H376.XI.60	21 yrs	F	10361	AMY	amygdaloid complex	AMY	21 yrs	1092.0	0.342559
+437	13057	H376.XI.60	21 yrs	F	10398	MD	mediodorsal nucleus of thalamus	MD	21 yrs	1092.0	0.873231
+438	13057	H376.XI.60	21 yrs	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	21 yrs	1092.0	0.40562
+439	13057	H376.XI.60	21 yrs	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	21 yrs	1092.0	0.25003
+440	13057	H376.XI.60	21 yrs	F	10185	VFC	ventrolateral prefrontal cortex	VFC	21 yrs	1092.0	0.357411
+441	13057	H376.XI.60	21 yrs	F	10657	CBC	cerebellar cortex	CBC	21 yrs	1092.0	0.668729
+442	13057	H376.XI.60	21 yrs	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	21 yrs	1092.0	0.406455
+443	13057	H376.XI.60	21 yrs	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	21 yrs	1092.0	0.46482
+444	13057	H376.XI.60	21 yrs	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	21 yrs	1092.0	0.315311
+445	13057	H376.XI.60	21 yrs	F	10294	HIP	hippocampus (hippocampal formation)	HIP	21 yrs	1092.0	0.537518
+446	13057	H376.XI.60	21 yrs	F	10333	STR	striatum	STR	21 yrs	1092.0	1.041132
+447	13057	H376.XI.60	21 yrs	F	10194	OFC	orbital frontal cortex	OFC	21 yrs	1092.0	0.356451
+448	12300	H376.XI.50	23 yrs	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	23 yrs	1196.0	0.552328
+449	12300	H376.XI.50	23 yrs	M	10361	AMY	amygdaloid complex	AMY	23 yrs	1196.0	0.369256
+450	12300	H376.XI.50	23 yrs	M	10194	OFC	orbital frontal cortex	OFC	23 yrs	1196.0	0.443404
+451	12300	H376.XI.50	23 yrs	M	10398	MD	mediodorsal nucleus of thalamus	MD	23 yrs	1196.0	0.344539
+452	12300	H376.XI.50	23 yrs	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	23 yrs	1196.0	0.396003
+453	12300	H376.XI.50	23 yrs	M	10185	VFC	ventrolateral prefrontal cortex	VFC	23 yrs	1196.0	0.303564
+454	12300	H376.XI.50	23 yrs	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	23 yrs	1196.0	0.411064
+455	12300	H376.XI.50	23 yrs	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	23 yrs	1196.0	0.373675
+456	12300	H376.XI.50	23 yrs	M	10294	HIP	hippocampus (hippocampal formation)	HIP	23 yrs	1196.0	0.409158
+457	12300	H376.XI.50	23 yrs	M	10657	CBC	cerebellar cortex	CBC	23 yrs	1196.0	0.459252
+458	12300	H376.XI.50	23 yrs	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	23 yrs	1196.0	0.401867
+459	12300	H376.XI.50	23 yrs	M	10236	A1C	primary auditory cortex (core)	A1C	23 yrs	1196.0	0.285248
+460	12300	H376.XI.50	23 yrs	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	23 yrs	1196.0	0.314259
+461	12300	H376.XI.50	23 yrs	M	10333	STR	striatum	STR	23 yrs	1196.0	0.799019
+462	12290	H376.XI.52	30 yrs	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	30 yrs	1560.0	0.325705
+463	12290	H376.XI.52	30 yrs	F	10333	STR	striatum	STR	30 yrs	1560.0	0.665304
+464	12290	H376.XI.52	30 yrs	F	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	30 yrs	1560.0	0.380627
+465	12290	H376.XI.52	30 yrs	F	10194	OFC	orbital frontal cortex	OFC	30 yrs	1560.0	0.226706
+466	12290	H376.XI.52	30 yrs	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	30 yrs	1560.0	0.210137
+467	12290	H376.XI.52	30 yrs	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	30 yrs	1560.0	0.262216
+468	12290	H376.XI.52	30 yrs	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	30 yrs	1560.0	0.339528
+469	12290	H376.XI.52	30 yrs	F	10398	MD	mediodorsal nucleus of thalamus	MD	30 yrs	1560.0	0.372053
+470	12290	H376.XI.52	30 yrs	F	10294	HIP	hippocampus (hippocampal formation)	HIP	30 yrs	1560.0	0.45045
+471	12290	H376.XI.52	30 yrs	F	10236	A1C	primary auditory cortex (core)	A1C	30 yrs	1560.0	0.260046
+472	12290	H376.XI.52	30 yrs	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	30 yrs	1560.0	0.270976
+473	12290	H376.XI.52	30 yrs	F	10173	DFC	dorsolateral prefrontal cortex	DFC	30 yrs	1560.0	0.338814
+474	12290	H376.XI.52	30 yrs	F	10361	AMY	amygdaloid complex	AMY	30 yrs	1560.0	0.417867
+475	12290	H376.XI.52	30 yrs	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	30 yrs	1560.0	0.378922
+476	12290	H376.XI.52	30 yrs	F	10185	VFC	ventrolateral prefrontal cortex	VFC	30 yrs	1560.0	0.308497
+477	12290	H376.XI.52	30 yrs	F	10657	CBC	cerebellar cortex	CBC	30 yrs	1560.0	0.402117
+478	12302	H376.XI.53	36 yrs	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	36 yrs	1872.0	0.392445
+479	12302	H376.XI.53	36 yrs	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	36 yrs	1872.0	0.397138
+480	12302	H376.XI.53	36 yrs	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	36 yrs	1872.0	0.359825
+481	12302	H376.XI.53	36 yrs	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	36 yrs	1872.0	0.39905
+482	12302	H376.XI.53	36 yrs	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	36 yrs	1872.0	0.23715
+483	12302	H376.XI.53	36 yrs	M	10361	AMY	amygdaloid complex	AMY	36 yrs	1872.0	0.370369
+484	12302	H376.XI.53	36 yrs	M	10194	OFC	orbital frontal cortex	OFC	36 yrs	1872.0	0.235703
+485	12302	H376.XI.53	36 yrs	M	10185	VFC	ventrolateral prefrontal cortex	VFC	36 yrs	1872.0	0.270683
+486	12302	H376.XI.53	36 yrs	M	10173	DFC	dorsolateral prefrontal cortex	DFC	36 yrs	1872.0	0.370878
+487	12302	H376.XI.53	36 yrs	M	10236	A1C	primary auditory cortex (core)	A1C	36 yrs	1872.0	0.322744
+488	12302	H376.XI.53	36 yrs	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	36 yrs	1872.0	0.270881
+489	12302	H376.XI.53	36 yrs	M	10657	CBC	cerebellar cortex	CBC	36 yrs	1872.0	0.421615
+490	12302	H376.XI.53	36 yrs	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	36 yrs	1872.0	0.265669
+491	12302	H376.XI.53	36 yrs	M	10294	HIP	hippocampus (hippocampal formation)	HIP	36 yrs	1872.0	0.493186
+492	12302	H376.XI.53	36 yrs	M	10333	STR	striatum	STR	36 yrs	1872.0	1.109812
+493	12302	H376.XI.53	36 yrs	M	10398	MD	mediodorsal nucleus of thalamus	MD	36 yrs	1872.0	0.584008
+494	12303	H376.XI.54	37 yrs	M	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	37 yrs	1924.0	0.433919
+495	12303	H376.XI.54	37 yrs	M	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	37 yrs	1924.0	0.681489
+496	12303	H376.XI.54	37 yrs	M	10657	CBC	cerebellar cortex	CBC	37 yrs	1924.0	0.603301
+497	12303	H376.XI.54	37 yrs	M	10294	HIP	hippocampus (hippocampal formation)	HIP	37 yrs	1924.0	0.882913
+498	12303	H376.XI.54	37 yrs	M	10225	IPC	posteroventral (inferior) parietal cortex	IPC	37 yrs	1924.0	0.523084
+499	12303	H376.XI.54	37 yrs	M	10398	MD	mediodorsal nucleus of thalamus	MD	37 yrs	1924.0	0.537684
+500	12303	H376.XI.54	37 yrs	M	10173	DFC	dorsolateral prefrontal cortex	DFC	37 yrs	1924.0	0.642184
+501	12303	H376.XI.54	37 yrs	M	10185	VFC	ventrolateral prefrontal cortex	VFC	37 yrs	1924.0	0.476549
+502	12303	H376.XI.54	37 yrs	M	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	37 yrs	1924.0	0.849853
+503	12303	H376.XI.54	37 yrs	M	10236	A1C	primary auditory cortex (core)	A1C	37 yrs	1924.0	0.350523
+504	12303	H376.XI.54	37 yrs	M	10163	M1C	primary motor cortex (area M1, area 4)	M1C	37 yrs	1924.0	0.619327
+505	12303	H376.XI.54	37 yrs	M	10194	OFC	orbital frontal cortex	OFC	37 yrs	1924.0	0.539422
+506	12303	H376.XI.54	37 yrs	M	10333	STR	striatum	STR	37 yrs	1924.0	1.488032
+507	12303	H376.XI.54	37 yrs	M	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	37 yrs	1924.0	0.358451
+508	12303	H376.XI.54	37 yrs	M	10361	AMY	amygdaloid complex	AMY	37 yrs	1924.0	0.8602
+509	12303	H376.XI.54	37 yrs	M	10278	MFC	anterior (rostral) cingulate (medial prefrontal) cortex	MFC	37 yrs	1924.0	1.055889
+510	12304	H376.XI.56	40 yrs	F	10173	DFC	dorsolateral prefrontal cortex	DFC	40 yrs	2080.0	0.264217
+511	12304	H376.XI.56	40 yrs	F	10252	ITC	inferolateral temporal cortex (area TEv, area 20)	ITC	40 yrs	2080.0	0.329448
+512	12304	H376.XI.56	40 yrs	F	10185	VFC	ventrolateral prefrontal cortex	VFC	40 yrs	2080.0	0.428119
+513	12304	H376.XI.56	40 yrs	F	10398	MD	mediodorsal nucleus of thalamus	MD	40 yrs	2080.0	0.564992
+514	12304	H376.XI.56	40 yrs	F	10361	AMY	amygdaloid complex	AMY	40 yrs	2080.0	0.354238
+515	12304	H376.XI.56	40 yrs	F	10236	A1C	primary auditory cortex (core)	A1C	40 yrs	2080.0	0.178141
+516	12304	H376.XI.56	40 yrs	F	10657	CBC	cerebellar cortex	CBC	40 yrs	2080.0	0.679544
+517	12304	H376.XI.56	40 yrs	F	10269	V1C	primary visual cortex (striate cortex, area V1/17)	V1C	40 yrs	2080.0	0.551854
+518	12304	H376.XI.56	40 yrs	F	10194	OFC	orbital frontal cortex	OFC	40 yrs	2080.0	0.295448
+519	12304	H376.XI.56	40 yrs	F	10243	STC	posterior (caudal) superior temporal cortex (area 22c)	STC	40 yrs	2080.0	0.307809
+520	12304	H376.XI.56	40 yrs	F	10225	IPC	posteroventral (inferior) parietal cortex	IPC	40 yrs	2080.0	0.363928
+521	12304	H376.XI.56	40 yrs	F	10163	M1C	primary motor cortex (area M1, area 4)	M1C	40 yrs	2080.0	0.151608
+522	12304	H376.XI.56	40 yrs	F	10294	HIP	hippocampus (hippocampal formation)	HIP	40 yrs	2080.0	0.345855
+523	12304	H376.XI.56	40 yrs	F	10333	STR	striatum	STR	40 yrs	2080.0	0.605585
+524	12304	H376.XI.56	40 yrs	F	10209	S1C	primary somatosensory cortex (area S1, areas 3,1,2)	S1C	40 yrs	2080.0	0.205231

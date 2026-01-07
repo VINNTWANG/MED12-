@@ -1,0 +1,31 @@
+name,clinical_significance,condition
+p.Ala2Gly,Uncertain significance,FG syndrome
+p.Ala2Val,Uncertain significance,MED12-related disorder
+p.Ala2,Likely benign,N/A
+p.Gly5Arg,Uncertain significance,Familial thoracic aortic aneurysm and aortic dissection
+p.Gly5Ala,Uncertain significance,Familial thoracic aortic aneurysm and aortic dissection
+p.Gly5,Likely benign,FG syndrome
+p.Ile6Leu,Uncertain significance,not provided
+p.Tyr9,Likely benign,N/A
+p.His11Gln,Uncertain significance,N/A
+p.His11,Likely benign,FG syndrome
+p.Arg12Trp,Uncertain significance,not provided
+p.Pro13Ser,Uncertain significance,FG syndrome
+p.Lys15Asn,Uncertain significance,Familial thoracic aortic aneurysm and aortic dissection
+p.Arg16,Likely benign,N/A
+p.Gly20,Likely benign,FG syndrome
+p.Pro22,Likely benign,Familial thoracic aortic aneurysm and aortic dissection
+p.Pro22,Likely benign,FG syndrome
+p.Val24Phe,Uncertain significance,not provided
+p.Val24Ile,Uncertain significance,FG syndrome
+p.Val24,Likely benign,Familial thoracic aortic aneurysm and aortic dissection
+p.Tyr25His,Uncertain significance,not provided
+p.Tyr25,Likely benign,FG syndrome
+p.Pro26Ala,Uncertain significance,FG syndrome
+p.Pro26,Likely benign,MED12-related disorder
+p.Gln27,Likely benign,Familial thoracic aortic aneurysm and aortic dissection
+p.Asp28Asn,Conflicting,N/A
+p.Asp28,Likely benign,Familial thoracic aortic aneurysm and aortic dissection
+p.Pro29Thr,Uncertain significance,N/A
+p.Lys30Arg,Uncertain significance,N/A
+p.Gln31His,Likely pathogenic,not provided

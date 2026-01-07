@@ -1,0 +1,568 @@
+gene	cell_type	expr
+MED13	Adipocytes	47.7
+MED13	Alveolar cells type 1	50.9
+MED13	Alveolar cells type 2	51.1
+MED13	Astrocytes	102.2
+MED13	B-cells	41.1
+MED13	Basal keratinocytes	63.3
+MED13	Basal prostatic cells	47.7
+MED13	Basal respiratory cells	22.7
+MED13	Basal squamous epithelial cells	45.9
+MED13	Bipolar cells	40.8
+MED13	Breast glandular cells	42.5
+MED13	Breast myoepithelial cells	27.2
+MED13	Cardiomyocytes	37.0
+MED13	Cholangiocytes	43.9
+MED13	Ciliated cells	35.8
+MED13	Club cells	34.8
+MED13	Collecting duct cells	21.4
+MED13	Cone photoreceptor cells	27.2
+MED13	Cytotrophoblasts	19.1
+MED13	dendritic cells	76.5
+MED13	Distal enterocytes	48.6
+MED13	Distal tubular cells	15.4
+MED13	Ductal cells	17.4
+MED13	Early spermatids	51.8
+MED13	Endometrial stromal cells	57.0
+MED13	Endothelial cells	43.2
+MED13	Enteroendocrine cells	37.3
+MED13	Erythroid cells	45.2
+MED13	Excitatory neurons	93.7
+MED13	Exocrine glandular cells	20.8
+MED13	Extravillous trophoblasts	12.1
+MED13	Fibroblasts	41.2
+MED13	Gastric mucus-secreting cells	31.8
+MED13	Glandular and luminal cells	67.5
+MED13	granulocytes	44.1
+MED13	Granulosa cells	30.6
+MED13	Hepatocytes	43.5
+MED13	Hofbauer cells	21.6
+MED13	Horizontal cells	50.4
+MED13	Inhibitory neurons	102.7
+MED13	Intestinal goblet cells	41.0
+MED13	Ionocytes	27.2
+MED13	Kupffer cells	33.9
+MED13	Langerhans cells	78.0
+MED13	Late spermatids	58.9
+MED13	Leydig cells	29.7
+MED13	Lymphatic endothelial cells	36.6
+MED13	Macrophages	56.8
+MED13	Melanocytes	39.5
+MED13	Mesothelial cells	26.0
+MED13	Microglial cells	85.0
+MED13	monocytes	100.2
+MED13	Mucus glandular cells	65.4
+MED13	Muller glia cells	33.6
+MED13	NK-cells	50.3
+MED13	Oligodendrocyte precursor cells	126.9
+MED13	Oligodendrocytes	127.2
+MED13	Oocytes	11.0
+MED13	Ovarian stromal cells	20.0
+MED13	Pancreatic endocrine cells	8.5
+MED13	Paneth cells	34.6
+MED13	Peritubular cells	33.1
+MED13	Plasma cells	32.5
+MED13	Prostatic glandular cells	38.6
+MED13	Proximal enterocytes	27.1
+MED13	Proximal tubular cells	17.7
+MED13	Rod photoreceptor cells	41.0
+MED13	Salivary duct cells	64.8
+MED13	Schwann cells	65.8
+MED13	Secretory cells	36.3
+MED13	Serous glandular cells	46.6
+MED13	Sertoli cells	40.8
+MED13	Skeletal myocytes	82.0
+MED13	Smooth muscle cells	38.3
+MED13	Spermatocytes	48.8
+MED13	Spermatogonia	17.6
+MED13	Squamous epithelial cells	46.6
+MED13	Suprabasal keratinocytes	61.7
+MED13	Syncytiotrophoblasts	48.8
+MED13	T-cells	43.4
+MED13	Undifferentiated cells	25.4
+CCNC	Adipocytes	36.9
+CCNC	Alveolar cells type 1	47.6
+CCNC	Alveolar cells type 2	66.7
+CCNC	Astrocytes	24.2
+CCNC	B-cells	39.0
+CCNC	Basal keratinocytes	63.6
+CCNC	Basal prostatic cells	36.3
+CCNC	Basal respiratory cells	56.2
+CCNC	Basal squamous epithelial cells	49.0
+CCNC	Bipolar cells	31.3
+CCNC	Breast glandular cells	56.3
+CCNC	Breast myoepithelial cells	28.3
+CCNC	Cardiomyocytes	18.6
+CCNC	Cholangiocytes	89.7
+CCNC	Ciliated cells	34.6
+CCNC	Club cells	49.7
+CCNC	Collecting duct cells	15.6
+CCNC	Cone photoreceptor cells	30.6
+CCNC	Cytotrophoblasts	112.6
+CCNC	dendritic cells	57.0
+CCNC	Distal enterocytes	38.0
+CCNC	Distal tubular cells	79.9
+CCNC	Ductal cells	108.6
+CCNC	Early spermatids	59.6
+CCNC	Endometrial stromal cells	25.3
+CCNC	Endothelial cells	40.5
+CCNC	Enteroendocrine cells	39.1
+CCNC	Erythroid cells	40.6
+CCNC	Excitatory neurons	62.0
+CCNC	Exocrine glandular cells	139.3
+CCNC	Extravillous trophoblasts	95.4
+CCNC	Fibroblasts	33.3
+CCNC	Gastric mucus-secreting cells	38.9
+CCNC	Glandular and luminal cells	40.1
+CCNC	granulocytes	38.1
+CCNC	Granulosa cells	16.5
+CCNC	Hepatocytes	60.8
+CCNC	Hofbauer cells	35.8
+CCNC	Horizontal cells	37.8
+CCNC	Inhibitory neurons	54.2
+CCNC	Intestinal goblet cells	38.1
+CCNC	Ionocytes	52.3
+CCNC	Kupffer cells	40.2
+CCNC	Langerhans cells	53.8
+CCNC	Late spermatids	40.0
+CCNC	Leydig cells	21.6
+CCNC	Lymphatic endothelial cells	28.6
+CCNC	Macrophages	30.5
+CCNC	Melanocytes	37.8
+CCNC	Mesothelial cells	37.2
+CCNC	Microglial cells	23.3
+CCNC	monocytes	36.0
+CCNC	Mucus glandular cells	57.0
+CCNC	Muller glia cells	58.5
+CCNC	NK-cells	39.0
+CCNC	Oligodendrocyte precursor cells	49.5
+CCNC	Oligodendrocytes	37.6
+CCNC	Oocytes	23.5
+CCNC	Ovarian stromal cells	25.5
+CCNC	Pancreatic endocrine cells	144.3
+CCNC	Paneth cells	34.5
+CCNC	Peritubular cells	23.9
+CCNC	Plasma cells	126.0
+CCNC	Prostatic glandular cells	59.5
+CCNC	Proximal enterocytes	36.0
+CCNC	Proximal tubular cells	121.3
+CCNC	Rod photoreceptor cells	38.8
+CCNC	Salivary duct cells	30.4
+CCNC	Schwann cells	32.3
+CCNC	Secretory cells	57.7
+CCNC	Serous glandular cells	82.5
+CCNC	Sertoli cells	24.5
+CCNC	Skeletal myocytes	14.6
+CCNC	Smooth muscle cells	29.0
+CCNC	Spermatocytes	58.9
+CCNC	Spermatogonia	18.0
+CCNC	Squamous epithelial cells	60.9
+CCNC	Suprabasal keratinocytes	61.0
+CCNC	Syncytiotrophoblasts	182.3
+CCNC	T-cells	38.2
+CCNC	Undifferentiated cells	49.8
+MED13L	Adipocytes	96.8
+MED13L	Alveolar cells type 1	46.4
+MED13L	Alveolar cells type 2	61.5
+MED13L	Astrocytes	288.3
+MED13L	B-cells	63.6
+MED13L	Basal keratinocytes	99.9
+MED13L	Basal prostatic cells	56.8
+MED13L	Basal respiratory cells	30.5
+MED13L	Basal squamous epithelial cells	77.8
+MED13L	Bipolar cells	56.6
+MED13L	Breast glandular cells	55.7
+MED13L	Breast myoepithelial cells	43.1
+MED13L	Cardiomyocytes	44.0
+MED13L	Cholangiocytes	26.7
+MED13L	Ciliated cells	38.8
+MED13L	Club cells	48.5
+MED13L	Collecting duct cells	38.9
+MED13L	Cone photoreceptor cells	51.0
+MED13L	Cytotrophoblasts	12.0
+MED13L	dendritic cells	121.3
+MED13L	Distal enterocytes	36.0
+MED13L	Distal tubular cells	12.3
+MED13L	Ductal cells	18.9
+MED13L	Early spermatids	105.9
+MED13L	Endometrial stromal cells	127.9
+MED13L	Endothelial cells	85.0
+MED13L	Enteroendocrine cells	33.9
+MED13L	Erythroid cells	52.7
+MED13L	Excitatory neurons	301.0
+MED13L	Exocrine glandular cells	39.0
+MED13L	Extravillous trophoblasts	29.3
+MED13L	Fibroblasts	73.1
+MED13L	Gastric mucus-secreting cells	38.9
+MED13L	Glandular and luminal cells	108.4
+MED13L	granulocytes	32.5
+MED13L	Granulosa cells	58.7
+MED13L	Hepatocytes	27.4
+MED13L	Hofbauer cells	37.4
+MED13L	Horizontal cells	105.1
+MED13L	Inhibitory neurons	307.4
+MED13L	Intestinal goblet cells	43.8
+MED13L	Ionocytes	37.6
+MED13L	Kupffer cells	60.2
+MED13L	Langerhans cells	81.7
+MED13L	Late spermatids	44.8
+MED13L	Leydig cells	117.8
+MED13L	Lymphatic endothelial cells	52.6
+MED13L	Macrophages	87.9
+MED13L	Melanocytes	60.1
+MED13L	Mesothelial cells	61.0
+MED13L	Microglial cells	408.0
+MED13L	monocytes	204.9
+MED13L	Mucus glandular cells	121.8
+MED13L	Muller glia cells	25.3
+MED13L	NK-cells	41.1
+MED13L	Oligodendrocyte precursor cells	331.1
+MED13L	Oligodendrocytes	284.3
+MED13L	Oocytes	8.8
+MED13L	Ovarian stromal cells	42.0
+MED13L	Pancreatic endocrine cells	13.6
+MED13L	Paneth cells	28.8
+MED13L	Peritubular cells	73.3
+MED13L	Plasma cells	85.5
+MED13L	Prostatic glandular cells	53.6
+MED13L	Proximal enterocytes	25.4
+MED13L	Proximal tubular cells	12.6
+MED13L	Rod photoreceptor cells	74.1
+MED13L	Salivary duct cells	101.9
+MED13L	Schwann cells	64.8
+MED13L	Secretory cells	32.2
+MED13L	Serous glandular cells	66.8
+MED13L	Sertoli cells	51.7
+MED13L	Skeletal myocytes	115.1
+MED13L	Smooth muscle cells	73.0
+MED13L	Spermatocytes	25.0
+MED13L	Spermatogonia	26.4
+MED13L	Squamous epithelial cells	43.3
+MED13L	Suprabasal keratinocytes	85.7
+MED13L	Syncytiotrophoblasts	18.9
+MED13L	T-cells	42.9
+MED13L	Undifferentiated cells	30.2
+CDK8	Adipocytes	5.8
+CDK8	Alveolar cells type 1	11.4
+CDK8	Alveolar cells type 2	6.4
+CDK8	Astrocytes	60.4
+CDK8	B-cells	10.6
+CDK8	Basal keratinocytes	14.6
+CDK8	Basal prostatic cells	7.7
+CDK8	Basal respiratory cells	6.1
+CDK8	Basal squamous epithelial cells	10.2
+CDK8	Bipolar cells	18.4
+CDK8	Breast glandular cells	6.0
+CDK8	Breast myoepithelial cells	4.7
+CDK8	Cardiomyocytes	6.7
+CDK8	Cholangiocytes	7.6
+CDK8	Ciliated cells	7.2
+CDK8	Club cells	9.7
+CDK8	Collecting duct cells	5.8
+CDK8	Cone photoreceptor cells	22.1
+CDK8	Cytotrophoblasts	8.2
+CDK8	dendritic cells	7.7
+CDK8	Distal enterocytes	10.9
+CDK8	Distal tubular cells	12.3
+CDK8	Ductal cells	8.2
+CDK8	Early spermatids	52.6
+CDK8	Endometrial stromal cells	7.1
+CDK8	Endothelial cells	6.1
+CDK8	Enteroendocrine cells	13.1
+CDK8	Erythroid cells	11.1
+CDK8	Excitatory neurons	114.6
+CDK8	Exocrine glandular cells	9.2
+CDK8	Extravillous trophoblasts	9.6
+CDK8	Fibroblasts	8.5
+CDK8	Gastric mucus-secreting cells	14.7
+CDK8	Glandular and luminal cells	6.9
+CDK8	granulocytes	19.5
+CDK8	Granulosa cells	6.0
+CDK8	Hepatocytes	7.7
+CDK8	Hofbauer cells	7.7
+CDK8	Horizontal cells	11.3
+CDK8	Inhibitory neurons	167.9
+CDK8	Intestinal goblet cells	9.6
+CDK8	Ionocytes	7.0
+CDK8	Kupffer cells	7.1
+CDK8	Langerhans cells	13.0
+CDK8	Late spermatids	106.8
+CDK8	Leydig cells	7.4
+CDK8	Lymphatic endothelial cells	2.5
+CDK8	Macrophages	7.6
+CDK8	Melanocytes	10.3
+CDK8	Mesothelial cells	8.2
+CDK8	Microglial cells	55.5
+CDK8	monocytes	5.4
+CDK8	Mucus glandular cells	8.4
+CDK8	Muller glia cells	8.4
+CDK8	NK-cells	8.1
+CDK8	Oligodendrocyte precursor cells	140.1
+CDK8	Oligodendrocytes	85.6
+CDK8	Oocytes	10.3
+CDK8	Ovarian stromal cells	3.0
+CDK8	Pancreatic endocrine cells	11.9
+CDK8	Paneth cells	10.9
+CDK8	Peritubular cells	8.4
+CDK8	Plasma cells	13.2
+CDK8	Prostatic glandular cells	6.7
+CDK8	Proximal enterocytes	16.5
+CDK8	Proximal tubular cells	16.1
+CDK8	Rod photoreceptor cells	15.3
+CDK8	Salivary duct cells	8.3
+CDK8	Schwann cells	3.7
+CDK8	Secretory cells	4.0
+CDK8	Serous glandular cells	12.5
+CDK8	Sertoli cells	2.7
+CDK8	Skeletal myocytes	4.9
+CDK8	Smooth muscle cells	8.3
+CDK8	Spermatocytes	33.2
+CDK8	Spermatogonia	14.4
+CDK8	Squamous epithelial cells	12.8
+CDK8	Suprabasal keratinocytes	16.7
+CDK8	Syncytiotrophoblasts	8.3
+CDK8	T-cells	9.8
+CDK8	Undifferentiated cells	13.0
+MED12L	Adipocytes	0.0
+MED12L	Alveolar cells type 1	0.0
+MED12L	Alveolar cells type 2	0.2
+MED12L	Astrocytes	363.5
+MED12L	B-cells	1.3
+MED12L	Basal keratinocytes	1.4
+MED12L	Basal prostatic cells	0.7
+MED12L	Basal respiratory cells	0.4
+MED12L	Basal squamous epithelial cells	1.1
+MED12L	Bipolar cells	11.2
+MED12L	Breast glandular cells	0.3
+MED12L	Breast myoepithelial cells	0.4
+MED12L	Cardiomyocytes	0.0
+MED12L	Cholangiocytes	0.0
+MED12L	Ciliated cells	0.6
+MED12L	Club cells	0.4
+MED12L	Collecting duct cells	1.9
+MED12L	Cone photoreceptor cells	3.4
+MED12L	Cytotrophoblasts	18.1
+MED12L	dendritic cells	6.5
+MED12L	Distal enterocytes	0.0
+MED12L	Distal tubular cells	3.1
+MED12L	Ductal cells	0.1
+MED12L	Early spermatids	14.3
+MED12L	Endometrial stromal cells	0.3
+MED12L	Endothelial cells	0.2
+MED12L	Enteroendocrine cells	0.6
+MED12L	Erythroid cells	11.6
+MED12L	Excitatory neurons	292.6
+MED12L	Exocrine glandular cells	0.3
+MED12L	Extravillous trophoblasts	0.6
+MED12L	Fibroblasts	0.9
+MED12L	Gastric mucus-secreting cells	0.0
+MED12L	Glandular and luminal cells	0.2
+MED12L	granulocytes	0.2
+MED12L	Granulosa cells	1.2
+MED12L	Hepatocytes	0.0
+MED12L	Hofbauer cells	0.6
+MED12L	Horizontal cells	18.3
+MED12L	Inhibitory neurons	115.6
+MED12L	Intestinal goblet cells	0.0
+MED12L	Ionocytes	0.0
+MED12L	Kupffer cells	0.9
+MED12L	Langerhans cells	0.5
+MED12L	Late spermatids	7.8
+MED12L	Leydig cells	1.0
+MED12L	Lymphatic endothelial cells	0.0
+MED12L	Macrophages	1.6
+MED12L	Melanocytes	0.0
+MED12L	Mesothelial cells	0.2
+MED12L	Microglial cells	50.1
+MED12L	monocytes	0.7
+MED12L	Mucus glandular cells	0.7
+MED12L	Muller glia cells	25.9
+MED12L	NK-cells	0.4
+MED12L	Oligodendrocyte precursor cells	211.8
+MED12L	Oligodendrocytes	8.9
+MED12L	Oocytes	10.3
+MED12L	Ovarian stromal cells	0.2
+MED12L	Pancreatic endocrine cells	0.0
+MED12L	Paneth cells	0.0
+MED12L	Peritubular cells	0.0
+MED12L	Plasma cells	0.7
+MED12L	Prostatic glandular cells	0.5
+MED12L	Proximal enterocytes	0.0
+MED12L	Proximal tubular cells	0.7
+MED12L	Rod photoreceptor cells	1.4
+MED12L	Salivary duct cells	2.3
+MED12L	Schwann cells	1.5
+MED12L	Secretory cells	0.2
+MED12L	Serous glandular cells	0.4
+MED12L	Sertoli cells	0.0
+MED12L	Skeletal myocytes	1.0
+MED12L	Smooth muscle cells	0.5
+MED12L	Spermatocytes	6.9
+MED12L	Spermatogonia	4.6
+MED12L	Squamous epithelial cells	0.3
+MED12L	Suprabasal keratinocytes	0.5
+MED12L	Syncytiotrophoblasts	24.2
+MED12L	T-cells	0.6
+MED12L	Undifferentiated cells	0.1
+CDK19	Adipocytes	16.1
+CDK19	Alveolar cells type 1	3.7
+CDK19	Alveolar cells type 2	10.4
+CDK19	Astrocytes	48.0
+CDK19	B-cells	22.1
+CDK19	Basal keratinocytes	11.6
+CDK19	Basal prostatic cells	9.1
+CDK19	Basal respiratory cells	7.1
+CDK19	Basal squamous epithelial cells	11.7
+CDK19	Bipolar cells	14.5
+CDK19	Breast glandular cells	13.5
+CDK19	Breast myoepithelial cells	9.7
+CDK19	Cardiomyocytes	5.4
+CDK19	Cholangiocytes	26.7
+CDK19	Ciliated cells	9.6
+CDK19	Club cells	13.0
+CDK19	Collecting duct cells	13.6
+CDK19	Cone photoreceptor cells	8.5
+CDK19	Cytotrophoblasts	6.9
+CDK19	dendritic cells	18.9
+CDK19	Distal enterocytes	19.1
+CDK19	Distal tubular cells	3.1
+CDK19	Ductal cells	11.1
+CDK19	Early spermatids	87.9
+CDK19	Endometrial stromal cells	17.0
+CDK19	Endothelial cells	14.7
+CDK19	Enteroendocrine cells	15.0
+CDK19	Erythroid cells	21.8
+CDK19	Excitatory neurons	82.5
+CDK19	Exocrine glandular cells	8.2
+CDK19	Extravillous trophoblasts	22.2
+CDK19	Fibroblasts	12.4
+CDK19	Gastric mucus-secreting cells	13.0
+CDK19	Glandular and luminal cells	26.2
+CDK19	granulocytes	12.1
+CDK19	Granulosa cells	18.9
+CDK19	Hepatocytes	11.1
+CDK19	Hofbauer cells	18.8
+CDK19	Horizontal cells	26.4
+CDK19	Inhibitory neurons	49.3
+CDK19	Intestinal goblet cells	13.3
+CDK19	Ionocytes	8.1
+CDK19	Kupffer cells	33.9
+CDK19	Langerhans cells	20.6
+CDK19	Late spermatids	146.7
+CDK19	Leydig cells	11.1
+CDK19	Lymphatic endothelial cells	14.5
+CDK19	Macrophages	22.1
+CDK19	Melanocytes	25.8
+CDK19	Mesothelial cells	6.8
+CDK19	Microglial cells	59.9
+CDK19	monocytes	16.5
+CDK19	Mucus glandular cells	20.7
+CDK19	Muller glia cells	29.6
+CDK19	NK-cells	19.6
+CDK19	Oligodendrocyte precursor cells	145.3
+CDK19	Oligodendrocytes	443.3
+CDK19	Oocytes	10.3
+CDK19	Ovarian stromal cells	18.3
+CDK19	Pancreatic endocrine cells	5.1
+CDK19	Paneth cells	16.3
+CDK19	Peritubular cells	15.9
+CDK19	Plasma cells	5.0
+CDK19	Prostatic glandular cells	130.8
+CDK19	Proximal enterocytes	13.9
+CDK19	Proximal tubular cells	8.1
+CDK19	Rod photoreceptor cells	16.9
+CDK19	Salivary duct cells	15.2
+CDK19	Schwann cells	37.6
+CDK19	Secretory cells	7.2
+CDK19	Serous glandular cells	8.5
+CDK19	Sertoli cells	2.7
+CDK19	Skeletal myocytes	11.7
+CDK19	Smooth muscle cells	13.4
+CDK19	Spermatocytes	48.6
+CDK19	Spermatogonia	16.2
+CDK19	Squamous epithelial cells	22.5
+CDK19	Suprabasal keratinocytes	25.4
+CDK19	Syncytiotrophoblasts	9.5
+CDK19	T-cells	13.8
+CDK19	Undifferentiated cells	13.4
+MED12	Adipocytes	15.2
+MED12	Alveolar cells type 1	4.5
+MED12	Alveolar cells type 2	4.3
+MED12	Astrocytes	6.8
+MED12	B-cells	8.0
+MED12	Basal keratinocytes	6.1
+MED12	Basal prostatic cells	8.4
+MED12	Basal respiratory cells	6.8
+MED12	Basal squamous epithelial cells	4.9
+MED12	Bipolar cells	8.0
+MED12	Breast glandular cells	7.9
+MED12	Breast myoepithelial cells	8.9
+MED12	Cardiomyocytes	6.7
+MED12	Cholangiocytes	7.6
+MED12	Ciliated cells	9.7
+MED12	Club cells	8.9
+MED12	Collecting duct cells	7.8
+MED12	Cone photoreceptor cells	6.8
+MED12	Cytotrophoblasts	19.8
+MED12	dendritic cells	8.4
+MED12	Distal enterocytes	10.1
+MED12	Distal tubular cells	0.0
+MED12	Ductal cells	7.6
+MED12	Early spermatids	0.3
+MED12	Endometrial stromal cells	8.1
+MED12	Endothelial cells	13.2
+MED12	Enteroendocrine cells	7.7
+MED12	Erythroid cells	16.3
+MED12	Excitatory neurons	3.6
+MED12	Exocrine glandular cells	7.9
+MED12	Extravillous trophoblasts	6.8
+MED12	Fibroblasts	8.3
+MED12	Gastric mucus-secreting cells	7.7
+MED12	Glandular and luminal cells	6.9
+MED12	granulocytes	9.4
+MED12	Granulosa cells	16.6
+MED12	Hepatocytes	2.0
+MED12	Hofbauer cells	8.0
+MED12	Horizontal cells	8.2
+MED12	Inhibitory neurons	4.0
+MED12	Intestinal goblet cells	8.9
+MED12	Ionocytes	8.8
+MED12	Kupffer cells	6.5
+MED12	Langerhans cells	10.3
+MED12	Late spermatids	0.7
+MED12	Leydig cells	11.5
+MED12	Lymphatic endothelial cells	6.0
+MED12	Macrophages	8.8
+MED12	Melanocytes	6.9
+MED12	Mesothelial cells	12.1
+MED12	Microglial cells	6.3
+MED12	monocytes	6.9
+MED12	Mucus glandular cells	9.9
+MED12	Muller glia cells	5.8
+MED12	NK-cells	12.3
+MED12	Oligodendrocyte precursor cells	3.8
+MED12	Oligodendrocytes	3.9
+MED12	Oocytes	5.1
+MED12	Ovarian stromal cells	11.8
+MED12	Pancreatic endocrine cells	5.1
+MED12	Paneth cells	6.9
+MED12	Peritubular cells	11.9
+MED12	Plasma cells	6.6
+MED12	Prostatic glandular cells	7.0
+MED12	Proximal enterocytes	6.6
+MED12	Proximal tubular cells	2.6
+MED12	Rod photoreceptor cells	4.7
+MED12	Salivary duct cells	11.3
+MED12	Schwann cells	14.0
+MED12	Secretory cells	7.0
+MED12	Serous glandular cells	7.7
+MED12	Sertoli cells	10.9
+MED12	Skeletal myocytes	6.8
+MED12	Smooth muscle cells	7.7
+MED12	Spermatocytes	8.5
+MED12	Spermatogonia	5.9
+MED12	Squamous epithelial cells	6.1
+MED12	Suprabasal keratinocytes	7.4
+MED12	Syncytiotrophoblasts	25.3
+MED12	T-cells	9.1
+MED12	Undifferentiated cells	6.0

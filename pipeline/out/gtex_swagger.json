@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .warning-container {
+            max-width: 600px;
+            background-color: #ffe4c5;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgb(220, 40, 40);
+            text-align: center;
+        }
+
+        .warning-text {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .warning-message {
+            font-size: 16px;
+            line-height: 1.4;
+        }
+    </style>
+    <title>GTEX API V1 Discontinued</title>
+</head>
+<body>
+    <div class="warning-container">
+        <div class="warning-text">GTEx API V2 Released, GTEX API V1 Discontinued</div>
+        <div class="warning-message">
+            The GTEx V1 API has been discontinued. Please migrate to the new, V2 API.
+            The documentation for the GTEx V2 API can be found <a href="https://gtexportal.org/api/v2/redoc#tag/GTEx-Portal-API-Info">here</a>
+        </div>
+    </div>
+</body>
+</html>

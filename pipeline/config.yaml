@@ -1,0 +1,19 @@
+gene: MED12
+uniprot: Q93074
+key_positions:
+  - 100
+alpha_missense_file: ../AlphaMissense-Search-Q93074.tsv
+alphafold_pdb: ../AF-Q93074-2-F1-model_v6.pdb
+domains_csv: ../MED12_domains_Klatt2020_complete (1).csv
+out_dir: ./out
+
+# Optional external datasets (drop into ./data if available)
+external:
+  clinvar_file: ./data/clinvar_variants_med12.tsv
+  gnomad_variants: ./data/gnomad_variants_med12.tsv
+  gnomad_constraint: ./data/gnomad_constraint_med12.tsv
+  string_interactions: ./data/string_interactions_med12.tsv
+  reactome_enrichment: ./data/reactome_enrichment_med12.tsv
+  gtex_tpm_by_tissue: ./data/gtex_med12_tpm_by_tissue.tsv
+  scrna_celltype_expr: ./data/scrna_med12_expr_by_celltype.tsv
+

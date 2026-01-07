@@ -1,0 +1,8 @@
+{
+  "n_total_variants": 41344,
+  "mean_score": 0.6445339783281734,
+  "median_score": 0.73605,
+  "pct_ge_0_7": 0.5226635061919505,
+  "pct_ge_0_9": 0.3676954334365325,
+  "positions_covered": 2176
+}

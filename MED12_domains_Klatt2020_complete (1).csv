@@ -1,0 +1,9 @@
+Domain / Region,Start_AA,End_AA,Length
+Activation helix,30,42,13
+Minimal activation fragment,23,69,47
+CDK8 binding region ,30,141,112
+Structured N-terminal segment,1,174,174
+LCEWAV domain,286,757,472
+Central linker / middle region,758,1819,1062
+PQL domain,1820,2019,200
+OPA region,2051,2177,127

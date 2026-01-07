@@ -1,0 +1,64 @@
+gene	cell_type	expr
+MED13	Astrocytes	102.2
+MED13	Endothelial cells	43.2
+MED13	Excitatory neurons	93.7
+MED13	Inhibitory neurons	102.7
+MED13	Lymphatic endothelial cells	36.6
+MED13	Microglial cells	85.0
+MED13	Oligodendrocyte precursor cells	126.9
+MED13	Oligodendrocytes	127.2
+MED13	Schwann cells	65.8
+CCNC	Astrocytes	24.2
+CCNC	Endothelial cells	40.5
+CCNC	Excitatory neurons	62.0
+CCNC	Inhibitory neurons	54.2
+CCNC	Lymphatic endothelial cells	28.6
+CCNC	Microglial cells	23.3
+CCNC	Oligodendrocyte precursor cells	49.5
+CCNC	Oligodendrocytes	37.6
+CCNC	Schwann cells	32.3
+MED13L	Astrocytes	288.3
+MED13L	Endothelial cells	85.0
+MED13L	Excitatory neurons	301.0
+MED13L	Inhibitory neurons	307.4
+MED13L	Lymphatic endothelial cells	52.6
+MED13L	Microglial cells	408.0
+MED13L	Oligodendrocyte precursor cells	331.1
+MED13L	Oligodendrocytes	284.3
+MED13L	Schwann cells	64.8
+CDK8	Astrocytes	60.4
+CDK8	Endothelial cells	6.1
+CDK8	Excitatory neurons	114.6
+CDK8	Inhibitory neurons	167.9
+CDK8	Lymphatic endothelial cells	2.5
+CDK8	Microglial cells	55.5
+CDK8	Oligodendrocyte precursor cells	140.1
+CDK8	Oligodendrocytes	85.6
+CDK8	Schwann cells	3.7
+MED12L	Astrocytes	363.5
+MED12L	Endothelial cells	0.2
+MED12L	Excitatory neurons	292.6
+MED12L	Inhibitory neurons	115.6
+MED12L	Lymphatic endothelial cells	0.0
+MED12L	Microglial cells	50.1
+MED12L	Oligodendrocyte precursor cells	211.8
+MED12L	Oligodendrocytes	8.9
+MED12L	Schwann cells	1.5
+CDK19	Astrocytes	48.0
+CDK19	Endothelial cells	14.7
+CDK19	Excitatory neurons	82.5
+CDK19	Inhibitory neurons	49.3
+CDK19	Lymphatic endothelial cells	14.5
+CDK19	Microglial cells	59.9
+CDK19	Oligodendrocyte precursor cells	145.3
+CDK19	Oligodendrocytes	443.3
+CDK19	Schwann cells	37.6
+MED12	Astrocytes	6.8
+MED12	Endothelial cells	13.2
+MED12	Excitatory neurons	3.6
+MED12	Inhibitory neurons	4.0
+MED12	Lymphatic endothelial cells	6.0
+MED12	Microglial cells	6.3
+MED12	Oligodendrocyte precursor cells	3.8
+MED12	Oligodendrocytes	3.9
+MED12	Schwann cells	14.0

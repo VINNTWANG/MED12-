@@ -1,0 +1,12 @@
+gene	degree	betweenness	closeness	is_module	is_MED12
+MED31	10	0.0	1.0	False	False
+MED13L	10	0.0	1.0	True	False
+MED8	10	0.0	1.0	False	False
+MED15	10	0.0	1.0	False	False
+MED20	10	0.0	1.0	False	False
+MED4	10	0.0	1.0	False	False
+MED10	10	0.0	1.0	False	False
+MED12	10	0.0	1.0	True	True
+MED28	10	0.0	1.0	False	False
+MED17	10	0.0	1.0	False	False
+MED21	10	0.0	1.0	False	False

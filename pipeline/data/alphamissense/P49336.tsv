@@ -1,0 +1,2715 @@
+# Uniprot ACC	Entry name	Gene name	Ensemble id	protein variant	is_snv	a.a.1	position	a.a.2	pathogenicity score	pathogenicity class
+P49336	CDK8_HUMAN	CDK8		p.M1I	True	M	1	I		
+P49336	CDK8_HUMAN	CDK8		p.M1K	True	M	1	K		
+P49336	CDK8_HUMAN	CDK8		p.M1L	True	M	1	L		
+P49336	CDK8_HUMAN	CDK8		p.M1R	True	M	1	R		
+P49336	CDK8_HUMAN	CDK8		p.M1T	True	M	1	T		
+P49336	CDK8_HUMAN	CDK8		p.M1V	True	M	1	V		
+P49336	CDK8_HUMAN	CDK8		p.D2A	True	D	2	A	0.9806	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D2E	True	D	2	E	0.9707	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D2G	True	D	2	G	0.9783	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp2His	True	D	2	H	0.9942	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D2N	True	D	2	N	0.9428	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp2Val	True	D	2	V	0.9892	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp2Tyr	True	D	2	Y	0.9872	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr3Ter	True	Y	3	*		
+P49336	CDK8_HUMAN	CDK8		p.Y3D	True	Y	3	D	0.6224	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Tyr3Phe	True	Y	3	F	0.0941	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr3His	True	Y	3	H	0.3297	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Tyr3Ser	True	Y	3	S	0.326	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Y3X	True	Y	3	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp4Glu	True	D	4	E	0.1374	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D4G	True	D	4	G	0.509	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D4H	True	D	4	H	0.6941	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp4Asn	True	D	4	N	0.319	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D4V	True	D	4	V	0.6028	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp4Tyr	True	D	4	Y	0.724	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe5Cys	True	F	5	C	0.9924	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F5I	True	F	5	I	0.9916	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F5L	True	F	5	L	0.9983	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F5V	True	F	5	V	0.9866	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F5Y	True	F	5	Y	0.4575	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys6*	True	K	6	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys6Glu	True	K	6	E	0.9844	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys6Ile	True	K	6	I	0.9799	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys6Asn	True	K	6	N	0.9933	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K6Q	True	K	6	Q	0.8763	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K6R	True	K	6	R	0.1352	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys6Thr	True	K	6	T	0.9565	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K6X	True	K	6	X		
+P49336	CDK8_HUMAN	CDK8		p.V7E	True	V	7	E	0.2442	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.V7L	True	V	7	L	0.092	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Val7Met	True	V	7	M	0.0671	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys8Ter	True	K	8	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys8Glu	True	K	8	E	0.5177	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys8Met	True	K	8	M	0.4674	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys8Asn	True	K	8	N	0.7596	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K8Q	True	K	8	Q	0.1423	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K8R	True	K	8	R	0.0796	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys8Thr	True	K	8	T	0.4297	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K8X	True	K	8	X		
+P49336	CDK8_HUMAN	CDK8		p.Leu9Met	True	L	9	M	0.325	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu9Arg	True	L	9	R	0.7103	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L9V	True	L	9	V	0.2091	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser10Cys	True	S	10	C	0.1244	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser10Gly	True	S	10	G	0.0715	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S10N	True	S	10	N	0.1253	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser10Arg	True	S	10	R	0.8252	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser11Cys	True	S	11	C	0.0754	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S11G	True	S	11	G	0.0552	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser11Ile	True	S	11	I	0.1214	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S11N	True	S	11	N	0.0818	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser11Arg	True	S	11	R	0.3246	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S11T	True	S	11	T	0.0558	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Glu12*	True	E	12	*		
+P49336	CDK8_HUMAN	CDK8		p.E12A	True	E	12	A	0.2803	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E12D	True	E	12	D	0.22	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E12G	True	E	12	G	0.3955	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu12Lys	True	E	12	K	0.4696	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu12Gln	True	E	12	Q	0.1802	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E12V	True	E	12	V	0.3057	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E12X	True	E	12	X		
+P49336	CDK8_HUMAN	CDK8		p.Arg13Gly	True	R	13	G	0.9939	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg13Leu	True	R	13	L	0.9963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg13Pro	True	R	13	P	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg13Gln	True	R	13	Q	0.9838	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg13Trp	True	R	13	W	0.9966	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu14Ter	True	E	14	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu14Ala	True	E	14	A	0.2232	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E14D	True	E	14	D	0.3144	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu14Gly	True	E	14	G	0.4043	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E14K	True	E	14	K	0.6157	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu14Gln	True	E	14	Q	0.2012	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E14V	True	E	14	V	0.3065	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E14X	True	E	14	X		
+P49336	CDK8_HUMAN	CDK8		p.R15G	True	R	15	G	0.7697	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg15Leu	True	R	15	L	0.781	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R15P	True	R	15	P	0.9463	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R15Q	True	R	15	Q	0.3517	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Val16Ala	True	V	16	A	0.9787	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val16Phe	True	V	16	F	0.9969	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V16G	True	V	16	G	0.9704	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val16Leu	True	V	16	L	0.9969	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu17*	True	E	17	*		
+P49336	CDK8_HUMAN	CDK8		p.E17A	True	E	17	A	0.8739	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu17Asp	True	E	17	D	0.6076	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E17G	True	E	17	G	0.9052	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E17K	True	E	17	K	0.977	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E17Q	True	E	17	Q	0.8581	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu17Val	True	E	17	V	0.9489	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E17X	True	E	17	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp18Ala	True	D	18	A	0.745	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D18E	True	D	18	E	0.2842	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp18Gly	True	D	18	G	0.8547	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D18N	True	D	18	N	0.4115	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp18Val	True	D	18	V	0.7661	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu19Met	True	L	19	M	0.1234	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu19Pro	True	L	19	P	0.9939	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L19Q	True	L	19	Q	0.2186	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L19R	True	L	19	R	0.3271	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.F20C	True	F	20	C	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe20Ile	True	F	20	I	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F20L	True	F	20	L	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F20S	True	F	20	S	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe20Val	True	F	20	V	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe20Tyr	True	F	20	Y	0.6264	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu21*	True	E	21	*		
+P49336	CDK8_HUMAN	CDK8		p.E21D	True	E	21	D	0.1019	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E21G	True	E	21	G	0.5847	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu21Lys	True	E	21	K	0.7332	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu21Gln	True	E	21	Q	0.2832	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Glu21Val	True	E	21	V	0.2908	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E21X	True	E	21	X		
+P49336	CDK8_HUMAN	CDK8		p.Tyr22*	True	Y	22	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr22Cys	True	Y	22	C	0.9871	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y22D	True	Y	22	D	0.9968	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr22His	True	Y	22	H	0.9919	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y22N	True	Y	22	N	0.9911	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr22Ser	True	Y	22	S	0.9946	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y22X	True	Y	22	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu23*	True	E	23	*		
+P49336	CDK8_HUMAN	CDK8		p.E23A	True	E	23	A	0.7469	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E23D	True	E	23	D	0.3724	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E23K	True	E	23	K	0.9018	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu23Gln	True	E	23	Q	0.6636	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E23V	True	E	23	V	0.8591	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E23X	True	E	23	X		
+P49336	CDK8_HUMAN	CDK8		p.G24A	True	G	24	A	0.9207	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G24C	True	G	24	C	0.9756	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly24Asp	True	G	24	D	0.9666	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly24Arg	True	G	24	R	0.9955	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly24Val	True	G	24	V	0.9819	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys25*	True	C	25	*		
+P49336	CDK8_HUMAN	CDK8		p.C25F	True	C	25	F	0.6186	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.C25G	True	C	25	G	0.6997	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Cys25Ser	True	C	25	S	0.7626	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys25Trp	True	C	25	W	0.9225	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.C25X	True	C	25	X		
+P49336	CDK8_HUMAN	CDK8		p.C25Y	True	C	25	Y	0.7963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys26Ter	True	K	26	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys26Glu	True	K	26	E	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K26N	True	K	26	N	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K26R	True	K	26	R	0.532	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K26T	True	K	26	T	0.9931	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K26X	True	K	26	X		
+P49336	CDK8_HUMAN	CDK8		p.Val27Ala	True	V	27	A	0.9972	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val27Asp	True	V	27	D	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V27G	True	V	27	G	0.9945	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val27Ile	True	V	27	I	0.332	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly28Ala	True	G	28	A	0.998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly28Asp	True	G	28	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly28Arg	True	G	28	R	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G28S	True	G	28	S	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly28Val	True	G	28	V	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg29*	True	R	29	*		
+P49336	CDK8_HUMAN	CDK8		p.R29G	True	R	29	G	0.9963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg29Leu	True	R	29	L	0.9978	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R29P	True	R	29	P	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg29Gln	True	R	29	Q	0.9873	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R29X	True	R	29	X		
+P49336	CDK8_HUMAN	CDK8		p.Gly30Ala	True	G	30	A	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G30C	True	G	30	C	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly30Asp	True	G	30	D	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly30Arg	True	G	30	R	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly30Val	True	G	30	V	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T31A	True	T	31	A	0.996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr31Asn	True	T	31	N	0.998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T31P	True	T	31	P	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T31S	True	T	31	S	0.9949	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr32Ter	True	Y	32	*		
+P49336	CDK8_HUMAN	CDK8		p.Y32C	True	Y	32	C	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y32D	True	Y	32	D	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y32F	True	Y	32	F	0.8434	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr32His	True	Y	32	H	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr32Ser	True	Y	32	S	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y32X	True	Y	32	X		
+P49336	CDK8_HUMAN	CDK8		p.Gly33Ala	True	G	33	A	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly33Cys	True	G	33	C	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly33Asp	True	G	33	D	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G33R	True	G	33	R	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly33Ser	True	G	33	S	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly33Val	True	G	33	V	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H34D	True	H	34	D	0.9949	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His34Leu	True	H	34	L	0.7817	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H34N	True	H	34	N	0.8576	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His34Gln	True	H	34	Q	0.9607	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His34Arg	True	H	34	R	0.9827	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His34Tyr	True	H	34	Y	0.795	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val35Ala	True	V	35	A	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val35Asp	True	V	35	D	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V35F	True	V	35	F	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V35G	True	V	35	G	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val35Ile	True	V	35	I	0.9753	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V35L	True	V	35	L	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr36Ter	True	Y	36	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr36Cys	True	Y	36	C	0.9693	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr36Asp	True	Y	36	D	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y36F	True	Y	36	F	0.224	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr36His	True	Y	36	H	0.9885	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y36N	True	Y	36	N	0.9957	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr36Ser	True	Y	36	S	0.9937	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y36X	True	Y	36	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys37*	True	K	37	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys37Glu	True	K	37	E	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys37Ile	True	K	37	I	0.9954	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys37Asn	True	K	37	N	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K37Q	True	K	37	Q	0.9727	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys37Arg	True	K	37	R	0.3155	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K37X	True	K	37	X		
+P49336	CDK8_HUMAN	CDK8		p.A38D	True	A	38	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala38Gly	True	A	38	G	0.4337	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A38P	True	A	38	P	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A38T	True	A	38	T	0.9932	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys39Ter	True	K	39	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys39Glu	True	K	39	E	0.7582	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K39M	True	K	39	M	0.6156	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K39N	True	K	39	N	0.9167	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K39Q	True	K	39	Q	0.2464	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys39Arg	True	K	39	R	0.0651	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys39Thr	True	K	39	T	0.5484	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K39X	True	K	39	X		
+P49336	CDK8_HUMAN	CDK8		p.R40G	True	R	40	G	0.7675	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg40Lys	True	R	40	K	0.2202	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.R40M	True	R	40	M	0.8219	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R40S	True	R	40	S	0.915	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg40Thr	True	R	40	T	0.8528	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R40W	True	R	40	W	0.785	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys41Ter	True	K	41	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys41Glu	True	K	41	E	0.9201	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys41Ile	True	K	41	I	0.8575	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys41Asn	True	K	41	N	0.9702	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys41Gln	True	K	41	Q	0.6163	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys41Arg	True	K	41	R	0.1047	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K41X	True	K	41	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp42Ala	True	D	42	A	0.4175	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp42Glu	True	D	42	E	0.3252	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp42Gly	True	D	42	G	0.2647	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D42H	True	D	42	H	0.7087	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D42N	True	D	42	N	0.178	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D42V	True	D	42	V	0.5403	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G43A	True	G	43	A	0.2195	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G43E	True	G	43	E	0.4481	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G43R	True	G	43	R	0.4863	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly43Val	True	G	43	V	0.3791	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G43W	True	G	43	W	0.7242	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys44*	True	K	44	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys44Met	True	K	44	M	0.2472	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K44N	True	K	44	N	0.2975	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys44Arg	True	K	44	R	0.0779	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys44Thr	True	K	44	T	0.1481	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K44X	True	K	44	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp45Glu	True	D	45	E	0.262	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D45G	True	D	45	G	0.3713	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp45His	True	D	45	H	0.7021	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp45Asn	True	D	45	N	0.262	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D45V	True	D	45	V	0.439	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D45Y	True	D	45	Y	0.6508	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D46A	True	D	46	A	0.1114	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp46Glu	True	D	46	E	0.0663	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp46Gly	True	D	46	G	0.1122	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp46His	True	D	46	H	0.2376	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D46N	True	D	46	N	0.0944	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D46V	True	D	46	V	0.1407	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp46Tyr	True	D	46	Y	0.2886	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K47E	True	K	47	E	0.5607	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys47Ile	True	K	47	I	0.7043	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K47N	True	K	47	N	0.8304	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys47Gln	True	K	47	Q	0.2259	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys47Arg	True	K	47	R	0.0724	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K47T	True	K	47	T	0.4717	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp48Glu	True	D	48	E	0.1604	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp48Gly	True	D	48	G	0.7441	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp48His	True	D	48	H	0.7572	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp48Asn	True	D	48	N	0.4085	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D48Y	True	D	48	Y	0.4846	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Tyr49Ter	True	Y	49	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr49Cys	True	Y	49	C	0.8211	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y49D	True	Y	49	D	0.9977	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr49Phe	True	Y	49	F	0.1159	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr49Ser	True	Y	49	S	0.9883	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y49X	True	Y	49	X		
+P49336	CDK8_HUMAN	CDK8		p.A50D	True	A	50	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala50Gly	True	A	50	G	0.9892	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala50Pro	True	A	50	P	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala50Ser	True	A	50	S	0.9639	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala50Thr	True	A	50	T	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala50Val	True	A	50	V	0.9983	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu51Ter	True	L	51	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu51Phe	True	L	51	F	0.9976	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu51Ile	True	L	51	I	0.6997	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu51Ser	True	L	51	S	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu51Val	True	L	51	V	0.831	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L51X	True	L	51	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys52Ter	True	K	52	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys52Glu	True	K	52	E	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K52N	True	K	52	N	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys52Gln	True	K	52	Q	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K52T	True	K	52	T	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K52X	True	K	52	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln53*	True	Q	53	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln53Glu	True	Q	53	E	0.6467	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Q53H	True	Q	53	H	0.9423	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q53K	True	Q	53	K	0.8697	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gln53Arg	True	Q	53	R	0.8697	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q53X	True	Q	53	X		
+P49336	CDK8_HUMAN	CDK8		p.Ile54Lys	True	I	54	K	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile54Leu	True	I	54	L	0.9518	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I54M	True	I	54	M	0.9004	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile54Thr	True	I	54	T	0.9983	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile54Val	True	I	54	V	0.9214	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu55*	True	E	55	*		
+P49336	CDK8_HUMAN	CDK8		p.E55A	True	E	55	A	0.9938	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu55Asp	True	E	55	D	0.9336	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu55Gly	True	E	55	G	0.992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu55Lys	True	E	55	K	0.9976	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E55V	True	E	55	V	0.9973	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E55X	True	E	55	X		
+P49336	CDK8_HUMAN	CDK8		p.Gly56*	True	G	56	*		
+P49336	CDK8_HUMAN	CDK8		p.G56A	True	G	56	A	0.9847	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G56E	True	G	56	E	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly56Arg	True	G	56	R	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly56Val	True	G	56	V	0.9952	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G56X	True	G	56	X		
+P49336	CDK8_HUMAN	CDK8		p.Thr57Ala	True	T	57	A	0.351	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T57I	True	T	57	I	0.9256	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr57Asn	True	T	57	N	0.5938	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr57Pro	True	T	57	P	0.809	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T57S	True	T	57	S	0.3412	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G58A	True	G	58	A	0.9857	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly58Glu	True	G	58	E	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly58Arg	True	G	58	R	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G58V	True	G	58	V	0.9975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G58W	True	G	58	W	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I59F	True	I	59	F	0.9266	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I59L	True	I	59	L	0.4432	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ile59Asn	True	I	59	N	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I59S	True	I	59	S	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I59T	True	I	59	T	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I59V	True	I	59	V	0.6433	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S60A	True	S	60	A	0.9385	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser60Cys	True	S	60	C	0.9869	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser60Phe	True	S	60	F	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S60P	True	S	60	P	0.996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S60Y	True	S	60	Y	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met61Ile	True	M	61	I	0.9972	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met61Leu	True	M	61	L	0.9021	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M61R	True	M	61	R	0.9984	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met61Thr	True	M	61	T	0.9886	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M61V	True	M	61	V	0.8896	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser62*	True	S	62	*		
+P49336	CDK8_HUMAN	CDK8		p.S62A	True	S	62	A	0.9313	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S62L	True	S	62	L	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser62Thr	True	S	62	T	0.973	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser62Trp	True	S	62	W	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S62X	True	S	62	X		
+P49336	CDK8_HUMAN	CDK8		p.Ala63Glu	True	A	63	E	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A63G	True	A	63	G	0.9615	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala63Pro	True	A	63	P	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala63Ser	True	A	63	S	0.8515	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala63Thr	True	A	63	T	0.9896	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A63V	True	A	63	V	0.9974	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys64Phe	True	C	64	F	0.9938	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.C64R	True	C	64	R	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys64Ser	True	C	64	S	0.9832	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys64Tyr	True	C	64	Y	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg65Ter	True	R	65	*		
+P49336	CDK8_HUMAN	CDK8		p.R65G	True	R	65	G	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg65Ile	True	R	65	I	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R65S	True	R	65	S	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg65Thr	True	R	65	T	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R65X	True	R	65	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu66*	True	E	66	*		
+P49336	CDK8_HUMAN	CDK8		p.E66A	True	E	66	A	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E66D	True	E	66	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu66Lys	True	E	66	K	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu66Gln	True	E	66	Q	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E66X	True	E	66	X		
+P49336	CDK8_HUMAN	CDK8		p.Ile67Lys	True	I	67	K	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I67L	True	I	67	L	0.9701	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile67Arg	True	I	67	R	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I67T	True	I	67	T	0.9963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I67V	True	I	67	V	0.6182	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala68Gly	True	A	68	G	0.8299	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A68P	True	A	68	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala68Ser	True	A	68	S	0.4717	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A68T	True	A	68	T	0.9692	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A68V	True	A	68	V	0.991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu69Ter	True	L	69	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu69Phe	True	L	69	F	0.9924	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L69I	True	L	69	I	0.9072	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L69S	True	L	69	S	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L69V	True	L	69	V	0.9398	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L69X	True	L	69	X		
+P49336	CDK8_HUMAN	CDK8		p.L70F	True	L	70	F	0.9947	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu70His	True	L	70	H	0.9976	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L70P	True	L	70	P	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu70Val	True	L	70	V	0.9764	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg71Ter	True	R	71	*		
+P49336	CDK8_HUMAN	CDK8		p.R71G	True	R	71	G	0.9939	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg71Leu	True	R	71	L	0.9923	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R71P	True	R	71	P	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R71Q	True	R	71	Q	0.9618	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R71X	True	R	71	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu72*	True	E	72	*		
+P49336	CDK8_HUMAN	CDK8		p.E72D	True	E	72	D	0.9951	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu72Gly	True	E	72	G	0.9906	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E72K	True	E	72	K	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E72V	True	E	72	V	0.9968	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E72X	True	E	72	X		
+P49336	CDK8_HUMAN	CDK8		p.Leu73His	True	L	73	H	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L73I	True	L	73	I	0.7065	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L73P	True	L	73	P	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu73Arg	True	L	73	R	0.9968	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu73Val	True	L	73	V	0.8452	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys74Ter	True	K	74	*		
+P49336	CDK8_HUMAN	CDK8		p.K74E	True	K	74	E	0.566	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys74Met	True	K	74	M	0.635	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys74Asn	True	K	74	N	0.6738	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K74Q	True	K	74	Q	0.1707	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K74R	True	K	74	R	0.0761	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K74T	True	K	74	T	0.461	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K74X	True	K	74	X		
+P49336	CDK8_HUMAN	CDK8		p.H75N	True	H	75	N	0.8551	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His75Pro	True	H	75	P	0.986	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H75Q	True	H	75	Q	0.9945	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H75Y	True	H	75	Y	0.9802	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P76A	True	P	76	A	0.0889	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro76Leu	True	P	76	L	0.1834	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P76Q	True	P	76	Q	0.1132	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro76Arg	True	P	76	R	0.2006	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P76S	True	P	76	S	0.1463	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P76T	True	P	76	T	0.1061	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N77D	True	N	77	D	0.9822	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn77His	True	N	77	H	0.4993	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asn77Ile	True	N	77	I	0.9938	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N77K	True	N	77	K	0.9972	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn77Ser	True	N	77	S	0.3712	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N77T	True	N	77	T	0.9508	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn77Tyr	True	N	77	Y	0.764	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V78A	True	V	78	A	0.9912	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V78F	True	V	78	F	0.9952	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val78Gly	True	V	78	G	0.9895	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V78I	True	V	78	I	0.2006	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.I79F	True	I	79	F	0.9883	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I79L	True	I	79	L	0.8416	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I79M	True	I	79	M	0.9056	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I79S	True	I	79	S	0.9953	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile79Thr	True	I	79	T	0.9908	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I79V	True	I	79	V	0.4905	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S80A	True	S	80	A	0.0516	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S80F	True	S	80	F	0.2756	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser80Pro	True	S	80	P	0.8925	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S80T	True	S	80	T	0.0925	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S80Y	True	S	80	Y	0.349	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L81F	True	L	81	F	0.9949	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L81I	True	L	81	I	0.9243	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu81Pro	True	L	81	P	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L81R	True	L	81	R	0.9981	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu81Val	True	L	81	V	0.8981	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q82E	True	Q	82	E	0.2903	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln82His	True	Q	82	H	0.5424	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Q82L	True	Q	82	L	0.2609	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln82Pro	True	Q	82	P	0.9832	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q82R	True	Q	82	R	0.3417	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys83Ter	True	K	83	*		
+P49336	CDK8_HUMAN	CDK8		p.K83M	True	K	83	M	0.8871	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K83N	True	K	83	N	0.936	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K83Q	True	K	83	Q	0.4699	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys83Arg	True	K	83	R	0.1026	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K83T	True	K	83	T	0.8538	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K83X	True	K	83	X		
+P49336	CDK8_HUMAN	CDK8		p.V84A	True	V	84	A	0.993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val84Glu	True	V	84	E	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V84G	True	V	84	G	0.9748	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val84Leu	True	V	84	L	0.9975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val84Met	True	V	84	M	0.9971	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe85Cys	True	F	85	C	0.9873	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F85I	True	F	85	I	0.9909	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F85L	True	F	85	L	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe85Ser	True	F	85	S	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F85Y	True	F	85	Y	0.7466	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu86Met	True	L	86	M	0.9233	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L86Q	True	L	86	Q	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L86R	True	L	86	R	0.9976	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L86V	True	L	86	V	0.9423	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S87A	True	S	87	A	0.4394	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S87C	True	S	87	C	0.4763	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ser87Thr	True	S	87	T	0.4313	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ser87Tyr	True	S	87	Y	0.9609	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His88Asp	True	H	88	D	0.983	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His88Leu	True	H	88	L	0.7308	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His88Pro	True	H	88	P	0.6976	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H88Q	True	H	88	Q	0.9188	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His88Tyr	True	H	88	Y	0.7538	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A89D	True	A	89	D	0.7775	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A89G	True	A	89	G	0.1376	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A89P	True	A	89	P	0.5005	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A89S	True	A	89	S	0.0786	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala89Thr	True	A	89	T	0.0771	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala89Val	True	A	89	V	0.1484	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D90A	True	D	90	A	0.953	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp90Glu	True	D	90	E	0.7516	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp90His	True	D	90	H	0.9887	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp90Asn	True	D	90	N	0.7478	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp90Val	True	D	90	V	0.9737	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D90Y	True	D	90	Y	0.986	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg91Gly	True	R	91	G	0.9817	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R91M	True	R	91	M	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R91S	True	R	91	S	0.9978	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg91Thr	True	R	91	T	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg91Trp	True	R	91	W	0.9885	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys92*	True	K	92	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys92Met	True	K	92	M	0.9759	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K92N	True	K	92	N	0.9902	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys92Gln	True	K	92	Q	0.8598	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys92Arg	True	K	92	R	0.1825	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K92T	True	K	92	T	0.9674	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K92X	True	K	92	X		
+P49336	CDK8_HUMAN	CDK8		p.V93A	True	V	93	A	0.9955	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V93L	True	V	93	L	0.9924	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V93M	True	V	93	M	0.995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp94Ter	True	W	94	*		
+P49336	CDK8_HUMAN	CDK8		p.W94C	True	W	94	C	0.9898	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W94L	True	W	94	L	0.9909	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W94R	True	W	94	R	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp94Ser	True	W	94	S	0.9705	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W94X	True	W	94	X		
+P49336	CDK8_HUMAN	CDK8		p.L95F	True	L	95	F	0.9884	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu95His	True	L	95	H	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L95P	True	L	95	P	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu95Arg	True	L	95	R	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L95V	True	L	95	V	0.9781	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu96Met	True	L	96	M	0.7241	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L96Q	True	L	96	Q	0.9928	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu96Arg	True	L	96	R	0.9922	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu96Val	True	L	96	V	0.6665	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Phe97Cys	True	F	97	C	0.9566	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F97I	True	F	97	I	0.9797	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F97L	True	F	97	L	0.9837	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe97Ser	True	F	97	S	0.9945	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe97Val	True	F	97	V	0.9662	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe97Tyr	True	F	97	Y	0.958	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp98Ala	True	D	98	A	0.9777	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp98Glu	True	D	98	E	0.8369	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp98Gly	True	D	98	G	0.9794	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D98H	True	D	98	H	0.983	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D98N	True	D	98	N	0.8849	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp98Val	True	D	98	V	0.9938	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D98Y	True	D	98	Y	0.9906	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr99*	True	Y	99	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr99Cys	True	Y	99	C	0.9719	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr99Asp	True	Y	99	D	0.9981	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y99F	True	Y	99	F	0.1185	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y99H	True	Y	99	H	0.9886	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y99N	True	Y	99	N	0.9907	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y99S	True	Y	99	S	0.9934	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y99X	True	Y	99	X		
+P49336	CDK8_HUMAN	CDK8		p.Ala100Asp	True	A	100	D	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A100G	True	A	100	G	0.7881	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A100S	True	A	100	S	0.3474	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala100Thr	True	A	100	T	0.96	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A100V	True	A	100	V	0.9856	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu101*	True	E	101	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu101Ala	True	E	101	A	0.9806	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E101D	True	E	101	D	0.9241	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E101G	True	E	101	G	0.9789	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu101Lys	True	E	101	K	0.9967	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu101Gln	True	E	101	Q	0.9634	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu101Val	True	E	101	V	0.9963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E101X	True	E	101	X		
+P49336	CDK8_HUMAN	CDK8		p.His102Asp	True	H	102	D	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H102L	True	H	102	L	0.9937	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H102N	True	H	102	N	0.9797	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H102P	True	H	102	P	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His102Gln	True	H	102	Q	0.9983	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His102Arg	True	H	102	R	0.9975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His102Tyr	True	H	102	Y	0.8328	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp103Ala	True	D	103	A	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D103E	True	D	103	E	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp103Gly	True	D	103	G	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D103H	True	D	103	H	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp103Asn	True	D	103	N	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D103V	True	D	103	V	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu104Phe	True	L	104	F	0.988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu104His	True	L	104	H	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L104I	True	L	104	I	0.9621	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu104Pro	True	L	104	P	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu104Arg	True	L	104	R	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu104Val	True	L	104	V	0.9761	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp105*	True	W	105	*		
+P49336	CDK8_HUMAN	CDK8		p.Trp105Cys	True	W	105	C	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W105G	True	W	105	G	0.9949	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp105Leu	True	W	105	L	0.9948	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp105Arg	True	W	105	R	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W105S	True	W	105	S	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W105X	True	W	105	X		
+P49336	CDK8_HUMAN	CDK8		p.His106Asp	True	H	106	D	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H106L	True	H	106	L	0.992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His106Pro	True	H	106	P	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H106Q	True	H	106	Q	0.9937	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H106R	True	H	106	R	0.9979	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His106Tyr	True	H	106	Y	0.9781	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I107K	True	I	107	K	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I107L	True	I	107	L	0.6426	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.I107M	True	I	107	M	0.7547	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile107Arg	True	I	107	R	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile107Thr	True	I	107	T	0.996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I107V	True	I	107	V	0.3304	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ile108Phe	True	I	108	F	0.9974	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile108Leu	True	I	108	L	0.9097	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I108M	True	I	108	M	0.9659	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I108N	True	I	108	N	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I108S	True	I	108	S	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile108Thr	True	I	108	T	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I108V	True	I	108	V	0.8738	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K109E	True	K	109	E	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K109M	True	K	109	M	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K109N	True	K	109	N	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys109Gln	True	K	109	Q	0.9963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K109R	True	K	109	R	0.5838	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys109Thr	True	K	109	T	0.9978	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe110Cys	True	F	110	C	0.9334	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe110Ile	True	F	110	I	0.9881	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F110L	True	F	110	L	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F110S	True	F	110	S	0.9891	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe110Val	True	F	110	V	0.9782	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His111Asp	True	H	111	D	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H111N	True	H	111	N	0.989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His111Pro	True	H	111	P	0.9979	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H111Q	True	H	111	Q	0.9957	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H111R	True	H	111	R	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His111Tyr	True	H	111	Y	0.9795	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg112Ter	True	R	112	*		
+P49336	CDK8_HUMAN	CDK8		p.Arg112Gly	True	R	112	G	0.9974	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg112Ile	True	R	112	I	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R112K	True	R	112	K	0.9827	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R112S	True	R	112	S	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R112T	True	R	112	T	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R112X	True	R	112	X		
+P49336	CDK8_HUMAN	CDK8		p.Ala113Gly	True	A	113	G	0.3515	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A113P	True	A	113	P	0.9978	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A113T	True	A	113	T	0.3124	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala113Val	True	A	113	V	0.5976	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S114A	True	S	114	A	0.0742	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser114Cys	True	S	114	C	0.1208	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S114F	True	S	114	F	0.7196	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser114Pro	True	S	114	P	0.9916	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S114T	True	S	114	T	0.2343	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser114Tyr	True	S	114	Y	0.7346	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys115*	True	K	115	*		
+P49336	CDK8_HUMAN	CDK8		p.K115E	True	K	115	E	0.9976	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys115Ile	True	K	115	I	0.9944	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys115Asn	True	K	115	N	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K115R	True	K	115	R	0.1768	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys115Thr	True	K	115	T	0.9916	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K115X	True	K	115	X		
+P49336	CDK8_HUMAN	CDK8		p.Ala116Glu	True	A	116	E	0.9661	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala116Gly	True	A	116	G	0.304	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala116Pro	True	A	116	P	0.9676	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala116Ser	True	A	116	S	0.2126	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala116Thr	True	A	116	T	0.2811	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn117His	True	N	117	H	0.2936	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N117I	True	N	117	I	0.3369	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N117K	True	N	117	K	0.9202	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N117S	True	N	117	S	0.0642	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn117Tyr	True	N	117	Y	0.4886	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys118Ter	True	K	118	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys118Glu	True	K	118	E	0.9953	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K118M	True	K	118	M	0.9891	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys118Asn	True	K	118	N	0.9916	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K118Q	True	K	118	Q	0.9048	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K118R	True	K	118	R	0.1261	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys118Thr	True	K	118	T	0.989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K118X	True	K	118	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys119Ter	True	K	119	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys119Glu	True	K	119	E	0.9459	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K119N	True	K	119	N	0.9412	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K119Q	True	K	119	Q	0.5476	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys119Arg	True	K	119	R	0.1347	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K119T	True	K	119	T	0.8478	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K119X	True	K	119	X		
+P49336	CDK8_HUMAN	CDK8		p.Pro120Ala	True	P	120	A	0.0633	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P120L	True	P	120	L	0.1431	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro120Gln	True	P	120	Q	0.2742	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P120T	True	P	120	T	0.1054	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Val121Ala	True	V	121	A	0.3042	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.V121G	True	V	121	G	0.3888	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.V121I	True	V	121	I	0.0696	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln122Ter	True	Q	122	*		
+P49336	CDK8_HUMAN	CDK8		p.Q122E	True	Q	122	E	0.3025	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gln122His	True	Q	122	H	0.1339	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q122K	True	Q	122	K	0.4722	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gln122Leu	True	Q	122	L	0.0444	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q122P	True	Q	122	P	0.0509	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln122Arg	True	Q	122	R	0.5277	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Q122X	True	Q	122	X		
+P49336	CDK8_HUMAN	CDK8		p.Leu123Ter	True	L	123	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu123Phe	True	L	123	F	0.4295	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu123Ser	True	L	123	S	0.8096	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu123Val	True	L	123	V	0.1219	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L123X	True	L	123	X		
+P49336	CDK8_HUMAN	CDK8		p.P124A	True	P	124	A	0.3364	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Pro124His	True	P	124	H	0.6189	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Pro124Leu	True	P	124	L	0.6407	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.P124S	True	P	124	S	0.36	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Arg125Gly	True	R	125	G	0.5145	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Arg125Leu	True	R	125	L	0.5616	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.R125P	True	R	125	P	0.5266	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.R125Q	True	R	125	Q	0.2235	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.R125W	True	R	125	W	0.5018	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly126*	True	G	126	*		
+P49336	CDK8_HUMAN	CDK8		p.G126A	True	G	126	A	0.0878	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly126Glu	True	G	126	E	0.658	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly126Arg	True	G	126	R	0.8412	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G126X	True	G	126	X		
+P49336	CDK8_HUMAN	CDK8		p.M127I	True	M	127	I	0.9517	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M127K	True	M	127	K	0.988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M127L	True	M	127	L	0.6715	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.M127R	True	M	127	R	0.9876	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met127Val	True	M	127	V	0.4536	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Val128Ala	True	V	128	A	0.8592	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val128Glu	True	V	128	E	0.975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val128Gly	True	V	128	G	0.8282	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val128Leu	True	V	128	L	0.8069	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V128M	True	V	128	M	0.747	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys129Ter	True	K	129	*		
+P49336	CDK8_HUMAN	CDK8		p.K129E	True	K	129	E	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K129M	True	K	129	M	0.9933	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K129N	True	K	129	N	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys129Gln	True	K	129	Q	0.9744	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K129R	True	K	129	R	0.4896	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K129T	True	K	129	T	0.9934	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K129X	True	K	129	X		
+P49336	CDK8_HUMAN	CDK8		p.Ser130Ter	True	S	130	*		
+P49336	CDK8_HUMAN	CDK8		p.Ser130Leu	True	S	130	L	0.9884	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S130P	True	S	130	P	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S130T	True	S	130	T	0.8422	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S130X	True	S	130	X		
+P49336	CDK8_HUMAN	CDK8		p.Leu131Ile	True	L	131	I	0.3242	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L131P	True	L	131	P	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L131Q	True	L	131	Q	0.9964	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L131R	True	L	131	R	0.9981	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L131V	True	L	131	V	0.4363	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu132*	True	L	132	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu132Phe	True	L	132	F	0.9426	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L132I	True	L	132	I	0.3538	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L132S	True	L	132	S	0.9826	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L132V	True	L	132	V	0.4601	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L132X	True	L	132	X		
+P49336	CDK8_HUMAN	CDK8		p.Tyr133Ter	True	Y	133	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr133Cys	True	Y	133	C	0.273	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y133D	True	Y	133	D	0.9253	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr133Phe	True	Y	133	F	0.0666	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr133His	True	Y	133	H	0.1964	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y133N	True	Y	133	N	0.5414	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Y133S	True	Y	133	S	0.5614	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Y133X	True	Y	133	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln134*	True	Q	134	*		
+P49336	CDK8_HUMAN	CDK8		p.Q134E	True	Q	134	E	0.8797	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q134H	True	Q	134	H	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gln134Lys	True	Q	134	K	0.9933	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gln134Leu	True	Q	134	L	0.9961	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gln134Pro	True	Q	134	P	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q134R	True	Q	134	R	0.9953	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q134X	True	Q	134	X		
+P49336	CDK8_HUMAN	CDK8		p.I135F	True	I	135	F	0.9913	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile135Met	True	I	135	M	0.8258	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile135Asn	True	I	135	N	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I135S	True	I	135	S	0.9975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile135Thr	True	I	135	T	0.992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile135Val	True	I	135	V	0.6031	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L136I	True	L	136	I	0.5891	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu136Pro	True	L	136	P	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu136Gln	True	L	136	Q	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu136Arg	True	L	136	R	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu136Val	True	L	136	V	0.6548	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp137Ala	True	D	137	A	0.3918	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D137E	True	D	137	E	0.3585	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D137G	True	D	137	G	0.4337	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp137His	True	D	137	H	0.6086	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp137Asn	True	D	137	N	0.1798	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D137V	True	D	137	V	0.7607	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D137Y	True	D	137	Y	0.6804	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G138A	True	G	138	A	0.9719	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G138C	True	G	138	C	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G138D	True	G	138	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G138S	True	G	138	S	0.9936	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G138V	True	G	138	V	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile139Phe	True	I	139	F	0.9802	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I139L	True	I	139	L	0.6068	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ile139Asn	True	I	139	N	0.9928	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I139S	True	I	139	S	0.9852	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I139V	True	I	139	V	0.4124	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H140D	True	H	140	D	0.7666	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H140L	True	H	140	L	0.5576	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.His140Asn	True	H	140	N	0.3064	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H140P	True	H	140	P	0.9939	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H140Q	True	H	140	Q	0.5241	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H140Y	True	H	140	Y	0.2661	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr141*	True	Y	141	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr141Cys	True	Y	141	C	0.964	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr141Asp	True	Y	141	D	0.9984	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y141F	True	Y	141	F	0.3839	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Y141H	True	Y	141	H	0.9801	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr141Asn	True	Y	141	N	0.9919	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y141S	True	Y	141	S	0.9887	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y141X	True	Y	141	X		
+P49336	CDK8_HUMAN	CDK8		p.L142M	True	L	142	M	0.8222	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu142Pro	True	L	142	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu142Gln	True	L	142	Q	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu142Arg	True	L	142	R	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu142Val	True	L	142	V	0.9064	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H143D	True	H	143	D	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His143Leu	True	H	143	L	0.998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H143N	True	H	143	N	0.9981	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H143P	True	H	143	P	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H143Q	True	H	143	Q	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H143R	True	H	143	R	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H143Y	True	H	143	Y	0.9984	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala144Asp	True	A	144	D	0.6287	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala144Gly	True	A	144	G	0.1889	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A144P	True	A	144	P	0.9966	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A144T	True	A	144	T	0.1167	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala144Val	True	A	144	V	0.3029	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N145D	True	N	145	D	0.9852	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn145His	True	N	145	H	0.6347	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N145I	True	N	145	I	0.9802	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N145K	True	N	145	K	0.9918	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn145Ser	True	N	145	S	0.3894	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asn145Thr	True	N	145	T	0.9119	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N145Y	True	N	145	Y	0.9216	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp146Ter	True	W	146	*		
+P49336	CDK8_HUMAN	CDK8		p.Trp146Cys	True	W	146	C	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W146L	True	W	146	L	0.998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W146R	True	W	146	R	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W146X	True	W	146	X		
+P49336	CDK8_HUMAN	CDK8		p.V147A	True	V	147	A	0.9975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V147L	True	V	147	L	0.9872	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val147Met	True	V	147	M	0.9902	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu148Ter	True	L	148	*		
+P49336	CDK8_HUMAN	CDK8		p.L148F	True	L	148	F	0.9841	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L148M	True	L	148	M	0.7545	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu148Ser	True	L	148	S	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu148Val	True	L	148	V	0.8423	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L148W	True	L	148	W	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L148X	True	L	148	X		
+P49336	CDK8_HUMAN	CDK8		p.His149Asp	True	H	149	D	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H149L	True	H	149	L	0.9986	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His149Asn	True	H	149	N	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H149P	True	H	149	P	0.9966	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His149Gln	True	H	149	Q	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H149R	True	H	149	R	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His149Tyr	True	H	149	Y	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg150Ter	True	R	150	*		
+P49336	CDK8_HUMAN	CDK8		p.R150G	True	R	150	G	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R150I	True	R	150	I	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg150Lys	True	R	150	K	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg150Ser	True	R	150	S	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R150T	True	R	150	T	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R150X	True	R	150	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp151Ala	True	D	151	A	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D151E	True	D	151	E	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D151G	True	D	151	G	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D151V	True	D	151	V	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D151Y	True	D	151	Y	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu152*	True	L	152	*		
+P49336	CDK8_HUMAN	CDK8		p.L152F	True	L	152	F	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L152M	True	L	152	M	0.927	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu152Ser	True	L	152	S	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L152V	True	L	152	V	0.974	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu152Trp	True	L	152	W	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L152X	True	L	152	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys153*	True	K	153	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys153Glu	True	K	153	E	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys153Ile	True	K	153	I	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K153N	True	K	153	N	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K153R	True	K	153	R	0.9862	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys153Thr	True	K	153	T	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K153X	True	K	153	X		
+P49336	CDK8_HUMAN	CDK8		p.P154A	True	P	154	A	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro154His	True	P	154	H	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro154Leu	True	P	154	L	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P154R	True	P	154	R	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro154Ser	True	P	154	S	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A155D	True	A	155	D	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala155Gly	True	A	155	G	0.9916	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A155P	True	A	155	P	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A155S	True	A	155	S	0.9208	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A155T	True	A	155	T	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala155Val	True	A	155	V	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N156D	True	N	156	D	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn156His	True	N	156	H	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N156I	True	N	156	I	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn156Lys	True	N	156	K	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N156T	True	N	156	T	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn156Tyr	True	N	156	Y	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile157Phe	True	I	157	F	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I157L	True	I	157	L	0.952	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I157M	True	I	157	M	0.9935	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile157Ser	True	I	157	S	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I157T	True	I	157	T	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile157Val	True	I	157	V	0.5576	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu158Ter	True	L	158	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu158Phe	True	L	158	F	0.9979	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L158I	True	L	158	I	0.9764	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu158Ser	True	L	158	S	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu158Val	True	L	158	V	0.9736	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L158X	True	L	158	X		
+P49336	CDK8_HUMAN	CDK8		p.V159A	True	V	159	A	0.9952	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V159D	True	V	159	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V159F	True	V	159	F	0.993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val159Gly	True	V	159	G	0.9917	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V159I	True	V	159	I	0.464	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.V159L	True	V	159	L	0.9205	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met160Ile	True	M	160	I	0.9914	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M160K	True	M	160	K	0.9915	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M160L	True	M	160	L	0.8605	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met160Arg	True	M	160	R	0.989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M160V	True	M	160	V	0.7441	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G161A	True	G	161	A	0.9488	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G161C	True	G	161	C	0.9963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G161D	True	G	161	D	0.9976	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G161R	True	G	161	R	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G161S	True	G	161	S	0.9643	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly161Val	True	G	161	V	0.9984	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu162Ter	True	E	162	*		
+P49336	CDK8_HUMAN	CDK8		p.E162A	True	E	162	A	0.6065	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu162Asp	True	E	162	D	0.1155	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Glu162Gly	True	E	162	G	0.6495	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E162K	True	E	162	K	0.8462	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E162V	True	E	162	V	0.746	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E162X	True	E	162	X		
+P49336	CDK8_HUMAN	CDK8		p.Gly163Ala	True	G	163	A	0.7239	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly163Asp	True	G	163	D	0.9378	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G163R	True	G	163	R	0.9866	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly163Ser	True	G	163	S	0.5837	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly163Val	True	G	163	V	0.9594	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P164A	True	P	164	A	0.0556	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro164His	True	P	164	H	0.1253	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P164L	True	P	164	L	0.0721	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P164R	True	P	164	R	0.1759	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P164S	True	P	164	S	0.0742	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P164T	True	P	164	T	0.0688	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Glu165Ter	True	E	165	*		
+P49336	CDK8_HUMAN	CDK8		p.E165A	True	E	165	A	0.5453	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E165D	True	E	165	D	0.178	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E165G	True	E	165	G	0.5858	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E165K	True	E	165	K	0.836	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E165Q	True	E	165	Q	0.4131	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E165V	True	E	165	V	0.7579	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E165X	True	E	165	X		
+P49336	CDK8_HUMAN	CDK8		p.Arg166Ter	True	R	166	*		
+P49336	CDK8_HUMAN	CDK8		p.Arg166Gly	True	R	166	G	0.9822	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R166L	True	R	166	L	0.9777	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg166Gln	True	R	166	Q	0.6835	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.R166X	True	R	166	X		
+P49336	CDK8_HUMAN	CDK8		p.Gly167*	True	G	167	*		
+P49336	CDK8_HUMAN	CDK8		p.G167A	True	G	167	A	0.9953	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G167E	True	G	167	E	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly167Arg	True	G	167	R	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G167V	True	G	167	V	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G167X	True	G	167	X		
+P49336	CDK8_HUMAN	CDK8		p.Arg168*	True	R	168	*		
+P49336	CDK8_HUMAN	CDK8		p.Arg168Gly	True	R	168	G	0.934	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R168I	True	R	168	I	0.7094	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R168K	True	R	168	K	0.2974	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Arg168Ser	True	R	168	S	0.9491	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R168T	True	R	168	T	0.7758	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R168X	True	R	168	X		
+P49336	CDK8_HUMAN	CDK8		p.Val169Ala	True	V	169	A	0.9893	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V169E	True	V	169	E	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val169Gly	True	V	169	G	0.9849	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V169I	True	V	169	I	0.3984	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.V169L	True	V	169	L	0.9833	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys170*	True	K	170	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys170Glu	True	K	170	E	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K170I	True	K	170	I	0.9956	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys170Asn	True	K	170	N	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys170Arg	True	K	170	R	0.5988	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys170Thr	True	K	170	T	0.9948	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K170X	True	K	170	X		
+P49336	CDK8_HUMAN	CDK8		p.Ile171Phe	True	I	171	F	0.9979	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile171Leu	True	I	171	L	0.9	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I171M	True	I	171	M	0.9618	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I171N	True	I	171	N	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I171S	True	I	171	S	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I171T	True	I	171	T	0.9975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I171V	True	I	171	V	0.4493	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A172D	True	A	172	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A172G	True	A	172	G	0.4336	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala172Pro	True	A	172	P	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala172Ser	True	A	172	S	0.9276	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A172T	True	A	172	T	0.9967	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A172V	True	A	172	V	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp173Glu	True	D	173	E	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D173G	True	D	173	G	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp173His	True	D	173	H	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp173Asn	True	D	173	N	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp173Val	True	D	173	V	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp173Tyr	True	D	173	Y	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met174Ile	True	M	174	I	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met174Lys	True	M	174	K	0.9977	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M174L	True	M	174	L	0.5788	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Met174Arg	True	M	174	R	0.998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M174T	True	M	174	T	0.9942	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M174V	True	M	174	V	0.9583	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G175A	True	G	175	A	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G175C	True	G	175	C	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly175Asp	True	G	175	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly175Arg	True	G	175	R	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G175S	True	G	175	S	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly175Val	True	G	175	V	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F176C	True	F	176	C	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F176I	True	F	176	I	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe176Leu	True	F	176	L	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F176S	True	F	176	S	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe176Val	True	F	176	V	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F176Y	True	F	176	Y	0.9869	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A177D	True	A	177	D	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala177Gly	True	A	177	G	0.9538	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala177Pro	True	A	177	P	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala177Ser	True	A	177	S	0.6652	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala177Thr	True	A	177	T	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala177Val	True	A	177	V	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg178Ter	True	R	178	*		
+P49336	CDK8_HUMAN	CDK8		p.Arg178Gly	True	R	178	G	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R178L	True	R	178	L	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R178P	True	R	178	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R178X	True	R	178	X		
+P49336	CDK8_HUMAN	CDK8		p.Leu179*	True	L	179	*		
+P49336	CDK8_HUMAN	CDK8		p.L179F	True	L	179	F	0.9727	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L179I	True	L	179	I	0.4911	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L179S	True	L	179	S	0.9917	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L179V	True	L	179	V	0.6245	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L179X	True	L	179	X		
+P49336	CDK8_HUMAN	CDK8		p.F180C	True	F	180	C	0.993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe180Ile	True	F	180	I	0.9959	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F180L	True	F	180	L	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe180Ser	True	F	180	S	0.9974	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe180Val	True	F	180	V	0.9938	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe180Tyr	True	F	180	Y	0.7427	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn181Asp	True	N	181	D	0.7436	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N181H	True	N	181	H	0.2055	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn181Ile	True	N	181	I	0.8378	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn181Lys	True	N	181	K	0.9432	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn181Ser	True	N	181	S	0.1162	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn181Thr	True	N	181	T	0.5405	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asn181Tyr	True	N	181	Y	0.2785	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser182Ter	True	S	182	*		
+P49336	CDK8_HUMAN	CDK8		p.S182A	True	S	182	A	0.0987	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser182Pro	True	S	182	P	0.9905	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S182X	True	S	182	X		
+P49336	CDK8_HUMAN	CDK8		p.Pro183His	True	P	183	H	0.9979	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P183L	True	P	183	L	0.9892	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro183Arg	True	P	183	R	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P183S	True	P	183	S	0.9942	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro183Thr	True	P	183	T	0.9898	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu184Ter	True	L	184	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu184Phe	True	L	184	F	0.9938	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L184M	True	L	184	M	0.8786	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu184Val	True	L	184	V	0.8155	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L184X	True	L	184	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys185*	True	K	185	*		
+P49336	CDK8_HUMAN	CDK8		p.K185E	True	K	185	E	0.9975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys185Met	True	K	185	M	0.9836	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K185Q	True	K	185	Q	0.9484	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K185R	True	K	185	R	0.3377	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys185Thr	True	K	185	T	0.9865	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K185X	True	K	185	X		
+P49336	CDK8_HUMAN	CDK8		p.Pro186Ala	True	P	186	A	0.7733	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P186H	True	P	186	H	0.987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P186L	True	P	186	L	0.9887	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P186R	True	P	186	R	0.9952	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro186Thr	True	P	186	T	0.9757	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu187*	True	L	187	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu187Phe	True	L	187	F	0.9547	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L187I	True	L	187	I	0.9618	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L187X	True	L	187	X		
+P49336	CDK8_HUMAN	CDK8		p.Ala188Glu	True	A	188	E	0.9975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala188Gly	True	A	188	G	0.8712	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A188P	True	A	188	P	0.9979	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A188S	True	A	188	S	0.6312	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A188T	True	A	188	T	0.9646	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala188Val	True	A	188	V	0.9798	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D189A	True	D	189	A	0.9905	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D189G	True	D	189	G	0.9946	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D189H	True	D	189	H	0.9975	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D189N	True	D	189	N	0.9753	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D189V	True	D	189	V	0.9929	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu190Ter	True	L	190	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu190Phe	True	L	190	F	0.9909	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu190Met	True	L	190	M	0.843	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L190S	True	L	190	S	0.9959	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L190V	True	L	190	V	0.8657	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L190W	True	L	190	W	0.9974	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L190X	True	L	190	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp191Glu	True	D	191	E	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D191H	True	D	191	H	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp191Asn	True	D	191	N	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp191Val	True	D	191	V	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P192A	True	P	192	A	0.9824	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro192Leu	True	P	192	L	0.9969	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P192Q	True	P	192	Q	0.9972	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P192R	True	P	192	R	0.9942	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro192Ser	True	P	192	S	0.9953	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P192T	True	P	192	T	0.9916	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val193Ala	True	V	193	A	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V193E	True	V	193	E	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val193Gly	True	V	193	G	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val193Leu	True	V	193	L	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val193Met	True	V	193	M	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V194A	True	V	194	A	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val194Asp	True	V	194	D	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val194Phe	True	V	194	F	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V194G	True	V	194	G	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val194Leu	True	V	194	L	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V195A	True	V	195	A	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V195D	True	V	195	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V195F	True	V	195	F	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V195G	True	V	195	G	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val195Ile	True	V	195	I	0.9559	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V195L	True	V	195	L	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T196A	True	T	196	A	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr196Ile	True	T	196	I	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr196Lys	True	T	196	K	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T196P	True	T	196	P	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T196R	True	T	196	R	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr196Ser	True	T	196	S	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F197C	True	F	197	C	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe197Ile	True	F	197	I	0.9965	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe197Leu	True	F	197	L	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F197S	True	F	197	S	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F197V	True	F	197	V	0.998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F197Y	True	F	197	Y	0.9349	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp198*	True	W	198	*		
+P49336	CDK8_HUMAN	CDK8		p.Trp198Cys	True	W	198	C	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W198G	True	W	198	G	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W198L	True	W	198	L	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W198X	True	W	198	X		
+P49336	CDK8_HUMAN	CDK8		p.Tyr199Ter	True	Y	199	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr199Cys	True	Y	199	C	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr199Asp	True	Y	199	D	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y199F	True	Y	199	F	0.9863	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr199His	True	Y	199	H	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y199N	True	Y	199	N	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y199S	True	Y	199	S	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y199X	True	Y	199	X		
+P49336	CDK8_HUMAN	CDK8		p.Arg200Ter	True	R	200	*		
+P49336	CDK8_HUMAN	CDK8		p.R200G	True	R	200	G	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R200L	True	R	200	L	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R200P	True	R	200	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg200Gln	True	R	200	Q	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R200X	True	R	200	X		
+P49336	CDK8_HUMAN	CDK8		p.A201D	True	A	201	D	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala201Gly	True	A	201	G	0.9789	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala201Pro	True	A	201	P	0.9871	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala201Ser	True	A	201	S	0.6136	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A201T	True	A	201	T	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala201Val	True	A	201	V	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P202A	True	P	202	A	0.9977	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P202H	True	P	202	H	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro202Leu	True	P	202	L	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P202R	True	P	202	R	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P202S	True	P	202	S	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu203*	True	E	203	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu203Ala	True	E	203	A	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E203D	True	E	203	D	0.9965	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E203G	True	E	203	G	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E203K	True	E	203	K	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu203Val	True	E	203	V	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E203X	True	E	203	X		
+P49336	CDK8_HUMAN	CDK8		p.L204I	True	L	204	I	0.9592	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L204P	True	L	204	P	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu204Gln	True	L	204	Q	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L204R	True	L	204	R	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L205H	True	L	205	H	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu205Ile	True	L	205	I	0.9454	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L205P	True	L	205	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L205R	True	L	205	R	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu205Val	True	L	205	V	0.9882	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu206Phe	True	L	206	F	0.9819	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu206His	True	L	206	H	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L206I	True	L	206	I	0.9786	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu206Pro	True	L	206	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L206R	True	L	206	R	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly207Ter	True	G	207	*		
+P49336	CDK8_HUMAN	CDK8		p.G207A	True	G	207	A	0.981	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly207Glu	True	G	207	E	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly207Arg	True	G	207	R	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G207V	True	G	207	V	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G207X	True	G	207	X		
+P49336	CDK8_HUMAN	CDK8		p.A208E	True	A	208	E	0.9973	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala208Gly	True	A	208	G	0.7644	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala208Pro	True	A	208	P	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A208S	True	A	208	S	0.4958	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala208Val	True	A	208	V	0.9876	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R209G	True	R	209	G	0.9948	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R209K	True	R	209	K	0.7385	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R209M	True	R	209	M	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R209S	True	R	209	S	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg209Thr	True	R	209	T	0.9977	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R209W	True	R	209	W	0.993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His210Leu	True	H	210	L	0.9957	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His210Asn	True	H	210	N	0.9937	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His210Pro	True	H	210	P	0.9974	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H210Q	True	H	210	Q	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His210Arg	True	H	210	R	0.9983	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His210Tyr	True	H	210	Y	0.9845	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr211Ter	True	Y	211	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr211Cys	True	Y	211	C	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y211D	True	Y	211	D	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr211Phe	True	Y	211	F	0.9658	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y211H	True	Y	211	H	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y211N	True	Y	211	N	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr211Ser	True	Y	211	S	0.9977	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y211X	True	Y	211	X		
+P49336	CDK8_HUMAN	CDK8		p.T212I	True	T	212	I	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr212Asn	True	T	212	N	0.7599	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr212Pro	True	T	212	P	0.9809	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T212S	True	T	212	S	0.621	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys213Ter	True	K	213	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys213Glu	True	K	213	E	0.9869	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K213I	True	K	213	I	0.9945	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K213N	True	K	213	N	0.9943	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys213Gln	True	K	213	Q	0.8881	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K213R	True	K	213	R	0.2796	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys213Thr	True	K	213	T	0.88	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K213X	True	K	213	X		
+P49336	CDK8_HUMAN	CDK8		p.A214D	True	A	214	D	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A214G	True	A	214	G	0.7867	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A214P	True	A	214	P	0.9944	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A214S	True	A	214	S	0.5397	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala214Thr	True	A	214	T	0.988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A214V	True	A	214	V	0.9959	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile215Leu	True	I	215	L	0.9746	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I215M	True	I	215	M	0.9839	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I215N	True	I	215	N	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I215S	True	I	215	S	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I215T	True	I	215	T	0.9906	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I215V	True	I	215	V	0.341	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D216A	True	D	216	A	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp216Glu	True	D	216	E	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D216G	True	D	216	G	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp216His	True	D	216	H	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp216Asn	True	D	216	N	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D216V	True	D	216	V	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D216Y	True	D	216	Y	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile217Asn	True	I	217	N	0.9812	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile217Ser	True	I	217	S	0.9683	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile217Val	True	I	217	V	0.1954	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Trp218Ter	True	W	218	*		
+P49336	CDK8_HUMAN	CDK8		p.W218C	True	W	218	C	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp218Gly	True	W	218	G	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W218R	True	W	218	R	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W218S	True	W	218	S	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W218X	True	W	218	X		
+P49336	CDK8_HUMAN	CDK8		p.Ala219Asp	True	A	219	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala219Gly	True	A	219	G	0.9824	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala219Pro	True	A	219	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A219S	True	A	219	S	0.8588	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala219Thr	True	A	219	T	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala219Val	True	A	219	V	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I220L	True	I	220	L	0.6845	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ile220Met	True	I	220	M	0.7506	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile220Arg	True	I	220	R	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile220Thr	True	I	220	T	0.8255	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I220V	True	I	220	V	0.1381	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly221Ala	True	G	221	A	0.9924	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly221Glu	True	G	221	E	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly221Arg	True	G	221	R	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly221Val	True	G	221	V	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G221W	True	G	221	W	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys222Ter	True	C	222	*		
+P49336	CDK8_HUMAN	CDK8		p.C222F	True	C	222	F	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys222Gly	True	C	222	G	0.9948	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys222Arg	True	C	222	R	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys222Ser	True	C	222	S	0.9977	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.C222W	True	C	222	W	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.C222X	True	C	222	X		
+P49336	CDK8_HUMAN	CDK8		p.C222Y	True	C	222	Y	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile223Lys	True	I	223	K	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I223L	True	I	223	L	0.9745	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I223M	True	I	223	M	0.9927	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile223Arg	True	I	223	R	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I223T	True	I	223	T	0.9979	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I223V	True	I	223	V	0.7997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe224Cys	True	F	224	C	0.9725	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F224I	True	F	224	I	0.9943	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F224L	True	F	224	L	0.9957	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F224S	True	F	224	S	0.9963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe224Val	True	F	224	V	0.9892	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F224Y	True	F	224	Y	0.7875	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala225Gly	True	A	225	G	0.6205	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A225P	True	A	225	P	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala225Ser	True	A	225	S	0.718	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala225Val	True	A	225	V	0.9972	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu226Ter	True	E	226	*		
+P49336	CDK8_HUMAN	CDK8		p.E226A	True	E	226	A	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu226Asp	True	E	226	D	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E226K	True	E	226	K	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E226Q	True	E	226	Q	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E226V	True	E	226	V	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E226X	True	E	226	X		
+P49336	CDK8_HUMAN	CDK8		p.L227I	True	L	227	I	0.8259	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L227P	True	L	227	P	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu227Gln	True	L	227	Q	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L227R	True	L	227	R	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L228P	True	L	228	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu228Gln	True	L	228	Q	0.9786	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L228V	True	L	228	V	0.6546	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr229Ala	True	T	229	A	0.9546	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr229Lys	True	T	229	K	0.9986	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T229M	True	T	229	M	0.9567	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T229P	True	T	229	P	0.9953	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr229Arg	True	T	229	R	0.9967	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr229Ser	True	T	229	S	0.918	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser230*	True	S	230	*		
+P49336	CDK8_HUMAN	CDK8		p.S230A	True	S	230	A	0.1921	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S230L	True	S	230	L	0.6481	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S230P	True	S	230	P	0.9951	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser230Thr	True	S	230	T	0.4964	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S230X	True	S	230	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu231Ter	True	E	231	*		
+P49336	CDK8_HUMAN	CDK8		p.E231A	True	E	231	A	0.9927	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E231D	True	E	231	D	0.9879	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E231Q	True	E	231	Q	0.979	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu231Val	True	E	231	V	0.9953	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E231X	True	E	231	X		
+P49336	CDK8_HUMAN	CDK8		p.Pro232Ala	True	P	232	A	0.9952	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro232Leu	True	P	232	L	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P232Q	True	P	232	Q	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro232Arg	True	P	232	R	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro232Ser	True	P	232	S	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P232T	True	P	232	T	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile233Lys	True	I	233	K	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile233Leu	True	I	233	L	0.5782	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ile233Met	True	I	233	M	0.8829	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I233R	True	I	233	R	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I233T	True	I	233	T	0.9981	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I233V	True	I	233	V	0.222	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.F234C	True	F	234	C	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F234I	True	F	234	I	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F234L	True	F	234	L	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe234Ser	True	F	234	S	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe234Val	True	F	234	V	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe234Tyr	True	F	234	Y	0.9937	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His235Asp	True	H	235	D	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His235Leu	True	H	235	L	0.9825	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H235N	True	H	235	N	0.9915	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H235P	True	H	235	P	0.9923	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H235Q	True	H	235	Q	0.9943	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His235Arg	True	H	235	R	0.9942	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H235Y	True	H	235	Y	0.9041	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys236Ter	True	C	236	*		
+P49336	CDK8_HUMAN	CDK8		p.Cys236Phe	True	C	236	F	0.9968	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Cys236Gly	True	C	236	G	0.9596	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.C236R	True	C	236	R	0.9998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.C236S	True	C	236	S	0.9916	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.C236X	True	C	236	X		
+P49336	CDK8_HUMAN	CDK8		p.Cys236Tyr	True	C	236	Y	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg237Ter	True	R	237	*		
+P49336	CDK8_HUMAN	CDK8		p.R237G	True	R	237	G	0.9937	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R237P	True	R	237	P	0.9959	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg237Gln	True	R	237	Q	0.961	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R237X	True	R	237	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln238*	True	Q	238	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln238Glu	True	Q	238	E	0.5682	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gln238His	True	Q	238	H	0.9948	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q238L	True	Q	238	L	0.9581	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q238P	True	Q	238	P	0.9522	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q238R	True	Q	238	R	0.9815	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q238X	True	Q	238	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu239*	True	E	239	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu239Ala	True	E	239	A	0.9949	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu239Asp	True	E	239	D	0.9888	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E239G	True	E	239	G	0.9913	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E239K	True	E	239	K	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu239Gln	True	E	239	Q	0.9961	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E239V	True	E	239	V	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E239X	True	E	239	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp240Glu	True	D	240	E	0.9961	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D240H	True	D	240	H	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D240N	True	D	240	N	0.9927	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D240V	True	D	240	V	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp240Tyr	True	D	240	Y	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile241Phe	True	I	241	F	0.9811	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I241L	True	I	241	L	0.9219	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile241Met	True	I	241	M	0.9448	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I241S	True	I	241	S	0.9963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile241Thr	True	I	241	T	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I241V	True	I	241	V	0.8632	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys242*	True	K	242	*		
+P49336	CDK8_HUMAN	CDK8		p.K242E	True	K	242	E	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys242Ile	True	K	242	I	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K242N	True	K	242	N	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys242Gln	True	K	242	Q	0.9872	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys242Arg	True	K	242	R	0.5159	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys242Thr	True	K	242	T	0.9945	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K242X	True	K	242	X		
+P49336	CDK8_HUMAN	CDK8		p.T243A	True	T	243	A	0.6653	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr243Ile	True	T	243	I	0.9834	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T243N	True	T	243	N	0.9097	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr243Pro	True	T	243	P	0.935	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr243Ser	True	T	243	S	0.8597	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S244C	True	S	244	C	0.7328	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser244Ile	True	S	244	I	0.9336	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser244Asn	True	S	244	N	0.7019	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S244R	True	S	244	R	0.9976	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn245His	True	N	245	H	0.7778	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn245Lys	True	N	245	K	0.9959	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N245S	True	N	245	S	0.2376	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N245T	True	N	245	T	0.5044	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N245Y	True	N	245	Y	0.9312	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P246A	True	P	246	A	0.9773	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro246His	True	P	246	H	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P246L	True	P	246	L	0.9932	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P246R	True	P	246	R	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P246S	True	P	246	S	0.9967	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P246T	True	P	246	T	0.9931	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr247*	True	Y	247	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr247Asp	True	Y	247	D	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr247Phe	True	Y	247	F	0.1657	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr247His	True	Y	247	H	0.9957	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y247S	True	Y	247	S	0.9954	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y247X	True	Y	247	X		
+P49336	CDK8_HUMAN	CDK8		p.His248Asp	True	H	248	D	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H248L	True	H	248	L	0.9928	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H248N	True	H	248	N	0.9878	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H248P	True	H	248	P	0.9977	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His248Gln	True	H	248	Q	0.9946	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H248R	True	H	248	R	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H248Y	True	H	248	Y	0.9884	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H249D	True	H	249	D	0.9598	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H249N	True	H	249	N	0.398	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.His249Pro	True	H	249	P	0.6942	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.His249Gln	True	H	249	Q	0.3348	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H249R	True	H	249	R	0.5613	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H249Y	True	H	249	Y	0.4569	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D250A	True	D	250	A	0.9937	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp250Glu	True	D	250	E	0.8495	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp250Gly	True	D	250	G	0.9931	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp250His	True	D	250	H	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp250Asn	True	D	250	N	0.9736	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D250V	True	D	250	V	0.9964	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D250Y	True	D	250	Y	0.9951	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gln251Ter	True	Q	251	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln251Glu	True	Q	251	E	0.972	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q251H	True	Q	251	H	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q251K	True	Q	251	K	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gln251Leu	True	Q	251	L	0.9969	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gln251Pro	True	Q	251	P	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gln251Arg	True	Q	251	R	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q251X	True	Q	251	X		
+P49336	CDK8_HUMAN	CDK8		p.Leu252Met	True	L	252	M	0.8377	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu252Pro	True	L	252	P	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu252Gln	True	L	252	Q	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L252R	True	L	252	R	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L252V	True	L	252	V	0.7844	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D253A	True	D	253	A	0.9817	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D253E	True	D	253	E	0.8114	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D253G	True	D	253	G	0.9729	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp253His	True	D	253	H	0.9888	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D253N	True	D	253	N	0.8559	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D253V	True	D	253	V	0.9923	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg254Ter	True	R	254	*		
+P49336	CDK8_HUMAN	CDK8		p.Arg254Gly	True	R	254	G	0.997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg254Ile	True	R	254	I	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R254K	True	R	254	K	0.7799	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg254Ser	True	R	254	S	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R254T	True	R	254	T	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R254X	True	R	254	X		
+P49336	CDK8_HUMAN	CDK8		p.Ile255Lys	True	I	255	K	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile255Leu	True	I	255	L	0.984	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I255M	True	I	255	M	0.9871	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile255Arg	True	I	255	R	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I255T	True	I	255	T	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I255V	True	I	255	V	0.8103	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe256Cys	True	F	256	C	0.9808	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F256I	True	F	256	I	0.9946	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F256L	True	F	256	L	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F256S	True	F	256	S	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe256Val	True	F	256	V	0.9922	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F256Y	True	F	256	Y	0.9448	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn257Asp	True	N	257	D	0.8534	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N257H	True	N	257	H	0.226	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N257I	True	N	257	I	0.5009	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N257K	True	N	257	K	0.9658	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N257S	True	N	257	S	0.0585	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N257T	True	N	257	T	0.1128	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn257Tyr	True	N	257	Y	0.4535	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.V258E	True	V	258	E	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val258Gly	True	V	258	G	0.9935	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val258Ile	True	V	258	I	0.2854	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Val258Leu	True	V	258	L	0.9838	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met259Ile	True	M	259	I	0.9897	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met259Lys	True	M	259	K	0.9965	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M259L	True	M	259	L	0.4719	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.M259T	True	M	259	T	0.9807	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met259Val	True	M	259	V	0.8284	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly260Ter	True	G	260	*		
+P49336	CDK8_HUMAN	CDK8		p.Gly260Ala	True	G	260	A	0.9918	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly260Glu	True	G	260	E	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly260Arg	True	G	260	R	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly260Val	True	G	260	V	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G260X	True	G	260	X		
+P49336	CDK8_HUMAN	CDK8		p.Phe261Cys	True	F	261	C	0.962	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe261Ile	True	F	261	I	0.9735	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe261Leu	True	F	261	L	0.9966	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F261S	True	F	261	S	0.9948	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe261Val	True	F	261	V	0.9691	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F261Y	True	F	261	Y	0.3561	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.P262A	True	P	262	A	0.9804	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro262His	True	P	262	H	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P262L	True	P	262	L	0.9875	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro262Ser	True	P	262	S	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P262T	True	P	262	T	0.9971	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A263E	True	A	263	E	0.7109	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A263G	True	A	263	G	0.119	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala263Pro	True	A	263	P	0.4294	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala263Ser	True	A	263	S	0.0839	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala263Thr	True	A	263	T	0.0901	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A263V	True	A	263	V	0.1188	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp264Ala	True	D	264	A	0.7197	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp264Glu	True	D	264	E	0.117	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp264Gly	True	D	264	G	0.7608	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D264N	True	D	264	N	0.5829	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D264V	True	D	264	V	0.7576	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D264Y	True	D	264	Y	0.8664	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys265*	True	K	265	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys265Glu	True	K	265	E	0.7538	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys265Asn	True	K	265	N	0.8772	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys265Gln	True	K	265	Q	0.4461	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K265R	True	K	265	R	0.0902	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys265Thr	True	K	265	T	0.7255	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K265X	True	K	265	X		
+P49336	CDK8_HUMAN	CDK8		p.D266A	True	D	266	A	0.6971	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D266E	True	D	266	E	0.2433	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp266Gly	True	D	266	G	0.847	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp266His	True	D	266	H	0.8846	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp266Tyr	True	D	266	Y	0.7571	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp267Ter	True	W	267	*		
+P49336	CDK8_HUMAN	CDK8		p.Trp267Cys	True	W	267	C	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp267Gly	True	W	267	G	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp267Leu	True	W	267	L	0.998	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W267R	True	W	267	R	1.0	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Trp267Ser	True	W	267	S	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.W267X	True	W	267	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu268Ter	True	E	268	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu268Ala	True	E	268	A	0.3239	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu268Asp	True	E	268	D	0.1529	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Glu268Gly	True	E	268	G	0.4221	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu268Lys	True	E	268	K	0.6173	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E268V	True	E	268	V	0.3653	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E268X	True	E	268	X		
+P49336	CDK8_HUMAN	CDK8		p.D269A	True	D	269	A	0.9482	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp269Glu	True	D	269	E	0.8785	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp269His	True	D	269	H	0.9871	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D269N	True	D	269	N	0.8599	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D269V	True	D	269	V	0.9758	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D269Y	True	D	269	Y	0.9481	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile270Lys	True	I	270	K	0.9931	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I270L	True	I	270	L	0.2074	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.I270M	True	I	270	M	0.2288	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile270Arg	True	I	270	R	0.987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I270T	True	I	270	T	0.9659	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile270Val	True	I	270	V	0.197	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys271*	True	K	271	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys271Glu	True	K	271	E	0.8758	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K271N	True	K	271	N	0.9535	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys271Gln	True	K	271	Q	0.3921	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K271R	True	K	271	R	0.0613	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys271Thr	True	K	271	T	0.8181	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K271X	True	K	271	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys272Ter	True	K	272	*		
+P49336	CDK8_HUMAN	CDK8		p.K272E	True	K	272	E	0.9385	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K272M	True	K	272	M	0.8538	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys272Asn	True	K	272	N	0.9265	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K272Q	True	K	272	Q	0.6063	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K272R	True	K	272	R	0.1151	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K272T	True	K	272	T	0.8816	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K272X	True	K	272	X		
+P49336	CDK8_HUMAN	CDK8		p.M273I	True	M	273	I	0.9972	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M273K	True	M	273	K	0.9976	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M273L	True	M	273	L	0.7801	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M273R	True	M	273	R	0.9987	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met273Thr	True	M	273	T	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M273V	True	M	273	V	0.9825	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P274H	True	P	274	H	0.9971	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P274L	True	P	274	L	0.9908	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P274R	True	P	274	R	0.9933	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro274Ser	True	P	274	S	0.9949	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P274T	True	P	274	T	0.9908	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu275*	True	E	275	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu275Ala	True	E	275	A	0.97	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu275Asp	True	E	275	D	0.7519	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E275G	True	E	275	G	0.9555	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu275Gln	True	E	275	Q	0.9634	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E275V	True	E	275	V	0.9926	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E275X	True	E	275	X		
+P49336	CDK8_HUMAN	CDK8		p.His276Asp	True	H	276	D	0.9709	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H276L	True	H	276	L	0.6286	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H276P	True	H	276	P	0.983	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His276Gln	True	H	276	Q	0.7794	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His276Arg	True	H	276	R	0.8544	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His276Tyr	True	H	276	Y	0.0766	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser277*	True	S	277	*		
+P49336	CDK8_HUMAN	CDK8		p.Ser277Ala	True	S	277	A	0.0617	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser277Pro	True	S	277	P	0.0835	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S277T	True	S	277	T	0.0688	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S277X	True	S	277	X		
+P49336	CDK8_HUMAN	CDK8		p.Thr278Ala	True	T	278	A	0.1204	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T278I	True	T	278	I	0.3563	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr278Lys	True	T	278	K	0.8942	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T278P	True	T	278	P	0.5794	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T278R	True	T	278	R	0.8789	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr278Ser	True	T	278	S	0.1601	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu279*	True	L	279	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu279Phe	True	L	279	F	0.877	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L279I	True	L	279	I	0.6824	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu279Ser	True	L	279	S	0.9971	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu279Val	True	L	279	V	0.6567	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L279X	True	L	279	X		
+P49336	CDK8_HUMAN	CDK8		p.Met280Ile	True	M	280	I	0.1889	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Met280Lys	True	M	280	K	0.803	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met280Leu	True	M	280	L	0.0868	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Met280Arg	True	M	280	R	0.8172	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M280T	True	M	280	T	0.1433	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.M280V	True	M	280	V	0.0866	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys281Ter	True	K	281	*		
+P49336	CDK8_HUMAN	CDK8		p.K281E	True	K	281	E	0.9548	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys281Asn	True	K	281	N	0.9535	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K281Q	True	K	281	Q	0.6872	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys281Arg	True	K	281	R	0.1211	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys281Thr	True	K	281	T	0.9245	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K281X	True	K	281	X		
+P49336	CDK8_HUMAN	CDK8		p.D282A	True	D	282	A	0.9796	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp282Glu	True	D	282	E	0.8314	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D282G	True	D	282	G	0.9833	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D282H	True	D	282	H	0.98	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D282N	True	D	282	N	0.8923	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp282Val	True	D	282	V	0.9858	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp282Tyr	True	D	282	Y	0.9694	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe283Cys	True	F	283	C	0.9568	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe283Ile	True	F	283	I	0.9283	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe283Leu	True	F	283	L	0.9976	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F283S	True	F	283	S	0.9966	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe283Val	True	F	283	V	0.9398	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe283Tyr	True	F	283	Y	0.7999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg284Ter	True	R	284	*		
+P49336	CDK8_HUMAN	CDK8		p.R284G	True	R	284	G	0.8862	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R284I	True	R	284	I	0.9613	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg284Lys	True	R	284	K	0.1843	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.R284S	True	R	284	S	0.9646	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R284T	True	R	284	T	0.9506	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R284X	True	R	284	X		
+P49336	CDK8_HUMAN	CDK8		p.Arg285Ter	True	R	285	*		
+P49336	CDK8_HUMAN	CDK8		p.R285G	True	R	285	G	0.8859	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R285I	True	R	285	I	0.9449	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg285Lys	True	R	285	K	0.1651	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.R285S	True	R	285	S	0.9737	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R285T	True	R	285	T	0.9497	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R285X	True	R	285	X		
+P49336	CDK8_HUMAN	CDK8		p.Asn286Asp	True	N	286	D	0.7505	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.N286I	True	N	286	I	0.2105	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn286Lys	True	N	286	K	0.9039	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn286Ser	True	N	286	S	0.0695	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn286Thr	True	N	286	T	0.0755	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn286Tyr	True	N	286	Y	0.3751	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr287Ala	True	T	287	A	0.0787	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T287K	True	T	287	K	0.8804	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T287P	True	T	287	P	0.1932	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr287Arg	True	T	287	R	0.8756	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr287Ser	True	T	287	S	0.0802	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr288Ter	True	Y	288	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr288Asp	True	Y	288	D	0.994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y288F	True	Y	288	F	0.2276	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y288H	True	Y	288	H	0.96	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y288N	True	Y	288	N	0.9651	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y288S	True	Y	288	S	0.9557	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y288X	True	Y	288	X		
+P49336	CDK8_HUMAN	CDK8		p.T289I	True	T	289	I	0.1309	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T289S	True	T	289	S	0.0697	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn290Asp	True	N	290	D	0.6886	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N290H	True	N	290	H	0.2143	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn290Ile	True	N	290	I	0.3763	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asn290Lys	True	N	290	K	0.9174	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asn290Ser	True	N	290	S	0.0612	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N290T	True	N	290	T	0.095	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N290Y	True	N	290	Y	0.4457	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Cys291*	True	C	291	*		
+P49336	CDK8_HUMAN	CDK8		p.C291F	True	C	291	F	0.6086	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.C291G	True	C	291	G	0.4727	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.C291R	True	C	291	R	0.9772	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.C291S	True	C	291	S	0.4066	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Cys291Trp	True	C	291	W	0.9072	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.C291X	True	C	291	X		
+P49336	CDK8_HUMAN	CDK8		p.Ser292Cys	True	S	292	C	0.1577	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser292Gly	True	S	292	G	0.2662	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser292Ile	True	S	292	I	0.7782	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser292Asn	True	S	292	N	0.3357	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S292R	True	S	292	R	0.9953	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser292Thr	True	S	292	T	0.1514	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu293His	True	L	293	H	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu293Ile	True	L	293	I	0.7435	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L293P	True	L	293	P	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu293Arg	True	L	293	R	0.9977	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L293V	True	L	293	V	0.7887	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile294Phe	True	I	294	F	0.1856	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.I294L	True	I	294	L	0.0889	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.I294M	True	I	294	M	0.0849	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile294Asn	True	I	294	N	0.3339	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ile294Ser	True	I	294	S	0.2656	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile294Thr	True	I	294	T	0.2609	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile294Val	True	I	294	V	0.0759	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys295*	True	K	295	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys295Glu	True	K	295	E	0.9893	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K295M	True	K	295	M	0.9751	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K295N	True	K	295	N	0.9753	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys295Arg	True	K	295	R	0.1142	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys295Thr	True	K	295	T	0.9548	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K295X	True	K	295	X		
+P49336	CDK8_HUMAN	CDK8		p.Tyr296*	True	Y	296	*		
+P49336	CDK8_HUMAN	CDK8		p.Y296C	True	Y	296	C	0.9948	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr296Asp	True	Y	296	D	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y296F	True	Y	296	F	0.5747	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Tyr296His	True	Y	296	H	0.9954	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr296Asn	True	Y	296	N	0.9932	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr296Ser	True	Y	296	S	0.9951	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y296X	True	Y	296	X		
+P49336	CDK8_HUMAN	CDK8		p.Met297Ile	True	M	297	I	0.983	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met297Lys	True	M	297	K	0.9955	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met297Leu	True	M	297	L	0.5262	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Met297Arg	True	M	297	R	0.9945	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M297T	True	M	297	T	0.966	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu298Ter	True	E	298	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu298Ala	True	E	298	A	0.9191	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E298D	True	E	298	D	0.172	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Glu298Lys	True	E	298	K	0.9787	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E298Q	True	E	298	Q	0.8341	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E298V	True	E	298	V	0.9586	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E298X	True	E	298	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys299*	True	K	299	*		
+P49336	CDK8_HUMAN	CDK8		p.K299E	True	K	299	E	0.9935	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys299Ile	True	K	299	I	0.9899	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys299Asn	True	K	299	N	0.9902	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K299Q	True	K	299	Q	0.9095	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K299R	True	K	299	R	0.1288	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K299X	True	K	299	X		
+P49336	CDK8_HUMAN	CDK8		p.H300D	True	H	300	D	0.9978	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H300L	True	H	300	L	0.8678	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.H300N	True	H	300	N	0.7747	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His300Pro	True	H	300	P	0.9882	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.His300Gln	True	H	300	Q	0.9255	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K301E	True	K	301	E	0.989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K301I	True	K	301	I	0.9934	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys301Asn	True	K	301	N	0.9821	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K301Q	True	K	301	Q	0.8084	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K301R	True	K	301	R	0.1013	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Val302Ala	True	V	302	A	0.9347	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V302D	True	V	302	D	0.9979	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val302Phe	True	V	302	F	0.7847	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V302G	True	V	302	G	0.9407	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V302L	True	V	302	L	0.6392	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys303*	True	K	303	*		
+P49336	CDK8_HUMAN	CDK8		p.K303E	True	K	303	E	0.9371	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys303Ile	True	K	303	I	0.9445	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys303Asn	True	K	303	N	0.9242	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K303Q	True	K	303	Q	0.555	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K303R	True	K	303	R	0.1186	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys303Thr	True	K	303	T	0.8509	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K303X	True	K	303	X		
+P49336	CDK8_HUMAN	CDK8		p.P304A	True	P	304	A	0.0722	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro304Leu	True	P	304	L	0.2328	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P304Q	True	P	304	Q	0.3483	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Pro304Arg	True	P	304	R	0.8343	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro304Ser	True	P	304	S	0.1636	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P304T	True	P	304	T	0.1368	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp305Ala	True	D	305	A	0.6899	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp305Glu	True	D	305	E	0.1597	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D305G	True	D	305	G	0.6549	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp305His	True	D	305	H	0.8931	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp305Asn	True	D	305	N	0.4117	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D305V	True	D	305	V	0.7704	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D305Y	True	D	305	Y	0.8619	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S306C	True	S	306	C	0.1258	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S306G	True	S	306	G	0.1544	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser306Ile	True	S	306	I	0.7906	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser306Asn	True	S	306	N	0.4972	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S306R	True	S	306	R	0.9925	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S306T	True	S	306	T	0.1063	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys307Ter	True	K	307	*		
+P49336	CDK8_HUMAN	CDK8		p.K307E	True	K	307	E	0.6783	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys307Ile	True	K	307	I	0.8145	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys307Asn	True	K	307	N	0.8516	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys307Gln	True	K	307	Q	0.2848	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K307R	True	K	307	R	0.0811	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K307T	True	K	307	T	0.5958	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K307X	True	K	307	X		
+P49336	CDK8_HUMAN	CDK8		p.Ala308Glu	True	A	308	E	0.8401	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ala308Gly	True	A	308	G	0.2752	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala308Pro	True	A	308	P	0.3685	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala308Ser	True	A	308	S	0.1398	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala308Val	True	A	308	V	0.1944	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.F309C	True	F	309	C	0.9498	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F309I	True	F	309	I	0.9826	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F309L	True	F	309	L	0.9969	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F309S	True	F	309	S	0.9971	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F309V	True	F	309	V	0.9678	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe309Tyr	True	F	309	Y	0.5785	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.His310Asp	True	H	310	D	0.3469	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H310L	True	H	310	L	0.0421	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H310N	True	H	310	N	0.0723	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His310Pro	True	H	310	P	0.5018	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.His310Gln	True	H	310	Q	0.09	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His310Tyr	True	H	310	Y	0.0781	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu311*	True	L	311	*		
+P49336	CDK8_HUMAN	CDK8		p.L311F	True	L	311	F	0.9197	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L311V	True	L	311	V	0.5707	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu311Trp	True	L	311	W	0.9969	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L311X	True	L	311	X		
+P49336	CDK8_HUMAN	CDK8		p.Leu312His	True	L	312	H	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu312Ile	True	L	312	I	0.8285	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L312P	True	L	312	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L312R	True	L	312	R	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu312Val	True	L	312	V	0.8686	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Q313L	True	Q	313	L	0.3017	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Q313R	True	Q	313	R	0.4264	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys314Asn	True	K	314	N	0.7963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys314Gln	True	K	314	Q	0.2263	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys314Thr	True	K	314	T	0.6756	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu315Met	True	L	315	M	0.2817	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L315P	True	L	315	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L315Q	True	L	315	Q	0.9939	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L315R	True	L	315	R	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L316F	True	L	316	F	0.9775	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu316His	True	L	316	H	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L316P	True	L	316	P	0.9999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L316R	True	L	316	R	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu316Val	True	L	316	V	0.9662	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T317A	True	T	317	A	0.1368	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T317N	True	T	317	N	0.4069	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T317S	True	T	317	S	0.2537	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.M318I	True	M	318	I	0.9617	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M318K	True	M	318	K	0.9951	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met318Leu	True	M	318	L	0.5696	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.M318R	True	M	318	R	0.9927	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Met318Thr	True	M	318	T	0.9674	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D319E	True	D	319	E	0.9826	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp319Gly	True	D	319	G	0.9968	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp319His	True	D	319	H	0.9939	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D319N	True	D	319	N	0.8395	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D319V	True	D	319	V	0.9908	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp319Tyr	True	D	319	Y	0.988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P320A	True	P	320	A	0.988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro320Leu	True	P	320	L	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P320Q	True	P	320	Q	0.9995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P320R	True	P	320	R	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro320Thr	True	P	320	T	0.9973	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I321K	True	I	321	K	0.6074	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ile321Leu	True	I	321	L	0.0677	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile321Met	True	I	321	M	0.0723	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile321Arg	True	I	321	R	0.5657	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ile321Thr	True	I	321	T	0.0773	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile321Val	True	I	321	V	0.0578	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys322*	True	K	322	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys322Glu	True	K	322	E	0.6779	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K322M	True	K	322	M	0.6456	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K322N	True	K	322	N	0.8405	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys322Arg	True	K	322	R	0.0669	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K322T	True	K	322	T	0.639	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K322X	True	K	322	X		
+P49336	CDK8_HUMAN	CDK8		p.Arg323Ter	True	R	323	*		
+P49336	CDK8_HUMAN	CDK8		p.Arg323Gly	True	R	323	G	0.9996	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg323Leu	True	R	323	L	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg323Gln	True	R	323	Q	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R323X	True	R	323	X		
+P49336	CDK8_HUMAN	CDK8		p.Ile324Leu	True	I	324	L	0.1377	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.I324M	True	I	324	M	0.1553	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.I324N	True	I	324	N	0.9019	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile324Ser	True	I	324	S	0.8123	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I324T	True	I	324	T	0.7283	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile324Val	True	I	324	V	0.1016	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr325Ala	True	T	325	A	0.3595	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr325Asn	True	T	325	N	0.3434	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr325Pro	True	T	325	P	0.5364	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T325S	True	T	325	S	0.1239	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser326Ter	True	S	326	*		
+P49336	CDK8_HUMAN	CDK8		p.Ser326Ala	True	S	326	A	0.1329	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser326Leu	True	S	326	L	0.9347	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S326P	True	S	326	P	0.9708	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser326Thr	True	S	326	T	0.511	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S326X	True	S	326	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu327Ter	True	E	327	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu327Ala	True	E	327	A	0.1977	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Glu327Asp	True	E	327	D	0.1404	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E327G	True	E	327	G	0.2738	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E327K	True	E	327	K	0.3653	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E327V	True	E	327	V	0.3732	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E327X	True	E	327	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln328*	True	Q	328	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln328Glu	True	Q	328	E	0.1141	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln328His	True	Q	328	H	0.25	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q328L	True	Q	328	L	0.0976	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q328P	True	Q	328	P	0.8984	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gln328Arg	True	Q	328	R	0.3382	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Q328X	True	Q	328	X		
+P49336	CDK8_HUMAN	CDK8		p.Ala329Asp	True	A	329	D	0.9994	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A329G	True	A	329	G	0.4758	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala329Pro	True	A	329	P	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A329T	True	A	329	T	0.9277	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A329V	True	A	329	V	0.9366	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.M330I	True	M	330	I	0.5015	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Met330Lys	True	M	330	K	0.5456	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.M330L	True	M	330	L	0.0787	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.M330R	True	M	330	R	0.6412	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Met330Thr	True	M	330	T	0.6489	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Met330Val	True	M	330	V	0.1568	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln331Ter	True	Q	331	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln331Glu	True	Q	331	E	0.0877	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln331His	True	Q	331	H	0.1608	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q331K	True	Q	331	K	0.0994	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln331Leu	True	Q	331	L	0.0989	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q331R	True	Q	331	R	0.113	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q331X	True	Q	331	X		
+P49336	CDK8_HUMAN	CDK8		p.D332A	True	D	332	A	0.9369	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D332E	True	D	332	E	0.793	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp332His	True	D	332	H	0.8387	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D332N	True	D	332	N	0.8147	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D332V	True	D	332	V	0.9677	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D332Y	True	D	332	Y	0.9275	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro333Ala	True	P	333	A	0.0532	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro333His	True	P	333	H	0.1312	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P333L	True	P	333	L	0.0938	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P333R	True	P	333	R	0.2478	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P333S	True	P	333	S	0.0661	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro333Thr	True	P	333	T	0.0681	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr334*	True	Y	334	*		
+P49336	CDK8_HUMAN	CDK8		p.Y334C	True	Y	334	C	0.944	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y334D	True	Y	334	D	0.9982	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr334Phe	True	Y	334	F	0.1643	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y334H	True	Y	334	H	0.9875	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y334S	True	Y	334	S	0.9823	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y334X	True	Y	334	X		
+P49336	CDK8_HUMAN	CDK8		p.F335C	True	F	335	C	0.9944	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe335Ile	True	F	335	I	0.9871	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe335Leu	True	F	335	L	0.9943	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F335V	True	F	335	V	0.9854	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu336*	True	L	336	*		
+P49336	CDK8_HUMAN	CDK8		p.L336F	True	L	336	F	0.126	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L336I	True	L	336	I	0.1069	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu336Ser	True	L	336	S	0.0918	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu336Val	True	L	336	V	0.0811	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L336X	True	L	336	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu337*	True	E	337	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu337Ala	True	E	337	A	0.6332	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu337Asp	True	E	337	D	0.2593	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E337G	True	E	337	G	0.6771	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E337K	True	E	337	K	0.8845	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu337Gln	True	E	337	Q	0.4986	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E337V	True	E	337	V	0.6705	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E337X	True	E	337	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp338Ala	True	D	338	A	0.2865	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp338Glu	True	D	338	E	0.0883	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D338H	True	D	338	H	0.6227	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp338Asn	True	D	338	N	0.2441	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D338V	True	D	338	V	0.3707	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D338Y	True	D	338	Y	0.5261	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.P339L	True	P	339	L	0.9451	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro339Gln	True	P	339	Q	0.9719	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro339Arg	True	P	339	R	0.978	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P339T	True	P	339	T	0.895	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.L340F	True	L	340	F	0.13	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L340H	True	L	340	H	0.1677	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu340Ile	True	L	340	I	0.0951	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L340P	True	L	340	P	0.1425	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L340R	True	L	340	R	0.1378	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu340Val	True	L	340	V	0.0777	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro341Ala	True	P	341	A	0.5546	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Pro341His	True	P	341	H	0.985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P341L	True	P	341	L	0.8829	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro341Arg	True	P	341	R	0.9868	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P341S	True	P	341	S	0.9599	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P341T	True	P	341	T	0.9274	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T342A	True	T	342	A	0.0886	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr342Ile	True	T	342	I	0.3591	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T342K	True	T	342	K	0.4776	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T342P	True	T	342	P	0.672	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ser343Ter	True	S	343	*		
+P49336	CDK8_HUMAN	CDK8		p.S343A	True	S	343	A	0.0548	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S343L	True	S	343	L	0.0639	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S343P	True	S	343	P	0.0832	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S343T	True	S	343	T	0.0628	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S343X	True	S	343	X		
+P49336	CDK8_HUMAN	CDK8		p.D344A	True	D	344	A	0.9824	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp344Glu	True	D	344	E	0.9384	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp344His	True	D	344	H	0.9895	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp344Asn	True	D	344	N	0.7413	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp344Val	True	D	344	V	0.9848	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp344Tyr	True	D	344	Y	0.9851	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val345Ala	True	V	345	A	0.6638	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.V345D	True	V	345	D	0.9991	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V345G	True	V	345	G	0.9245	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val345Ile	True	V	345	I	0.3244	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.V345L	True	V	345	L	0.9733	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F346C	True	F	346	C	0.9981	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe346Leu	True	F	346	L	0.9985	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe346Val	True	F	346	V	0.9968	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe346Tyr	True	F	346	Y	0.9631	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A347D	True	A	347	D	0.496	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A347G	True	A	347	G	0.1314	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala347Pro	True	A	347	P	0.8282	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.A347S	True	A	347	S	0.0833	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A347T	True	A	347	T	0.1	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala347Val	True	A	347	V	0.1222	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly348Ala	True	G	348	A	0.2862	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G348C	True	G	348	C	0.4053	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G348D	True	G	348	D	0.5314	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly348Arg	True	G	348	R	0.8242	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly348Ser	True	G	348	S	0.1462	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly348Val	True	G	348	V	0.664	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Cys349Ter	True	C	349	*		
+P49336	CDK8_HUMAN	CDK8		p.Cys349Phe	True	C	349	F	0.103	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Cys349Gly	True	C	349	G	0.177	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.C349R	True	C	349	R	0.6169	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Cys349Ser	True	C	349	S	0.2018	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.C349W	True	C	349	W	0.4362	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.C349X	True	C	349	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln350Ter	True	Q	350	*		
+P49336	CDK8_HUMAN	CDK8		p.Q350E	True	Q	350	E	0.1395	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln350His	True	Q	350	H	0.1593	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q350K	True	Q	350	K	0.2438	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln350Leu	True	Q	350	L	0.0853	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q350P	True	Q	350	P	0.0587	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q350R	True	Q	350	R	0.307	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Q350X	True	Q	350	X		
+P49336	CDK8_HUMAN	CDK8		p.Ile351Phe	True	I	351	F	0.9325	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile351Leu	True	I	351	L	0.7922	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I351M	True	I	351	M	0.8274	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I351N	True	I	351	N	0.9918	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile351Ser	True	I	351	S	0.995	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.I351T	True	I	351	T	0.9963	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ile351Val	True	I	351	V	0.6511	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.P352A	True	P	352	A	0.7822	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro352His	True	P	352	H	0.9696	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P352L	True	P	352	L	0.8682	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro352Arg	True	P	352	R	0.9691	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro352Ser	True	P	352	S	0.9353	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P352T	True	P	352	T	0.9037	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr353*	True	Y	353	*		
+P49336	CDK8_HUMAN	CDK8		p.Y353C	True	Y	353	C	0.9956	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y353D	True	Y	353	D	0.9997	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y353F	True	Y	353	F	0.6625	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Y353H	True	Y	353	H	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y353N	True	Y	353	N	0.9988	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr353Ser	True	Y	353	S	0.9958	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Y353X	True	Y	353	X		
+P49336	CDK8_HUMAN	CDK8		p.P354A	True	P	354	A	0.6396	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Pro354Leu	True	P	354	L	0.9172	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro354Arg	True	P	354	R	0.9653	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro354Ser	True	P	354	S	0.8803	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys355Ter	True	K	355	*		
+P49336	CDK8_HUMAN	CDK8		p.K355E	True	K	355	E	0.9605	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K355I	True	K	355	I	0.9729	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K355N	True	K	355	N	0.9889	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K355Q	True	K	355	Q	0.7329	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys355Arg	True	K	355	R	0.1382	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K355T	True	K	355	T	0.939	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K355X	True	K	355	X		
+P49336	CDK8_HUMAN	CDK8		p.Arg356Gly	True	R	356	G	0.9992	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg356Leu	True	R	356	L	0.9989	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg356Pro	True	R	356	P	0.999	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg356Gln	True	R	356	Q	0.9986	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu357Ter	True	E	357	*		
+P49336	CDK8_HUMAN	CDK8		p.E357A	True	E	357	A	0.9486	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu357Asp	True	E	357	D	0.5599	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E357K	True	E	357	K	0.9896	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E357V	True	E	357	V	0.9715	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E357X	True	E	357	X		
+P49336	CDK8_HUMAN	CDK8		p.Phe358Cys	True	F	358	C	0.9872	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F358I	True	F	358	I	0.9821	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F358L	True	F	358	L	0.9993	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.F358S	True	F	358	S	0.9965	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe358Val	True	F	358	V	0.9806	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Phe358Tyr	True	F	358	Y	0.5849	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Leu359Ter	True	L	359	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu359Phe	True	L	359	F	0.8847	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu359Ile	True	L	359	I	0.2135	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L359S	True	L	359	S	0.9868	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Leu359Val	True	L	359	V	0.4712	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L359X	True	L	359	X		
+P49336	CDK8_HUMAN	CDK8		p.T360A	True	T	360	A	0.1439	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr360Lys	True	T	360	K	0.7213	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Thr360Pro	True	T	360	P	0.232	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr360Arg	True	T	360	R	0.7276	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.T360S	True	T	360	S	0.0963	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Glu361Ter	True	E	361	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu361Ala	True	E	361	A	0.7198	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E361D	True	E	361	D	0.1181	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E361G	True	E	361	G	0.6479	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu361Gln	True	E	361	Q	0.7627	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E361X	True	E	361	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu362*	True	E	362	*		
+P49336	CDK8_HUMAN	CDK8		p.E362A	True	E	362	A	0.6916	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E362D	True	E	362	D	0.0659	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.E362G	True	E	362	G	0.6178	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu362Val	True	E	362	V	0.7705	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.E362X	True	E	362	X		
+P49336	CDK8_HUMAN	CDK8		p.Glu363*	True	E	363	*		
+P49336	CDK8_HUMAN	CDK8		p.Glu363Asp	True	E	363	D	0.1032	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Glu363Gly	True	E	363	G	0.6177	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu363Lys	True	E	363	K	0.9071	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Glu363Gln	True	E	363	Q	0.6967	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Glu363Val	True	E	363	V	0.6751	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.E363X	True	E	363	X		
+P49336	CDK8_HUMAN	CDK8		p.Pro364Ala	True	P	364	A	0.0571	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P364H	True	P	364	H	0.2824	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro364Leu	True	P	364	L	0.1254	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro364Ser	True	P	364	S	0.0991	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro364Thr	True	P	364	T	0.0644	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D365A	True	D	365	A	0.4861	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp365Glu	True	D	365	E	0.0684	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D365G	True	D	365	G	0.5083	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp365His	True	D	365	H	0.8123	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp365Asn	True	D	365	N	0.4287	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp365Val	True	D	365	V	0.532	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D365Y	True	D	365	Y	0.7295	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D366A	True	D	366	A	0.5434	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp366Glu	True	D	366	E	0.1026	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D366G	True	D	366	G	0.5209	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D366H	True	D	366	H	0.7719	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D366N	True	D	366	N	0.3651	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D366V	True	D	366	V	0.5636	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys367*	True	K	367	*		
+P49336	CDK8_HUMAN	CDK8		p.K367E	True	K	367	E	0.7227	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys367Ile	True	K	367	I	0.8223	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K367N	True	K	367	N	0.7644	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys367Arg	True	K	367	R	0.1077	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K367T	True	K	367	T	0.5491	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K367X	True	K	367	X		
+P49336	CDK8_HUMAN	CDK8		p.Gly368Ter	True	G	368	*		
+P49336	CDK8_HUMAN	CDK8		p.Gly368Ala	True	G	368	A	0.065	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G368V	True	G	368	V	0.0847	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G368X	True	G	368	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp369Ala	True	D	369	A	0.4284	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp369Glu	True	D	369	E	0.0807	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp369Gly	True	D	369	G	0.3976	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp369His	True	D	369	H	0.645	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp369Asn	True	D	369	N	0.2428	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D369V	True	D	369	V	0.4514	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys370Ter	True	K	370	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys370Glu	True	K	370	E	0.4928	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys370Ile	True	K	370	I	0.6214	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K370N	True	K	370	N	0.5704	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys370Gln	True	K	370	Q	0.1752	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys370Arg	True	K	370	R	0.0832	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys370Thr	True	K	370	T	0.3496	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.K370X	True	K	370	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys371Ter	True	K	371	*		
+P49336	CDK8_HUMAN	CDK8		p.K371E	True	K	371	E	0.3522	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys371Met	True	K	371	M	0.392	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys371Asn	True	K	371	N	0.3015	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys371Gln	True	K	371	Q	0.1194	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys371Arg	True	K	371	R	0.0879	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K371T	True	K	371	T	0.2167	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.K371X	True	K	371	X		
+P49336	CDK8_HUMAN	CDK8		p.N372D	True	N	372	D	0.2825	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N372H	True	N	372	H	0.1267	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn372Ile	True	N	372	I	0.1227	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N372K	True	N	372	K	0.4324	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asn372Ser	True	N	372	S	0.0837	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn372Thr	True	N	372	T	0.0764	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N372Y	True	N	372	Y	0.2002	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln373*	True	Q	373	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln373Glu	True	Q	373	E	0.149	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q373H	True	Q	373	H	0.1096	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln373Leu	True	Q	373	L	0.0845	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q373X	True	Q	373	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln374*	True	Q	374	*		
+P49336	CDK8_HUMAN	CDK8		p.Q374E	True	Q	374	E	0.1509	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q374K	True	Q	374	K	0.2518	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q374L	True	Q	374	L	0.0835	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln374Pro	True	Q	374	P	0.0591	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln374Arg	True	Q	374	R	0.3031	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Q374X	True	Q	374	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln375Ter	True	Q	375	*		
+P49336	CDK8_HUMAN	CDK8		p.Q375E	True	Q	375	E	0.1553	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln375His	True	Q	375	H	0.1277	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q375K	True	Q	375	K	0.2414	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln375Leu	True	Q	375	L	0.0849	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q375P	True	Q	375	P	0.0598	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q375R	True	Q	375	R	0.2811	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q375X	True	Q	375	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln376Ter	True	Q	376	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln376Glu	True	Q	376	E	0.1505	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln376His	True	Q	376	H	0.1263	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln376Lys	True	Q	376	K	0.2197	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q376L	True	Q	376	L	0.0925	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln376Pro	True	Q	376	P	0.0641	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q376R	True	Q	376	R	0.2681	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q376X	True	Q	376	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln377Ter	True	Q	377	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln377His	True	Q	377	H	0.1281	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q377K	True	Q	377	K	0.234	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q377L	True	Q	377	L	0.0968	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q377P	True	Q	377	P	0.0576	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln377Arg	True	Q	377	R	0.2753	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q377X	True	Q	377	X		
+P49336	CDK8_HUMAN	CDK8		p.Gly378Ala	True	G	378	A	0.0855	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G378C	True	G	378	C	0.1256	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly378Asp	True	G	378	D	0.365	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G378R	True	G	378	R	0.6297	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G378S	True	G	378	S	0.0708	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn379Asp	True	N	379	D	0.2394	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn379His	True	N	379	H	0.1173	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N379I	True	N	379	I	0.1311	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn379Lys	True	N	379	K	0.4186	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N379S	True	N	379	S	0.066	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn379Thr	True	N	379	T	0.0717	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N379Y	True	N	379	Y	0.1891	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N380D	True	N	380	D	0.2568	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N380H	True	N	380	H	0.1098	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N380K	True	N	380	K	0.4625	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N380S	True	N	380	S	0.0616	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn380Thr	True	N	380	T	0.0625	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N380Y	True	N	380	Y	0.1962	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His381Asp	True	H	381	D	0.2143	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His381Leu	True	H	381	L	0.0714	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H381N	True	H	381	N	0.0449	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His381Pro	True	H	381	P	0.0648	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H381Q	True	H	381	Q	0.0757	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His381Arg	True	H	381	R	0.1876	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H381Y	True	H	381	Y	0.114	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T382A	True	T	382	A	0.0661	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T382N	True	T	382	N	0.0749	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T382P	True	T	382	P	0.0771	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr382Ser	True	T	382	S	0.0663	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn383Asp	True	N	383	D	0.2521	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N383H	True	N	383	H	0.1304	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N383I	True	N	383	I	0.1848	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N383K	True	N	383	K	0.475	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asn383Ser	True	N	383	S	0.0627	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn383Thr	True	N	383	T	0.0747	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn383Tyr	True	N	383	Y	0.2286	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly384*	True	G	384	*		
+P49336	CDK8_HUMAN	CDK8		p.Gly384Ala	True	G	384	A	0.09	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly384Glu	True	G	384	E	0.4054	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly384Arg	True	G	384	R	0.6192	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G384V	True	G	384	V	0.0912	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G384X	True	G	384	X		
+P49336	CDK8_HUMAN	CDK8		p.Thr385Ala	True	T	385	A	0.0592	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr385Ile	True	T	385	I	0.1225	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr385Asn	True	T	385	N	0.0722	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T385P	True	T	385	P	0.0743	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr385Ser	True	T	385	S	0.0682	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly386Ala	True	G	386	A	0.0812	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly386Cys	True	G	386	C	0.1165	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G386D	True	G	386	D	0.4411	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G386R	True	G	386	R	0.6157	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly386Ser	True	G	386	S	0.0716	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H387D	True	H	387	D	0.226	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His387Leu	True	H	387	L	0.0616	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His387Asn	True	H	387	N	0.0501	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H387P	True	H	387	P	0.0646	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H387Q	True	H	387	Q	0.0804	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H387R	True	H	387	R	0.1891	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro388Ala	True	P	388	A	0.0441	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P388S	True	P	388	S	0.0563	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G389R	True	G	389	R	0.5323	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly389Val	True	G	389	V	0.0772	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly389Trp	True	G	389	W	0.3804	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N390D	True	N	390	D	0.2145	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn390His	True	N	390	H	0.1009	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N390I	True	N	390	I	0.1057	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn390Lys	True	N	390	K	0.3674	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N390S	True	N	390	S	0.0627	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N390T	True	N	390	T	0.0674	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q391E	True	Q	391	E	0.1224	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln391His	True	Q	391	H	0.1004	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q391K	True	Q	391	K	0.189	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln391Leu	True	Q	391	L	0.1016	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q391P	True	Q	391	P	0.0631	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln391Arg	True	Q	391	R	0.2025	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp392Ala	True	D	392	A	0.2556	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp392Glu	True	D	392	E	0.0896	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp392Gly	True	D	392	G	0.202	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D392H	True	D	392	H	0.4138	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp392Asn	True	D	392	N	0.1352	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asp392Val	True	D	392	V	0.3248	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.D392Y	True	D	392	Y	0.4129	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S393C	True	S	393	C	0.0873	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser393Gly	True	S	393	G	0.068	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser393Ile	True	S	393	I	0.1127	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser393Asn	True	S	393	N	0.0612	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser393Arg	True	S	393	R	0.561	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S393T	True	S	393	T	0.0611	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser394Cys	True	S	394	C	0.093	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser394Gly	True	S	394	G	0.0655	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S394N	True	S	394	N	0.0832	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S394R	True	S	394	R	0.7067	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S394T	True	S	394	T	0.0603	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His395Asp	True	H	395	D	0.217	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H395L	True	H	395	L	0.0729	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His395Asn	True	H	395	N	0.0482	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His395Pro	True	H	395	P	0.0601	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H395Q	True	H	395	Q	0.0906	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H395R	True	H	395	R	0.191	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H395Y	True	H	395	Y	0.1138	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T396A	True	T	396	A	0.0597	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T396I	True	T	396	I	0.103	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T396K	True	T	396	K	0.3816	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr396Pro	True	T	396	P	0.0656	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr396Arg	True	T	396	R	0.3837	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T396S	True	T	396	S	0.0616	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln397Glu	True	Q	397	E	0.1358	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q397H	True	Q	397	H	0.1168	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln397Leu	True	Q	397	L	0.1197	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q397P	True	Q	397	P	0.0547	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q397R	True	Q	397	R	0.2659	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly398Ter	True	G	398	*		
+P49336	CDK8_HUMAN	CDK8		p.G398A	True	G	398	A	0.0877	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly398Glu	True	G	398	E	0.4081	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G398R	True	G	398	R	0.7393	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.G398V	True	G	398	V	0.083	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G398X	True	G	398	X		
+P49336	CDK8_HUMAN	CDK8		p.Pro399Ala	True	P	399	A	0.0652	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P399H	True	P	399	H	0.1838	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro399Leu	True	P	399	L	0.0964	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P399R	True	P	399	R	0.4723	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.P399S	True	P	399	S	0.0827	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro399Thr	True	P	399	T	0.0715	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro400Ala	True	P	400	A	0.0534	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P400L	True	P	400	L	0.1276	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P400Q	True	P	400	Q	0.138	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P400R	True	P	400	R	0.5369	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Pro400Ser	True	P	400	S	0.0762	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P400T	True	P	400	T	0.0737	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu401Ter	True	L	401	*		
+P49336	CDK8_HUMAN	CDK8		p.Leu401Phe	True	L	401	F	0.1272	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L401M	True	L	401	M	0.0718	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L401S	True	L	401	S	0.1156	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu401Val	True	L	401	V	0.0694	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu401Trp	True	L	401	W	0.3862	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.L401X	True	L	401	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys402*	True	K	402	*		
+P49336	CDK8_HUMAN	CDK8		p.K402E	True	K	402	E	0.9184	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K402N	True	K	402	N	0.9434	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K402R	True	K	402	R	0.1069	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Lys402Thr	True	K	402	T	0.909	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K402X	True	K	402	X		
+P49336	CDK8_HUMAN	CDK8		p.Lys403*	True	K	403	*		
+P49336	CDK8_HUMAN	CDK8		p.Lys403Ile	True	K	403	I	0.9503	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Lys403Asn	True	K	403	N	0.9072	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K403Q	True	K	403	Q	0.5652	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Lys403Thr	True	K	403	T	0.8499	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.K403X	True	K	403	X		
+P49336	CDK8_HUMAN	CDK8		p.V404A	True	V	404	A	0.3257	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.V404E	True	V	404	E	0.7382	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.V404G	True	V	404	G	0.2821	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Val404Leu	True	V	404	L	0.2699	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Arg405Ter	True	R	405	*		
+P49336	CDK8_HUMAN	CDK8		p.R405G	True	R	405	G	0.8372	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Arg405Lys	True	R	405	K	0.264	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Arg405Ser	True	R	405	S	0.9567	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R405T	True	R	405	T	0.9238	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.R405X	True	R	405	X		
+P49336	CDK8_HUMAN	CDK8		p.Val406Ala	True	V	406	A	0.3161	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Val406Asp	True	V	406	D	0.8561	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val406Phe	True	V	406	F	0.2673	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.V406G	True	V	406	G	0.2913	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Val406Ile	True	V	406	I	0.0832	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.V406L	True	V	406	L	0.1633	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.V407A	True	V	407	A	0.2007	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Val407Asp	True	V	407	D	0.8288	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Val407Phe	True	V	407	F	0.2518	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.V407G	True	V	407	G	0.1918	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.V407I	True	V	407	I	0.0766	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.V407L	True	V	407	L	0.1595	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro408Ala	True	P	408	A	0.0884	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P408H	True	P	408	H	0.3949	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Pro408Arg	True	P	408	R	0.7296	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Pro408Ser	True	P	408	S	0.1227	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P408T	True	P	408	T	0.1179	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro409Ala	True	P	409	A	0.0816	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P409H	True	P	409	H	0.4017	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.P409L	True	P	409	L	0.2732	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro409Arg	True	P	409	R	0.7316	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.P409S	True	P	409	S	0.1274	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro409Thr	True	P	409	T	0.1124	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T410A	True	T	410	A	0.0593	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T410I	True	T	410	I	0.1827	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr410Asn	True	T	410	N	0.11	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T410P	True	T	410	P	0.0857	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T410S	True	T	410	S	0.0747	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr411Ala	True	T	411	A	0.0634	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr411Ile	True	T	411	I	0.2388	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr411Asn	True	T	411	N	0.1234	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr411Pro	True	T	411	P	0.0991	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr411Ser	True	T	411	S	0.0792	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T412A	True	T	412	A	0.0711	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr412Ile	True	T	412	I	0.2856	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr412Asn	True	T	412	N	0.1192	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr412Pro	True	T	412	P	0.0874	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T412S	True	T	412	S	0.0722	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser413*	True	S	413	*		
+P49336	CDK8_HUMAN	CDK8		p.Ser413Ala	True	S	413	A	0.0729	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S413L	True	S	413	L	0.18	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser413Pro	True	S	413	P	0.1447	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser413Thr	True	S	413	T	0.0656	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S413X	True	S	413	X		
+P49336	CDK8_HUMAN	CDK8		p.G414A	True	G	414	A	0.0975	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G414C	True	G	414	C	0.1454	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly414Arg	True	G	414	R	0.7787	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly414Ser	True	G	414	S	0.0736	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly414Val	True	G	414	V	0.1826	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly415*	True	G	415	*		
+P49336	CDK8_HUMAN	CDK8		p.Gly415Ala	True	G	415	A	0.1226	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly415Glu	True	G	415	E	0.6274	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly415Arg	True	G	415	R	0.8246	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly415Val	True	G	415	V	0.2166	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G415X	True	G	415	X		
+P49336	CDK8_HUMAN	CDK8		p.Leu416Phe	True	L	416	F	0.115	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu416His	True	L	416	H	0.2592	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.L416I	True	L	416	I	0.0787	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu416Pro	True	L	416	P	0.157	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Leu416Arg	True	L	416	R	0.5108	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.I417F	True	I	417	F	0.1235	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile417Leu	True	I	417	L	0.0753	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile417Ser	True	I	417	S	0.269	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ile417Thr	True	I	417	T	0.2728	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Met418Ile	True	M	418	I	0.243	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.M418K	True	M	418	K	0.5632	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Met418Leu	True	M	418	L	0.0978	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Met418Arg	True	M	418	R	0.5644	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.M418T	True	M	418	T	0.1979	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.M418V	True	M	418	V	0.0825	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr419Ile	True	T	419	I	0.3829	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T419N	True	T	419	N	0.0926	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T419P	True	T	419	P	0.0664	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T419S	True	T	419	S	0.0697	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser420Ter	True	S	420	*		
+P49336	CDK8_HUMAN	CDK8		p.S420A	True	S	420	A	0.0915	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser420Pro	True	S	420	P	0.1686	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S420T	True	S	420	T	0.0887	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S420X	True	S	420	X		
+P49336	CDK8_HUMAN	CDK8		p.Asp421Ala	True	D	421	A	0.7076	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp421Glu	True	D	421	E	0.1946	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.D421G	True	D	421	G	0.57	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp421His	True	D	421	H	0.8224	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.D421N	True	D	421	N	0.3871	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asp421Val	True	D	421	V	0.8328	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Asp421Tyr	True	D	421	Y	0.8258	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Tyr422Ter	True	Y	422	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr422Cys	True	Y	422	C	0.1788	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y422D	True	Y	422	D	0.5134	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Y422F	True	Y	422	F	0.1206	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y422H	True	Y	422	H	0.4201	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Y422N	True	Y	422	N	0.2376	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr422Ser	True	Y	422	S	0.2082	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y422X	True	Y	422	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln423*	True	Q	423	*		
+P49336	CDK8_HUMAN	CDK8		p.Q423E	True	Q	423	E	0.2226	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q423H	True	Q	423	H	0.3371	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Q423K	True	Q	423	K	0.4498	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gln423Leu	True	Q	423	L	0.2686	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q423P	True	Q	423	P	0.1218	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln423Arg	True	Q	423	R	0.4316	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Q423X	True	Q	423	X		
+P49336	CDK8_HUMAN	CDK8		p.R424C	True	R	424	C	0.2808	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Arg424His	True	R	424	H	0.1381	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.R424L	True	R	424	L	0.3125	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.R424P	True	R	424	P	0.328	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.R424S	True	R	424	S	0.5051	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.S425A	True	S	425	A	0.0788	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser425Cys	True	S	425	C	0.0969	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser425Phe	True	S	425	F	0.2583	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser425Pro	True	S	425	P	0.1037	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S425T	True	S	425	T	0.0769	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser425Tyr	True	S	425	Y	0.2745	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn426Asp	True	N	426	D	0.2542	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N426I	True	N	426	I	0.1232	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn426Lys	True	N	426	K	0.4651	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Asn426Ser	True	N	426	S	0.0598	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N426Y	True	N	426	Y	0.141	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro427Ala	True	P	427	A	0.0576	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro427Gln	True	P	427	Q	0.0863	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P427R	True	P	427	R	0.2257	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P427S	True	P	427	S	0.062	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His428Asp	True	H	428	D	0.2071	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His428Leu	True	H	428	L	0.0803	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His428Asn	True	H	428	N	0.0617	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His428Pro	True	H	428	P	0.061	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H428Q	True	H	428	Q	0.0823	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H428R	True	H	428	R	0.1316	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His428Tyr	True	H	428	Y	0.09	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala429Asp	True	A	429	D	0.3658	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala429Gly	True	A	429	G	0.0758	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala429Ser	True	A	429	S	0.0708	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala429Thr	True	A	429	T	0.0722	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala429Val	True	A	429	V	0.0857	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala430Asp	True	A	430	D	0.364	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Ala430Gly	True	A	430	G	0.0711	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A430P	True	A	430	P	0.0931	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A430S	True	A	430	S	0.0673	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A430T	True	A	430	T	0.0733	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala430Val	True	A	430	V	0.0893	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr431Cys	True	Y	431	C	0.0795	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr431Asp	True	Y	431	D	0.2733	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr431Phe	True	Y	431	F	0.0625	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y431H	True	Y	431	H	0.1733	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr431Asn	True	Y	431	N	0.0948	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y431S	True	Y	431	S	0.0765	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro432Ala	True	P	432	A	0.0627	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro432Leu	True	P	432	L	0.1016	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro432Ser	True	P	432	S	0.0612	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro432Thr	True	P	432	T	0.0658	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N433D	True	N	433	D	0.2307	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N433H	True	N	433	H	0.1056	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N433I	True	N	433	I	0.1348	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn433Lys	True	N	433	K	0.421	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.N433S	True	N	433	S	0.061	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.N433T	True	N	433	T	0.0829	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Asn433Tyr	True	N	433	Y	0.1466	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P434H	True	P	434	H	0.1043	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro434Leu	True	P	434	L	0.0871	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P434R	True	P	434	R	0.2055	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P434S	True	P	434	S	0.0589	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P434T	True	P	434	T	0.0578	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly435*	True	G	435	*		
+P49336	CDK8_HUMAN	CDK8		p.G435A	True	G	435	A	0.0817	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G435E	True	G	435	E	0.2892	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G435R	True	G	435	R	0.4715	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.G435V	True	G	435	V	0.0781	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G435X	True	G	435	X		
+P49336	CDK8_HUMAN	CDK8		p.Pro436Arg	True	P	436	R	0.2022	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P436S	True	P	436	S	0.0596	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P436T	True	P	436	T	0.0626	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser437Cys	True	S	437	C	0.0981	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser437Gly	True	S	437	G	0.0666	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S437I	True	S	437	I	0.1502	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S437N	True	S	437	N	0.0998	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser437Arg	True	S	437	R	0.7031	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser437Thr	True	S	437	T	0.0716	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr438Ala	True	T	438	A	0.059	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T438I	True	T	438	I	0.1257	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T438K	True	T	438	K	0.3844	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr438Pro	True	T	438	P	0.0597	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T438R	True	T	438	R	0.3002	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T438S	True	T	438	S	0.0566	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser439*	True	S	439	*		
+P49336	CDK8_HUMAN	CDK8		p.S439A	True	S	439	A	0.0685	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser439Leu	True	S	439	L	0.0967	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser439Pro	True	S	439	P	0.0863	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S439T	True	S	439	T	0.0677	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S439X	True	S	439	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln440Ter	True	Q	440	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln440Glu	True	Q	440	E	0.1392	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q440H	True	Q	440	H	0.0984	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln440Lys	True	Q	440	K	0.177	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln440Leu	True	Q	440	L	0.0793	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln440Pro	True	Q	440	P	0.0688	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln440Arg	True	Q	440	R	0.161	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q440X	True	Q	440	X		
+P49336	CDK8_HUMAN	CDK8		p.P441A	True	P	441	A	0.0616	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P441Q	True	P	441	Q	0.0828	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P441R	True	P	441	R	0.2509	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P441S	True	P	441	S	0.0576	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro441Thr	True	P	441	T	0.0624	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln442Ter	True	Q	442	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln442Glu	True	Q	442	E	0.1476	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q442H	True	Q	442	H	0.1241	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q442K	True	Q	442	K	0.2199	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q442L	True	Q	442	L	0.1236	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q442P	True	Q	442	P	0.0679	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln442Arg	True	Q	442	R	0.1996	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q442X	True	Q	442	X		
+P49336	CDK8_HUMAN	CDK8		p.S443C	True	S	443	C	0.0953	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S443G	True	S	443	G	0.0657	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser443Ile	True	S	443	I	0.1652	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S443N	True	S	443	N	0.0853	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S443R	True	S	443	R	0.7178	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Ser443Thr	True	S	443	T	0.0733	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S444G	True	S	444	G	0.0699	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser444Ile	True	S	444	I	0.1814	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S444N	True	S	444	N	0.1128	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser444Arg	True	S	444	R	0.7597	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.S444T	True	S	444	T	0.068	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Met445Ile	True	M	445	I	0.1823	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.M445K	True	M	445	K	0.3494	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Met445Leu	True	M	445	L	0.0747	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.M445R	True	M	445	R	0.2744	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.M445T	True	M	445	T	0.1116	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.M445V	True	M	445	V	0.0635	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly446Ter	True	G	446	*		
+P49336	CDK8_HUMAN	CDK8		p.G446A	True	G	446	A	0.1217	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gly446Glu	True	G	446	E	0.5054	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gly446Arg	True	G	446	R	0.7571	likely_pathogenic
+P49336	CDK8_HUMAN	CDK8		p.Gly446Val	True	G	446	V	0.1711	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.G446X	True	G	446	X		
+P49336	CDK8_HUMAN	CDK8		p.Tyr447Ter	True	Y	447	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr447Cys	True	Y	447	C	0.1065	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr447Asp	True	Y	447	D	0.4852	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Tyr447Phe	True	Y	447	F	0.0888	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y447H	True	Y	447	H	0.3301	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Y447N	True	Y	447	N	0.1732	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr447Ser	True	Y	447	S	0.1695	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y447X	True	Y	447	X		
+P49336	CDK8_HUMAN	CDK8		p.Ser448*	True	S	448	*		
+P49336	CDK8_HUMAN	CDK8		p.Ser448Leu	True	S	448	L	0.1406	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser448Pro	True	S	448	P	0.1131	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser448Thr	True	S	448	T	0.0699	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S448X	True	S	448	X		
+P49336	CDK8_HUMAN	CDK8		p.Ala449Asp	True	A	449	D	0.4243	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.A449G	True	A	449	G	0.0753	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A449P	True	A	449	P	0.0863	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ala449Ser	True	A	449	S	0.0593	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A449T	True	A	449	T	0.0641	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.A449V	True	A	449	V	0.0957	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T450A	True	T	450	A	0.0575	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T450I	True	T	450	I	0.1928	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr450Asn	True	T	450	N	0.0866	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.T450P	True	T	450	P	0.0622	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser451Ala	True	S	451	A	0.0821	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser451Cys	True	S	451	C	0.1146	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S451F	True	S	451	F	0.2691	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser451Tyr	True	S	451	Y	0.3079	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Gln452Ter	True	Q	452	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln452Glu	True	Q	452	E	0.1602	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln452His	True	Q	452	H	0.1187	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln452Lys	True	Q	452	K	0.2618	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln452Leu	True	Q	452	L	0.1162	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln452Pro	True	Q	452	P	0.0615	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln452Arg	True	Q	452	R	0.2476	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q452X	True	Q	452	X		
+P49336	CDK8_HUMAN	CDK8		p.Gln453Ter	True	Q	453	*		
+P49336	CDK8_HUMAN	CDK8		p.Gln453Glu	True	Q	453	E	0.1561	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln453His	True	Q	453	H	0.1291	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q453K	True	Q	453	K	0.2387	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q453L	True	Q	453	L	0.0987	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln453Pro	True	Q	453	P	0.0636	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln453Arg	True	Q	453	R	0.27	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q453X	True	Q	453	X		
+P49336	CDK8_HUMAN	CDK8		p.Pro454Ala	True	P	454	A	0.0511	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P454H	True	P	454	H	0.1145	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P454R	True	P	454	R	0.3172	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.P454T	True	P	454	T	0.0534	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Pro455Ala	True	P	455	A	0.0481	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P455L	True	P	455	L	0.0809	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P455Q	True	P	455	Q	0.0888	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.P455R	True	P	455	R	0.3115	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.P455S	True	P	455	S	0.0539	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln456*	True	Q	456	*		
+P49336	CDK8_HUMAN	CDK8		p.Q456E	True	Q	456	E	0.1562	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln456His	True	Q	456	H	0.1163	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q456K	True	Q	456	K	0.249	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q456L	True	Q	456	L	0.102	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q456P	True	Q	456	P	0.0644	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q456R	True	Q	456	R	0.2411	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q456X	True	Q	456	X		
+P49336	CDK8_HUMAN	CDK8		p.Tyr457*	True	Y	457	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr457Phe	True	Y	457	F	0.0889	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y457H	True	Y	457	H	0.24	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr457Asn	True	Y	457	N	0.1258	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr457Ser	True	Y	457	S	0.1418	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y457X	True	Y	457	X		
+P49336	CDK8_HUMAN	CDK8		p.Ser458*	True	S	458	*		
+P49336	CDK8_HUMAN	CDK8		p.Ser458Ala	True	S	458	A	0.0761	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Ser458Leu	True	S	458	L	0.133	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.S458X	True	S	458	X		
+P49336	CDK8_HUMAN	CDK8		p.His459Asp	True	H	459	D	0.3577	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H459N	True	H	459	N	0.0798	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His459Pro	True	H	459	P	0.0754	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His459Gln	True	H	459	Q	0.1388	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H459R	True	H	459	R	0.2638	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H459Y	True	H	459	Y	0.1224	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln460Ter	True	Q	460	*		
+P49336	CDK8_HUMAN	CDK8		p.Q460E	True	Q	460	E	0.1563	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln460His	True	Q	460	H	0.1307	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q460K	True	Q	460	K	0.2704	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q460L	True	Q	460	L	0.1472	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q460P	True	Q	460	P	0.0636	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Gln460Arg	True	Q	460	R	0.2877	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Q460X	True	Q	460	X		
+P49336	CDK8_HUMAN	CDK8		p.T461A	True	T	461	A	0.0616	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr461Lys	True	T	461	K	0.453	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Thr461Pro	True	T	461	P	0.0642	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Thr461Arg	True	T	461	R	0.4403	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.T461S	True	T	461	S	0.0585	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His462Asp	True	H	462	D	0.3579	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.H462L	True	H	462	L	0.1422	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H462N	True	H	462	N	0.0897	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His462Pro	True	H	462	P	0.0854	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.H462Q	True	H	462	Q	0.1656	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His462Arg	True	H	462	R	0.2674	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.His462Tyr	True	H	462	Y	0.1493	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Arg463Gly	True	R	463	G	0.3414	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.R463L	True	R	463	L	0.4538	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.R463P	True	R	463	P	0.4463	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.R463W	True	R	463	W	0.534	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Tyr464*	True	Y	464	*		
+P49336	CDK8_HUMAN	CDK8		p.Tyr464Cys	True	Y	464	C	0.1661	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y464D	True	Y	464	D	0.5215	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Tyr464Phe	True	Y	464	F	0.0699	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y464H	True	Y	464	H	0.3523	ambiguous
+P49336	CDK8_HUMAN	CDK8		p.Y464N	True	Y	464	N	0.2598	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Tyr464Ser	True	Y	464	S	0.2712	likely_benign
+P49336	CDK8_HUMAN	CDK8		p.Y464X	True	Y	464	X		
